@@ -1,0 +1,1759 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PH2009 | Fact Guide</title><style>
+:root{--asphalt:#1d2125;--paper:#f6f3ea;--card:#fffdf7;--line:#d9d3c2;--yellow:#f2b705;--green:#0b6b4f;--green2:#0e8a65;--red:#b3261e;--blue:#1d4e89;--muted:#5b6168;--ink:#1d2125}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 Georgia,"Iowan Old Style","Palatino Linotype",serif}
+h1,h2,h3,h4,.sans,button,input,select,textarea,nav,label,th,.tag{font-family:"Franklin Gothic Medium","Arial Narrow","Helvetica Neue",Arial,sans-serif}
+a{color:var(--blue)}
+.wrap{max-width:980px;margin:0 auto;padding:0 18px}
+header.hero{background:var(--asphalt);color:#fff;padding:34px 0 28px;position:relative;overflow:hidden}
+header.hero:after{content:"";position:absolute;left:0;right:0;bottom:14px;height:4px;background:repeating-linear-gradient(90deg,var(--yellow) 0 38px,transparent 38px 76px);opacity:.9}
+.hero h1{font-size:clamp(34px,7vw,64px);line-height:1;margin:0 0 8px;letter-spacing:.5px;text-transform:uppercase}
+.hero h1 span{color:var(--yellow)}
+.hero p{margin:0;max-width:640px;color:#d8dbde}
+.sign{display:inline-block;background:var(--green);color:#fff;border:3px solid #fff;border-radius:8px;padding:2px 12px;font-size:14px;letter-spacing:1px;text-transform:uppercase;margin-bottom:12px}
+nav.top{position:sticky;top:0;z-index:20;background:var(--asphalt);border-top:1px solid #333;overflow-x:auto;white-space:nowrap}
+nav.top a{display:inline-block;color:#e8e8e8;text-decoration:none;padding:13px 14px;font-size:15px;text-transform:uppercase;letter-spacing:.6px}
+nav.top a:hover,nav.top a:focus{background:#2c3238;color:var(--yellow);outline:none}
+section{padding:34px 0 20px;border-bottom:1px solid var(--line)}
+section h2{font-size:30px;margin:0 0 4px;text-transform:uppercase;letter-spacing:.4px}
+section h2 small{display:block;font-size:13px;color:var(--green);letter-spacing:1.5px;margin-bottom:2px}
+.lead{color:var(--muted);margin-top:4px}
+h3{font-size:20px;margin:22px 0 6px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin:14px 0}
+.card h3{margin-top:0}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.tag{display:inline-block;font-size:12px;letter-spacing:.8px;text-transform:uppercase;border-radius:4px;padding:2px 7px;background:var(--asphalt);color:#fff;margin-right:6px;vertical-align:middle}
+.tag.g{background:var(--green)} .tag.b{background:var(--blue)} .tag.y{background:var(--yellow);color:#222} .tag.n{background:#8a8f94}
+.note{border-left:5px solid var(--yellow);background:#fff8dc;padding:10px 14px;border-radius:0 8px 8px 0;margin:14px 0}
+.warn{border-left-color:var(--red);background:#fdeceb}
+.mix{border-left:5px solid var(--red);background:#fdeceb;padding:6px 12px;border-radius:0 8px 8px 0;margin:10px 0 4px;font-size:15px}
+table{border-collapse:collapse;width:100%;font-size:15px;background:var(--card)}
+th,td{border:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top}
+th{background:#ece7d7;font-size:13px;text-transform:uppercase;letter-spacing:.5px}
+.scroll{overflow-x:auto}
+details{background:var(--card);border:1px solid var(--line);border-radius:10px;margin:10px 0}
+details>summary{cursor:pointer;padding:13px 16px;font:600 17px "Franklin Gothic Medium","Arial Narrow",Arial,sans-serif;list-style:none;display:flex;justify-content:space-between;gap:10px;align-items:center}
+details>summary::-webkit-details-marker{display:none}
+details>summary:after{content:"+";font-size:22px;color:var(--green)}
+details[open]>summary:after{content:"\2212"}
+details>div.in{padding:0 18px 14px}
+details[open]>summary{border-bottom:1px solid var(--line)}
+label{display:block;font-size:14px;color:var(--muted);margin:8px 0 3px}
+input,select,textarea,button{font-size:16px}
+input[type=text],select,textarea{width:100%;padding:9px 10px;border:1px solid #b9b29c;border-radius:6px;background:#fff;color:var(--ink)}
+textarea{min-height:150px;font-family:Georgia,serif;line-height:1.5}
+button,.btn{background:var(--green);color:#fff;border:0;border-radius:6px;padding:10px 16px;cursor:pointer;text-transform:uppercase;letter-spacing:.6px;font-size:14px;text-decoration:none;display:inline-block;white-space:normal;max-width:100%;text-align:center}
+button:hover,.btn:hover{background:var(--green2)}
+button.alt{background:var(--asphalt)} button.warnb{background:var(--red)}
+button.ghost{background:transparent;color:var(--asphalt);border:1px solid var(--asphalt)}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var(--yellow);outline-offset:2px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:flex-end}
+.row>*{flex:1 1 150px}
+.row>button{flex:0 0 auto}
+.bar{background:#e6e0cc;border-radius:4px;height:16px;position:relative;overflow:hidden;margin:4px 0}
+.bar i{display:block;height:100%;background:var(--green);border-radius:4px 0 0 4px;transition:width .4s}
+.bar.low i{background:var(--red)} .bar.mid i{background:#c98f00}
+.barlbl{display:flex;justify-content:space-between;font-size:14px;gap:8px}
+.verdict{font:700 22px "Franklin Gothic Medium",Arial,sans-serif;padding:10px 14px;border-radius:8px;background:var(--asphalt);color:#fff;display:inline-block}
+.big{font:700 44px/1 "Franklin Gothic Medium","Arial Narrow",Arial,sans-serif;color:var(--green)}
+.steps{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));counter-reset:st}
+.steps .card{position:relative;padding-top:34px}
+.steps .card:before{counter-increment:st;content:counter(st);position:absolute;top:-14px;left:14px;width:34px;height:34px;border-radius:50%;background:var(--yellow);color:#222;font:700 20px/34px "Franklin Gothic Medium",Arial,sans-serif;text-align:center;border:3px solid var(--asphalt)}
+.steps .card h3{font-size:18px}
+ul,ol{padding-left:22px} li{margin:3px 0}
+.crumb{font-size:13px;color:var(--muted)}
+footer{padding:30px 0 60px;color:var(--muted);font-size:14px}
+/* block tabs and panes */
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:16px 0 6px;border-bottom:3px solid var(--asphalt);padding-bottom:0}
+.tabs button{background:#e3ddc9;color:var(--asphalt);border-radius:8px 8px 0 0;padding:10px 14px}
+.tabs button.on{background:var(--asphalt);color:var(--yellow)}
+.pane{display:none;padding-top:8px}
+.pane.on{display:block}
+/* fact cards */
+.fc{position:relative}
+.fc .tags{margin-bottom:4px}
+.fc ul{margin:6px 0}
+.fc .tick{display:flex;align-items:center;gap:8px;margin:10px 0 0;padding-top:8px;border-top:1px dashed var(--line);font-size:15px;color:var(--ink);cursor:pointer}
+.fc .tick input{width:20px;height:20px}
+.fc.done{border-left:6px solid var(--green)}
+.who{font-size:14px;color:var(--muted);margin:0 0 4px}
+.def dt{font:700 16px "Franklin Gothic Medium",Arial,sans-serif;margin-top:8px}
+.def dd{margin:0 0 4px 0}
+.cols{display:grid;gap:0 24px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+/* questions */
+.qitem{border-top:1px solid var(--line);padding:12px 0}
+.qitem:first-child{border-top:0}
+.qtext{margin:0 0 6px}
+.qmeta{font-size:12px;color:var(--muted);letter-spacing:.6px;text-transform:uppercase;font-family:"Franklin Gothic Medium",Arial,sans-serif}
+.qitem .opt{display:block;padding:8px 10px;margin:4px 0;border:1px solid var(--line);border-radius:6px;background:#fff;cursor:pointer;color:var(--ink);font-size:16px;font-family:Georgia,serif}
+.qitem .opt input{margin-right:8px}
+.qitem.ok-i{background:#eaf7f0}.qitem.bad-i{background:#fdeceb}.qitem.half-i{background:#fff8dc}
+.qitem .opt.right{border-color:var(--green);background:#d8f0e4}
+.qitem .opt.wrong{border-color:var(--red);background:#f8d2cf}
+.qexp{font-size:15px;margin-top:6px;color:#33383d;display:none}
+.qitem.marked .qexp{display:block}
+.gapin{width:180px!important;display:inline-block;padding:3px 6px!important}
+.mrow{display:flex;gap:10px;align-items:center;margin:6px 0;flex-wrap:wrap}
+.mrow span{flex:1 1 180px}
+.mrow select{flex:2 1 240px;width:auto}
+.minibtn{padding:6px 12px;font-size:13px}
+.score{display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin:8px 0;font-family:"Franklin Gothic Medium",Arial,sans-serif}
+.score b{font-size:22px}
+.resbox{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:14px 0}
+.prompt{font-size:22px;padding:22px 14px;background:#fff;border:2px dashed var(--green);border-radius:10px;margin:10px 0;text-align:center;min-height:90px;cursor:pointer}
+.prompt small{display:block;font-size:13px;color:var(--muted);margin-bottom:4px;font-family:"Franklin Gothic Medium",Arial,sans-serif;text-transform:uppercase;letter-spacing:.8px}
+.wc{font-size:14px;color:var(--muted);margin:2px 0 8px}
+.chk label{display:flex;gap:8px;align-items:center;font-size:16px;color:var(--ink);margin:4px 0}
+.chk input{width:20px;height:20px}
+.model{background:#f1faf5;border:1px solid var(--green);border-radius:8px;padding:10px 14px;margin-top:10px}
+.diagram{margin:14px 0;padding:12px;background:var(--card);border:1px solid var(--line);border-radius:10px;break-inside:avoid}
+.diagram svg{display:block;width:100%;height:auto;color:var(--ink);print-color-adjust:exact;-webkit-print-color-adjust:exact}
+.diagram figcaption{margin-top:7px;font:14px/1.4 Arial,sans-serif;color:var(--muted)}
+.diagram .d-title{font:700 18px Arial,sans-serif;fill:var(--ink)}
+.diagram .d-label{font:16px Arial,sans-serif;fill:var(--ink)}
+.diagram .d-small{font:14px Arial,sans-serif;fill:var(--ink)}
+.diagram .d-line{stroke:#5b6168;stroke-width:3;fill:none}
+.diagram .d-accent{fill:var(--yellow);stroke:var(--asphalt);stroke-width:2}
+.diagram .d-dark{fill:var(--asphalt);stroke:var(--asphalt);stroke-width:2}
+.diagram .d-card{fill:#fffdf7;stroke:#9c9587;stroke-width:2}
+@media(max-width:600px){body{font-size:16px}section h2{font-size:25px}}
+@media print{
+ nav.top,button,.tabs,.noprint,#start .steps,#progress,#all,.tick{display:none!important}
+ body{background:#fff;font-size:12px}
+ header.hero{background:#fff;color:#000;padding:0}.hero p{color:#000}.hero:after{display:none}
+ .pane{display:none!important}
+ .pane.facts{display:block!important}
+ section.block{page-break-before:always}
+ .card{break-inside:avoid}
+}
+</style></head><body>
+<header class="hero"><div class="wrap">
+<div class="sign">PH2009 &middot; Conflict and reconstruction</div>
+<h1>PH2009 <span>Fact Guide</span></h1>
+<p>Facts, practice and self-checks for the tests and final exam. This one file works offline on a laptop, tablet or phone.</p>
+</div></header>
+<nav class="top" aria-label="Sections">
+<a href="#start">Start here</a><a href="#b1">Partial 1</a><a href="#b2">Partial 2</a><a href="#b3">Final partial</a><a href="#all">Whole course</a><a href="#progress">My progress</a>
+</nav>
+<main class="wrap">
+
+<section id="start">
+<h2><small>Start here</small>How to use this guide</h2>
+<p class="lead">One file. Three blocks: Partial 1, Partial 2 and the Final partial. Each block has the same five tabs.</p>
+<div class="steps">
+<div class="card"><h3>Facts</h3><p>One short card for each topic. Read it in 10 minutes. Tick the topics you can explain.</p></div>
+<div class="card"><h3>Practice</h3><p>Choose a topic. You see the answer and the reason after each question.</p></div>
+<div class="card"><h3>Words</h3><p>Flash cards for the key words. Say the meaning first, then turn the card.</p></div>
+<div class="card"><h3>Self-check</h3><p>A mixed test. At the end you see your score for each topic and what to read again.</p></div>
+<div class="card"><h3>Write</h3><p>Practise a written answer. Use the checklist to mark yourself.</p></div>
+</div>
+<div class="note"><b>The idea of this course:</b> history is the evidence. The aim is to think about violence and peace. A strong answer names the type of violence, gives a few correct facts, and makes a clear judgement.</div>
+
+<h3>Key dates</h3>
+<div class="scroll"><table>
+<tr><th>What</th><th>When</th></tr>
+<tr><td>Partial 1 test (Modules 1 to 4, 50 minutes)</td><td>Expected Wed 17 Feb 2027. Confirm on Canvas.</td></tr>
+<tr><td>Partial 2 test (Modules 5 to 8, 50 minutes)</td><td>Expected Wed 17 Mar 2027. Confirm on Canvas.</td></tr>
+<tr><td>SA10 final reflection (5 points, upload to eLumen)</td><td>Tue 4 May 2027</td></tr>
+<tr><td>Final exam (120 minutes)</td><td>Date set by Tec. Check Canvas.</td></tr>
+</table></div>
+
+<h3>How your grade is made</h3>
+<div class="grid">
+<div class="card"><b>Each partial test</b><ul><li>50 minutes, on Canvas, alone</li><li>20 multiple choice questions: 70 points</li><li>One essay: 30 points</li></ul></div>
+<div class="card"><b>Final exam and SA10</b><ul><li>Final exam: 120 minutes. Expected format: four essay questions, you answer two</li><li>SA10: 5 points</li><li>The weight of each part is on Canvas</li></ul></div>
+</div>
+<p class="crumb">The test dates and the final exam format can change. Canvas is always right.</p>
+
+<h3>The five steps for a written answer</h3>
+
+<ol><li><b>Position.</b> Say what you think in the first sentence.</li><li><b>Reason 1</b> with an example or a fact.</li><li><b>Reason 2</b> with an example or a fact.</li><li><b>The other side</b> and your answer to it.</li><li><b>Conclusion.</b> Say your position again in new words.</li></ol>
+<p>Your answer is judged on <b>clarity</b> (easy to follow), <b>precision</b> (correct facts, names and examples) and <b>depth</b> (causes, results and links).</p>
+
+<h3>How to open it</h3>
+<details open><summary>Laptop</summary><div class="in"><p>Download the file and double-click it. Use Chrome or Edge. Always use the same computer and the same browser. Your ticks and scores are saved there.</p></div></details>
+<details><summary>iPad, iPhone or Android</summary><div class="in"><p>Save the file first. Do not open it from the Canvas preview. On an iPad, open it from the Files app. Your progress may not save when you close the browser, so use the Copy button in My progress.</p></div></details>
+<details><summary>What is saved, and who can see it</summary><div class="in"><p>Your ticks, scores and writing stay in your own browser. Nothing is sent to anyone. If you change computer, your progress does not move with you.</p></div></details>
+<p class="crumb">This guide has the basic facts only. It does not replace your lessons, your decks and your notes. Years are only the key ones from the study guides.</p>
+</section>
+
+<section id="b1" class="block" data-block="b1">
+<h2><small>Block 1 &middot; Modules 1 to 4 &middot; Sessions 1 to 27 &middot; Test expected Wed 17 Feb</small>Partial 1</h2>
+<p class="lead">Peace and violence, social revolutions, the First World War and the years after it, and Mexico after its revolution.</p>
+<figure class="diagram" role="img" aria-label="Partial 1 timeline: the Mexican Revolution began in 1910; the First World War began in 1914; the Mexican Constitution and Russian Revolution were in 1917; the Versailles treaty was in 1919; the PNR and Wall Street crash came in 1929; Mexico expropriated oil in 1938.">
+<svg viewBox="0 0 440 450" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<text class="d-title" x="18" y="28">Partial 1 timeline</text><path class="d-line" d="M54 60V423"/>
+<g><circle class="d-accent" cx="54" cy="75" r="9"/><text class="d-label" x="82" y="72">1910</text><text class="d-small" x="82" y="94">Mexican Revolution begins</text></g>
+<g><circle class="d-accent" cx="54" cy="140" r="9"/><text class="d-label" x="82" y="137">1914</text><text class="d-small" x="82" y="159">First World War begins</text></g>
+<g><circle class="d-accent" cx="54" cy="205" r="9"/><text class="d-label" x="82" y="202">1917</text><text class="d-small" x="82" y="224">Mexican Constitution; Russian Revolution</text></g>
+<g><circle class="d-accent" cx="54" cy="270" r="9"/><text class="d-label" x="82" y="267">1919</text><text class="d-small" x="82" y="289">Treaty of Versailles</text></g>
+<g><circle class="d-accent" cx="54" cy="335" r="9"/><text class="d-label" x="82" y="332">1929</text><text class="d-small" x="82" y="354">PNR formed; Wall Street crash</text></g>
+<g><circle class="d-accent" cx="54" cy="400" r="9"/><text class="d-label" x="82" y="397">1938</text><text class="d-small" x="82" y="419">Mexico expropriates oil companies</text></g>
+</svg><figcaption>Dates already covered in this block.</figcaption></figure>
+<div class="panes" data-block="b1">
+<div class="pane facts on" data-pane="facts">
+
+<div class="card">
+<h3>What is in the test</h3>
+<div class="scroll"><table>
+<tr><th>Topic</th><th>Can you do this?</th></tr>
+<tr><td><a href="#b1-viol" class="gl">Three types of violence</a></td><td>Tell direct, structural and cultural violence apart and give an example</td></tr>
+<tr><td><a href="#b1-peace" class="gl">Negative and positive peace</a></td><td>Say which one a situation shows</td></tr>
+<tr><td><a href="#b1-3r" class="gl">The 3Rs</a></td><td>Name them, and use South Africa as an example</td></tr>
+<tr><td><a href="#b1-revwhy" class="gl">Why revolutions happen</a></td><td>Tell a long-term cause from a trigger</td></tr>
+<tr><td><a href="#b1-mex10" class="gl">Mexico 1910</a>, <a href="#b1-rus17" class="gl">Russia 1917</a>, <a href="#b1-chi49" class="gl">China 1949</a></td><td>Give one main cause of each revolution, with a fact</td></tr>
+<tr><td><a href="#b1-revjudge" class="gl">What revolutions changed</a></td><td>Judge if a revolution helped create peace</td></tr>
+<tr><td><a href="#b1-wwi" class="gl">Causes of WWI</a>, <a href="#b1-total" class="gl">total war</a></td><td>Name the four causes and the trigger. Describe total war</td></tr>
+<tr><td><a href="#b1-paris" class="gl">Paris 1919</a>, <a href="#b1-interwar" class="gl">the 1920s and 1929</a></td><td>Explain the treaty, the League and the money crisis</td></tr>
+<tr><td><a href="#b1-const" class="gl">1917 Constitution</a>, <a href="#b1-cris" class="gl">Cristero War and PNR</a>, <a href="#b1-card" class="gl">Cárdenas</a></td><td>Say what Mexico promised and what happened next</td></tr>
+</table></div>
+<p><b>Good to know:</b> <a href="#b1-think" class="gl">historical thinking and the answer standards</a>. <b>Not in the test:</b> battle details, minor leaders, and years other than the key years in the study guide.</p>
+<p>The essay: choose one revolution (Mexican, Russian or Chinese). Explain one main cause, how violence was used, and whether the revolution helped create peace afterwards.</p>
+</div>
+
+<div class="card fc" id="b1-viol" data-tick="b1-viol">
+<div class="tags"><span class="tag g">In the test</span><span class="tag b">Peace and violence</span></div>
+<h3>Three types of violence</h3>
+<p class="who">Johan Galtung, Norwegian peace researcher.</p>
+<div class="scroll"><table>
+<tr><th>Type</th><th>What it is</th><th>Example</th></tr>
+<tr><td><b>Direct</b></td><td>Visible harm to people</td><td>War, assault, bullying, threats</td></tr>
+<tr><td><b>Structural</b></td><td>Harm built into systems and laws</td><td>Poverty, unequal schools, no access to justice</td></tr>
+<tr><td><b>Cultural</b></td><td>Ideas that make violence look normal or right</td><td>Racism, sexism, victim-blaming, hate speech</td></tr>
+</table></div>
+<figure class="diagram" role="img" aria-label="A triangle links direct, structural and cultural violence. An iceberg shows direct harm above the water, with structural systems and cultural beliefs below it.">
+<svg viewBox="0 0 440 500" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<text class="d-title" x="18" y="28">Violence triangle</text><path class="d-line" d="M220 72L104 220H336Z"/>
+<rect class="d-card" x="155" y="48" width="130" height="44" rx="8"/><text class="d-label" x="220" y="76" text-anchor="middle">Direct</text>
+<rect class="d-card" x="26" y="211" width="154" height="44" rx="8"/><text class="d-label" x="103" y="239" text-anchor="middle">Structural</text>
+<rect class="d-card" x="260" y="211" width="154" height="44" rx="8"/><text class="d-label" x="337" y="239" text-anchor="middle">Cultural</text>
+<text class="d-title" x="18" y="302">Violence iceberg</text><path d="M18 342H422" stroke="#1d4e89" stroke-width="4"/>
+<path d="M158 342L220 312L282 342L322 474H118Z" fill="#e7edf2" stroke="#1d4e89" stroke-width="2"/>
+<text class="d-small" x="220" y="336" text-anchor="middle">Direct harm</text><text class="d-label" x="220" y="385" text-anchor="middle">Structural systems</text>
+<text class="d-small" x="220" y="430" text-anchor="middle">Cultural beliefs</text>
+</svg><figcaption>The card text explains each type and gives examples.</figcaption></figure>
+<ul>
+<li>Iceberg: direct violence is the tip. The deeper causes are under the water.</li>
+<li>A strong answer names the type, then explains how it works.</li>
+</ul>
+<p class="mix"><b>Do not mix up:</b> structural violence harms through systems. Cultural violence harms through beliefs that justify.</p>
+<label class="tick"><input type="checkbox" data-tick="b1-viol"> I can explain this</label>
+</div>
+
+<div class="card fc" id="b1-peace" data-tick="b1-peace">
+<div class="tags"><span class="tag g">In the test</span><span class="tag b">Peace and violence</span></div>
+<h3>Negative and positive peace</h3>
+<ul>
+<li><b>Negative peace</b> means the fighting has stopped. A ceasefire gives negative peace.</li>
+<li><b>Positive peace</b> means the causes of violence are also dealt with: justice, fair systems, rights, inclusion and wellbeing.</li>
+<li>Korea: an armistice stopped the fighting in 1953. No peace treaty followed.</li>
+<li>To judge: did direct violence stop? Did structural and cultural violence go down?</li>
+</ul>
+<p class="mix"><b>Do not mix up:</b> negative peace is the absence of fighting. Positive peace is the presence of justice.</p>
+<label class="tick"><input type="checkbox" data-tick="b1-peace"> I can explain this</label>
+</div>
+
+<div class="card fc" id="b1-3r" data-tick="b1-3r">
+<div class="tags"><span class="tag g">In the test</span><span class="tag b">Peace and violence</span></div>
+<h3>The 3Rs after violence</h3>
+<figure class="diagram" role="img" aria-label="The three Rs are reconstruction, reconciliation and resolution. They are three parts of peacebuilding.">
+<svg viewBox="0 0 440 170" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<rect class="d-card" x="8" y="35" width="132" height="92" rx="10"/><text class="d-small" x="74" y="72" text-anchor="middle">Reconstruction</text><text class="d-small" x="74" y="101" text-anchor="middle">Repair damage</text>
+<rect class="d-card" x="154" y="35" width="132" height="92" rx="10"/><text class="d-small" x="220" y="72" text-anchor="middle">Reconciliation</text><text class="d-small" x="220" y="101" text-anchor="middle">Heal relations</text>
+<rect class="d-card" x="300" y="35" width="132" height="92" rx="10"/><text class="d-small" x="366" y="72" text-anchor="middle">Resolution</text><text class="d-small" x="366" y="101" text-anchor="middle">Address causes</text>
+</svg><figcaption>The list below gives the full descriptions and examples.</figcaption></figure>
+<ul>
+<li><b>Reconstruction:</b> rebuild what was damaged. Homes, roads, services, help for victims.</li>
+<li><b>Reconciliation:</b> heal relationships. Admit harm, listen, rebuild trust.</li>
+<li><b>Resolution:</b> deal with the root causes, so that violence does not return.</li>
+<li>Key line: reconstruction without resolution lets violence return.</li>
+<li>South Africa: in 1960 police killed 69 people at Sharpeville, who protested against the pass laws of apartheid. After apartheid, a Truth and Reconciliation Commission (set up in 1995, led by Desmond Tutu) let victims tell their stories.</li>
+</ul>
+<p class="mix"><b>Do not mix up:</b> reconciliation is about relationships. Resolution is about root causes.</p>
+<label class="tick"><input type="checkbox" data-tick="b1-3r"> I can explain this</label>
+</div>
+
+<div class="card fc" id="b1-think" data-tick="b1-think">
+<div class="tags"><span class="tag y">Good to know</span><span class="tag b">Peace and violence</span></div>
+<h3>Historical thinking and answer standards</h3>
+<ul>
+<li>Five concepts: <b>cause</b>, <b>consequence</b>, <b>change and continuity</b>, <b>perspective</b> and <b>significance</b>.</li>
+<li>Three standards: <b>clarity</b> (easy to follow and answers the question), <b>precision</b> (correct facts, names and examples) and <b>depth</b> (causes, results and links).</li>
+<li>A long-term cause builds up for years. A trigger is the event that starts the action.</li>
+<li>Perspective: ask whose voice is included and whose is missing.</li>
+</ul>
+<figure class="diagram" role="img" aria-label="Five essay steps: position, reason one, reason two, the other side and your reply, then conclusion.">
+<h4 class="sans">Five steps for a written answer</h4>
+<svg viewBox="0 0 440 360" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<path class="d-line" d="M48 40V318"/>
+<g><circle class="d-accent" cx="48" cy="40" r="20"/><text x="48" y="46" text-anchor="middle" class="d-label">1</text><rect class="d-card" x="84" y="20" width="310" height="42" rx="8"/><text class="d-label" x="102" y="47">Position</text></g>
+<g><circle class="d-accent" cx="48" cy="108" r="20"/><text x="48" y="114" text-anchor="middle" class="d-label">2</text><rect class="d-card" x="84" y="88" width="310" height="42" rx="8"/><text class="d-label" x="102" y="115">Reason 1 with a fact</text></g>
+<g><circle class="d-accent" cx="48" cy="176" r="20"/><text x="48" y="182" text-anchor="middle" class="d-label">3</text><rect class="d-card" x="84" y="156" width="310" height="42" rx="8"/><text class="d-label" x="102" y="183">Reason 2 with a fact</text></g>
+<g><circle class="d-accent" cx="48" cy="244" r="20"/><text x="48" y="250" text-anchor="middle" class="d-label">4</text><rect class="d-card" x="84" y="224" width="310" height="42" rx="8"/><text class="d-label" x="102" y="251">Other side and your reply</text></g>
+<g><circle class="d-accent" cx="48" cy="312" r="20"/><text x="48" y="318" text-anchor="middle" class="d-label">5</text><rect class="d-card" x="84" y="292" width="310" height="42" rx="8"/><text class="d-label" x="102" y="319">Conclusion</text></g>
+</svg>
+<figcaption>The five steps are also written above the diagram.</figcaption>
+</figure>
+<p class="mix"><b>Do not mix up:</b> precision is about detail. Depth is about explanation.</p>
+<label class="tick"><input type="checkbox" data-tick="b1-think"> I can explain this</label>
+</div>
+
+<div class="card fc" id="b1-revwhy" data-tick="b1-revwhy">
+<div class="tags"><span class="tag g">In the test</span><span class="tag b">Revolutions</span></div>
+<h3>Why revolutions happen</h3>
+<ul>
+<li>A <b>revolution</b> is a fast and deep change in who holds power.</li>
+<li><b>Long-term causes</b> build up for years: inequality, unfair rule, poverty.</li>
+<li>A <b>trigger</b> is the event that starts the action: a crisis, a fraud, a war, a bread shortage.</li>
+<li>Mexico, Russia and China each had unfair rule, a poor majority and a crisis.</li>
+<li>Revolutions use violence, and they can also create new violence.</li>
+</ul>
+<p class="mix"><b>Do not mix up:</b> a long-term cause shows why change was possible. A trigger shows why it started then.</p>
+<label class="tick"><input type="checkbox" data-tick="b1-revwhy"> I can explain this</label>
+</div>
+
+<div class="card fc" id="b1-mex10" data-tick="b1-mex10">
+<div class="tags"><span class="tag g">In the test</span><span class="tag b">Revolutions</span></div>
+<h3>Mexico 1910</h3>
+<ul>
+<li>Porfirio Díaz ruled for more than 30 years. This period is the <b>Porfiriato</b>. Elections were not free.</li>
+<li>A few people owned most of the land, in large estates called <b>haciendas</b>. Many peasants had little or no land.</li>
+<li>Francisco Madero called for revolt in his Plan of San Luis Potosí. Fighting began on 20 November 1910. Díaz left in 1911.</li>
+<li>Madero wanted free elections. Emiliano Zapata wanted land for peasants.</li>
+<li>The fighting went on for years. The 1917 Constitution tried to answer the demands.</li>
+</ul>
+<p class="mix"><b>Do not mix up:</b> the main cause is land and unfair rule. A foreign invasion did not start this revolution.</p>
+<label class="tick"><input type="checkbox" data-tick="b1-mex10"> I can explain this</label>
+</div>
+
+<div class="card fc" id="b1-rus17" data-tick="b1-rus17">
+<div class="tags"><span class="tag g">In the test</span><span class="tag b">Revolutions</span></div>
+<h3>Russia 1917</h3>
+<ul>
+<li>The Tsar, Nicholas II, held all the power. Most people were poor peasants or workers.</li>
+<li>The First World War went badly. Many soldiers died and there was little bread in the cities.</li>
+<li>Early 1917: bread protests grew, the army joined the people, and the Tsar gave up the throne.</li>
+<li>Later in 1917: the Bolsheviks, led by Lenin, took power. They promised peace, bread and land.</li>
+<li>A civil war followed.</li>
+</ul>
+<p class="mix"><b>Do not mix up:</b> the Tsar fell first. The Bolsheviks took power later in the same year.</p>
+<label class="tick"><input type="checkbox" data-tick="b1-rus17"> I can explain this</label>
+</div>
+
+<div class="card fc" id="b1-chi49" data-tick="b1-chi49">
+<div class="tags"><span class="tag g">In the test</span><span class="tag b">Revolutions</span></div>
+<h3>China 1949</h3>
+<ul>
+<li>Most people were poor peasants. Many rented land from landlords.</li>
+<li>The 1911 Revolution ended the Qing dynasty. Competing governments and warlords divided China. In 1927 a civil war began between the Nationalists and the Communists. This war was interrupted by the war against Japan, which invaded China in 1937.</li>
+<li>Japan invaded China in 1937. War and hunger hurt the peasants most.</li>
+<li>Many peasants supported the Communists, who promised land.</li>
+<li>On 1 October 1949 Mao Zedong announced the People's Republic of China. The Nationalists went to Taiwan.</li>
+</ul>
+<p>Other dates can be used (1911, 1927). This course focuses on 1949.</p>
+<p class="mix"><b>Do not mix up:</b> 1911 ended the empire. 1949 is when the Communists won.</p>
+<label class="tick"><input type="checkbox" data-tick="b1-chi49"> I can explain this</label>
+</div>
+
+<div class="card fc" id="b1-revjudge" data-tick="b1-revjudge">
+<div class="tags"><span class="tag g">In the test</span><span class="tag b">Revolutions</span></div>
+<h3>What did revolutions change?</h3>
+<ul>
+<li>Ask two questions: what changed, and what stayed the same?</li>
+<li>Changes: land and rights promised in Mexico, a new government in Russia, a new state in China.</li>
+<li>All three used violence. People died and many lived in fear.</li>
+<li>To judge peace, use the three types of violence and the two kinds of peace.</li>
+<li>A good essay has a judgement, one main cause with a fact, an example of violence, and what happened afterwards.</li>
+</ul>
+<p class="mix"><b>Do not mix up:</b> a new government does not mean positive peace. Look at justice and rights.</p>
+<label class="tick"><input type="checkbox" data-tick="b1-revjudge"> I can explain this</label>
+</div>
+
+<div class="card fc" id="b1-wwi" data-tick="b1-wwi">
+<div class="tags"><span class="tag g">In the test</span><span class="tag b">First World War</span></div>
+<h3>Causes of the First World War</h3>
+<div class="scroll"><table>
+<tr><th>Long-term cause</th><th>Meaning</th></tr>
+<tr><td><b>Militarism</b></td><td>Arms race and big armies</td></tr>
+<tr><td><b>Alliances</b></td><td>Two main groupings formed, but their agreements did not make a general war automatic</td></tr>
+<tr><td><b>Imperialism</b></td><td>Rivalry for colonies</td></tr>
+<tr><td><b>Nationalism</b></td><td>Pride in the nation and rivalry between nations</td></tr>
+</table></div>
+<ul>
+<li><b>Trigger:</b> on 28 June 1914 a Bosnian Serb nationalist killed Archduke Franz Ferdinand in Sarajevo.</li>
+<li>Austria-Hungary declared war on Serbia. The alliances helped widen the conflict, but they did not make a general war automatic.</li>
+</ul>
+<p class="mix"><b>Do not mix up:</b> Sarajevo is the spark. The four causes are the dry wood.</p>
+<label class="tick"><input type="checkbox" data-tick="b1-wwi"> I can explain this</label>
+</div>
+
+<div class="card fc" id="b1-total" data-tick="b1-total">
+<div class="tags"><span class="tag g">In the test</span><span class="tag b">First World War</span></div>
+<h3>Total war</h3>
+<ul>
+<li><b>Total war</b> uses the whole society: factories, food, workers, women's work and propaganda.</li>
+<li>Western Front: trenches, mud, machine guns and gas. Armies lost thousands of men for very little land. The Battle of the Somme in 1916 is an example.</li>
+<li>Home front: rationing, war jobs and propaganda.</li>
+<li>Civilians suffered too. From spring 1915 through autumn 1916, Ottoman authorities committed the Armenian genocide. Many Armenians were killed in massacres or died during deportations from starvation, disease and exposure.</li>
+<li>Soldier-poets, such as Wilfred Owen, show the war from the soldier's view.</li>
+</ul>
+<p class="mix"><b>Do not mix up:</b> Total war involves the whole society and economy. Civilians can also be targets. Earlier wars also harmed civilians, but usually involved a smaller part of society.</p>
+<label class="tick"><input type="checkbox" data-tick="b1-total"> I can explain this</label>
+</div>
+
+<div class="card fc" id="b1-paris" data-tick="b1-paris">
+<div class="tags"><span class="tag g">In the test</span><span class="tag b">First World War</span></div>
+<h3>Paris 1919: the treaty and the League</h3>
+<ul>
+<li>Fourteen Points: US President Wilson's plan for peace, from 1918. It included a League of Nations.</li>
+<li>The Big Three at Paris: Wilson (USA), Clemenceau (France) and Lloyd George (Britain). German delegates had no seat at the main talks. They later objected to the terms.</li>
+<li><b>Treaty of Versailles</b> (1919): Germany lost land, had a small army and had to pay reparations. Article 231 said Germany and its allies accepted responsibility for Allied losses and damage caused by the war, which the treaty linked to their aggression. It helped provide the legal basis for reparations. Many Germans read it as a statement of sole war guilt, although it did not say Germany alone caused the war. Many Germans felt humiliated.</li>
+<li><b>League of Nations</b> (1920): countries would settle quarrels by talking. The USA never joined the League of Nations.</li>
+</ul>
+<p class="mix"><b>Do not mix up:</b> the Fourteen Points were Wilson's plan. The Treaty of Versailles was the real treaty, and it was harder on Germany.</p>
+<label class="tick"><input type="checkbox" data-tick="b1-paris"> I can explain this</label>
+</div>
+
+<div class="card fc" id="b1-interwar" data-tick="b1-interwar">
+<div class="tags"><span class="tag g">In the test</span><span class="tag b">First World War</span></div>
+<h3>The 1920s and the crash of 1929</h3>
+<ul>
+<li>1923: <b>hyperinflation</b> in Germany. Prices rose so fast that savings lost their value.</li>
+<li>1924: the Dawes Plan. US loans and lower payments helped Germany's economy recover. 1925: the Locarno treaties. Countries in the west of Europe agreed to respect their borders.</li>
+<li>October 1929: the Wall Street crash. Banks failed, trade fell and millions lost their jobs. The crash helped deepen the Great Depression.</li>
+<li>Unemployment and anger helped extreme parties, such as the Nazis.</li>
+<li>3Rs: there was some reconstruction, but resolution was weak.</li>
+</ul>
+<p class="mix"><b>Do not mix up:</b> 1923 was a crisis of prices in Germany. 1929 was a crisis of the world economy.</p>
+<label class="tick"><input type="checkbox" data-tick="b1-interwar"> I can explain this</label>
+</div>
+
+<div class="card fc" id="b1-const" data-tick="b1-const">
+<div class="tags"><span class="tag g">In the test</span><span class="tag b">Mexico after the revolution</span></div>
+<h3>The Constitution of 1917</h3>
+<ul>
+<li>Approved on 5 February 1917, after years of revolution.</li>
+<li><b>Article 3:</b> education. Free and secular (no control by the Church).</li>
+<li><b>Article 27:</b> the nation has original rights to land, water and underground resources such as oil. It supported land reform.</li>
+<li><b>Article 123:</b> workers' rights. An eight-hour day, the right to strike, and unions.</li>
+<li>It promised a lot. Many promises took years to reach people, and some never did.</li>
+</ul>
+<p class="mix"><b>Do not mix up:</b> 3 is school, 27 is land, 123 is work.</p>
+<label class="tick"><input type="checkbox" data-tick="b1-const"> I can explain this</label>
+</div>
+
+<div class="card fc" id="b1-cris" data-tick="b1-cris">
+<div class="tags"><span class="tag g">In the test</span><span class="tag b">Mexico after the revolution</span></div>
+<h3>Cristero War and the PNR</h3>
+<ul>
+<li>President Calles enforced the Constitution's rules against the Church. Catholic rebels, the <b>Cristeros</b>, fought the army from 1926 to 1929. A settlement ended the main fighting in 1929, but Church-state conflict continued.</li>
+<li>1929: Calles founded the <b>PNR</b>, a national party for the revolutionary leaders. It brought stability, and it kept power in one party. Later it became the PRI.</li>
+<li><b>Maximato</b> (1928 to 1934): Calles stayed the real leader while other men were president.</li>
+<li>Stability without freedom is negative peace.</li>
+</ul>
+<p class="mix"><b>Do not mix up:</b> the Cristeros were rebels against the government. The PNR was the party of the government.</p>
+<label class="tick"><input type="checkbox" data-tick="b1-cris"> I can explain this</label>
+</div>
+
+<div class="card fc" id="b1-card" data-tick="b1-card">
+<div class="tags"><span class="tag g">In the test</span><span class="tag b">Mexico after the revolution</span></div>
+<h3>Cárdenas</h3>
+<ul>
+<li>President from 1934 to 1940. He ended the control of Calles, who was forced into exile in 1936.</li>
+<li><b>Land reform:</b> he gave land to peasant communities (ejidos).</li>
+<li><b>Oil, 1938:</b> the government expropriated foreign oil companies. Pemex was established later that year.</li>
+<li>He worked with unions and expanded schools.</li>
+<li>3Rs: land reform addressed a cause of the revolution. Oil expropriation expanded national control of resources. A strong ruling party still limited freedom.</li>
+</ul>
+<p class="mix"><b>Do not mix up:</b> the 1917 Constitution made promises. Cárdenas carried out major land reform and nationalised oil.</p>
+<label class="tick"><input type="checkbox" data-tick="b1-card"> I can explain this</label>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="b2" class="block" data-block="b2">
+<h2><small>Block 2 &middot; Modules 5 to 8 &middot; Sessions 28 to 46 &middot; Test expected Wed 17 Mar</small>Partial 2</h2>
+<p class="lead">The Second World War and dictatorships, human rights, the Cold War, and social movements in Mexico.</p>
+<figure class="diagram" role="img" aria-label="Partial 2 timeline: war began in Europe in 1939; the UN was founded in 1945; the Universal Declaration was adopted in 1948; the Cuban Missile Crisis was in 1962; Tlatelolco was in 1968; the Halconazo was in 1971.">
+<svg viewBox="0 0 440 450" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<text class="d-title" x="18" y="28">Partial 2 timeline</text><path class="d-line" d="M54 60V423"/>
+<g><circle class="d-accent" cx="54" cy="75" r="9"/><text class="d-label" x="82" y="72">1939</text><text class="d-small" x="82" y="94">War begins in Europe</text></g>
+<g><circle class="d-accent" cx="54" cy="140" r="9"/><text class="d-label" x="82" y="137">1945</text><text class="d-small" x="82" y="159">UN founded; war ends</text></g>
+<g><circle class="d-accent" cx="54" cy="205" r="9"/><text class="d-label" x="82" y="202">1948</text><text class="d-small" x="82" y="224">Human Rights Declaration</text></g>
+<g><circle class="d-accent" cx="54" cy="270" r="9"/><text class="d-label" x="82" y="267">1962</text><text class="d-small" x="82" y="289">Cuban Missile Crisis</text></g>
+<g><circle class="d-accent" cx="54" cy="335" r="9"/><text class="d-label" x="82" y="332">1968</text><text class="d-small" x="82" y="354">Tlatelolco</text></g>
+<g><circle class="d-accent" cx="54" cy="400" r="9"/><text class="d-label" x="82" y="397">1971</text><text class="d-small" x="82" y="419">The Halconazo</text></g>
+</svg><figcaption>Dates already covered in this block.</figcaption></figure>
+<div class="panes" data-block="b2">
+<div class="pane facts on" data-pane="facts">
+
+<div class="card">
+<h3>What is in the test</h3>
+<div class="scroll"><table>
+<tr><th>Topic</th><th>Can you do this?</th></tr>
+<tr><td><a href="#b2-fasc" class="gl">Fascist Italy and Nazi Germany</a></td><td>Describe how a state takes control and name the three types of violence in it</td></tr>
+<tr><td><a href="#b2-stal" class="gl">Stalin and Japan</a></td><td>Say what these regimes had in common with the others</td></tr>
+<tr><td><a href="#b2-appease" class="gl">Appeasement</a></td><td>Explain Munich and the start of the war</td></tr>
+<tr><td><a href="#b2-civ" class="gl">The Holocaust and civilians</a></td><td>Explain the steps, and use sources with care</td></tr>
+<tr><td><a href="#b2-mexww2" class="gl">Mexico and the end of the war</a></td><td>Say why and how Mexico joined, and what ended the war</td></tr>
+<tr><td><a href="#b2-hr" class="gl">Human rights and the UN</a>, <a href="#b2-law" class="gl">law and rebuilding</a></td><td>Explain the Declaration, Nuremberg and the Marshall Plan</td></tr>
+<tr><td><a href="#b2-cw" class="gl">Origins of the Cold War</a>, <a href="#b2-arms" class="gl">arms race</a>, <a href="#b2-proxy" class="gl">proxy wars</a>, <a href="#b2-cuba" class="gl">Cuba 1962</a>, <a href="#b2-cwl" class="gl">lessons</a></td><td>Explain why the superpowers did not fight directly</td></tr>
+<tr><td><a href="#b2-miracle" class="gl">Mexican Miracle</a>, <a href="#b2-tlat" class="gl">Tlatelolco 1968</a>, <a href="#b2-seventies" class="gl">the 1970s</a></td><td>Use structural violence and different perspectives</td></tr>
+</table></div>
+<p><b>Not in the test:</b> battle details, the names of minor leaders, and years other than the key years in the study guide.</p>
+<p>The essay: choose one topic (Nazi Germany, the Cold War, or Mexico in 1968). Explain one main cause, how violence was used, and whether what came afterwards helped create peace.</p>
+</div>
+
+<div class="card fc" id="b2-fasc" data-tick="b2-fasc">
+<div class="tags"><span class="tag g">In the test</span><span class="tag b">Dictatorships</span></div>
+<h3>Fascist Italy and Nazi Germany</h3>
+<ul>
+<li><b>Fascism:</b> one party, one all-powerful leader, extreme nationalism, no free opposition, propaganda and violence against enemies.</li>
+<li>Italy: Mussolini became prime minister after the March on Rome in 1922. The king appointed him under pressure from the Fascists.</li>
+<li>Germany: Hitler became chancellor in 1933. His government dismantled German democracy over the next year and a half. The Nazis taught racism and hatred of Jews.</li>
+<li>Nuremberg Laws, 1935: Jews lost full citizenship. The laws banned marriage between Jews and people classified as German.</li>
+<li>Violence: direct (terror and camps), structural (racist laws), cultural (propaganda that made hate look normal).</li>
+</ul>
+<p class="mix"><b>Do not mix up:</b> fascism puts the state and the leader first. Nazism added racism as state policy.</p>
+<label class="tick"><input type="checkbox" data-tick="b2-fasc"> I can explain this</label>
+</div>
+
+<div class="card fc" id="b2-stal" data-tick="b2-stal">
+<div class="tags"><span class="tag g">In the test</span><span class="tag b">Dictatorships</span></div>
+<h3>Stalin and Japan</h3>
+<ul>
+<li><b>USSR:</b> Stalin ruled as a dictator. The state ran the economy and forced farmers into state farms. Millions were sent to prison camps (the Gulag). The Great Terror came in the late 1930s.</li>
+<li><b>Japan:</b> in the 1930s military leaders controlled the government. Japan invaded Manchuria in 1931 and China in 1937. Propaganda praised the emperor and the army.</li>
+<li>What they share with Italy and Germany: an all-powerful state, propaganda, fear and no free opposition.</li>
+</ul>
+<p class="mix"><b>Do not mix up:</b> the USSR was communist and Italy and Germany were fascist. The methods of control looked alike.</p>
+<label class="tick"><input type="checkbox" data-tick="b2-stal"> I can explain this</label>
+</div>
+
+<div class="card fc" id="b2-appease" data-tick="b2-appease">
+<div class="tags"><span class="tag g">In the test</span><span class="tag b">The Second World War</span></div>
+<h3>Appeasement and the road to war</h3>
+<ul>
+<li><b>Appeasement</b> means giving in to a dictator to avoid war.</li>
+<li>Hitler broke the Treaty of Versailles step by step: the Rhineland (1936) and Austria (1938).</li>
+<li><b>Munich, September 1938:</b> Britain and France let Germany take the Sudetenland from Czechoslovakia. Czechoslovakia was not at the table.</li>
+<li>March 1939: Hitler took the rest of Czechoslovakia. 1 September 1939: Germany invaded Poland. Britain and France declared war. The war lasted until 1945.</li>
+<li>Question for essays: was there a moment to stop Hitler?</li>
+</ul>
+<p class="mix"><b>Do not mix up:</b> Munich gave away a part of Czechoslovakia. The invasion of Poland began the war.</p>
+<label class="tick"><input type="checkbox" data-tick="b2-appease"> I can explain this</label>
+</div>
+
+<div class="card fc" id="b2-civ" data-tick="b2-civ">
+<div class="tags"><span class="tag g">In the test</span><span class="tag b">The Second World War</span></div>
+<h3>The Holocaust and civilians</h3>
+<ul>
+<li>Nazi Germany and its allies and collaborators murdered about six million Jews in the Holocaust. The Nazi regime also persecuted and murdered Roma, people with disabilities, political opponents and others.</li>
+<li>The persecution grew over time. It included propaganda, racist laws, exclusion, ghettos and mass killing.</li>
+<li>Nazi propaganda helped make antisemitism seem acceptable. This is one way to apply the idea of cultural violence to this history.</li>
+<li>Some people helped. Gilberto Bosques, the Mexican consul in Marseille, gave visas to many refugees.</li>
+<li>In sources, ask: who is speaking? Whose voice is missing?</li>
+</ul>
+<p class="mix"><b>Do not mix up:</b> the Holocaust was the systematic, state-sponsored persecution and murder of six million Jews by Nazi Germany and its allies and collaborators. Bombing and hunger also killed many civilians in the war, in a different way.</p>
+<label class="tick"><input type="checkbox" data-tick="b2-civ"> I can explain this</label>
+</div>
+
+<div class="card fc" id="b2-mexww2" data-tick="b2-mexww2">
+<div class="tags"><span class="tag g">In the test</span><span class="tag b">The Second World War</span></div>
+<h3>Mexico and the end of the war</h3>
+<ul>
+<li>Mexico entered the war in May 1942, after German submarines sank Mexican oil ships.</li>
+<li><b>Escuadrón 201</b> was a Mexican air squadron. It fought in the Philippines in 1945, with US forces.</li>
+<li>August 1945: the USA dropped atomic bombs on Hiroshima (6 August) and Nagasaki (9 August). Japan announced its surrender in August 1945 and signed the formal surrender in September.</li>
+<li>The debate: did the bombings help end the war quickly? They killed very many civilians.</li>
+<li>The end of the war gave negative peace. Positive peace needed more.</li>
+</ul>
+<p class="mix"><b>Do not mix up:</b> Hiroshima came first, on 6 August. Nagasaki came three days later.</p>
+<label class="tick"><input type="checkbox" data-tick="b2-mexww2"> I can explain this</label>
+</div>
+
+<div class="card fc" id="b2-hr" data-tick="b2-hr">
+<div class="tags"><span class="tag g">In the test</span><span class="tag b">Human rights and rebuilding</span></div>
+<h3>Human rights and the United Nations</h3>
+<ul>
+<li>The <b>United Nations</b> was founded in 1945 to prevent war and support international cooperation. Five states hold permanent seats on its Security Council.</li>
+<li>The <b>Universal Declaration of Human Rights</b> was adopted on 10 December 1948. It is not a treaty. It helped shape binding human rights treaties and national laws. Some of its principles are now part of international law.</li>
+<li>Article 3: the right to life, liberty and security. Article 5: no torture. Article 26: the right to education.</li>
+<li>Hard question: who acts when a state breaks these rights? There is no single world police force. Courts and UN bodies can act, but enforcement depends on states and treaties.</li>
+</ul>
+<p class="mix"><b>Do not mix up:</b> the UN is the organisation. The Declaration is the document.</p>
+<label class="tick"><input type="checkbox" data-tick="b2-hr"> I can explain this</label>
+</div>
+
+<div class="card fc" id="b2-law" data-tick="b2-law">
+<div class="tags"><span class="tag g">In the test</span><span class="tag b">Human rights and rebuilding</span></div>
+<h3>Law and rebuilding after 1945</h3>
+<ul>
+<li><b>Nuremberg trials</b> (1945 to 1946): an international court tried the leaders of Nazi Germany. The idea: leaders are responsible for their crimes. Tokyo trials did this for Japan.</li>
+<li><b>Marshall Plan:</b> proposed in 1947, US money from 1948 to rebuild Western Europe. This is reconstruction.</li>
+<li>After 1919, The Treaty of Versailles imposed reparations and military limits on Germany. US loans later supported German recovery. After 1945, the Marshall Plan helped rebuild Western Europe.</li>
+<li>3Rs for Europe: reconstruction was strong, reconciliation was slow, and Europe was soon split by the Cold War.</li>
+</ul>
+<p class="mix"><b>Do not mix up:</b> Nuremberg is about justice for crimes. The Marshall Plan is about rebuilding the economy.</p>
+<label class="tick"><input type="checkbox" data-tick="b2-law"> I can explain this</label>
+</div>
+
+<div class="card fc" id="b2-cw" data-tick="b2-cw">
+<div class="tags"><span class="tag g">In the test</span><span class="tag b">The Cold War</span></div>
+<h3>Origins of the Cold War</h3>
+<figure class="diagram" role="img" aria-label="Simplified Cold War bloc diagram: the USA led the Western bloc and the USSR led the Eastern bloc. They competed without fighting a direct war against each other.">
+<svg viewBox="0 0 440 190" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<rect class="d-dark" x="12" y="28" width="190" height="105" rx="12"/><text x="107" y="64" text-anchor="middle" fill="#fff" class="d-label">USA</text><text x="107" y="92" text-anchor="middle" fill="#fff" class="d-small">Western bloc</text><text x="107" y="116" text-anchor="middle" fill="#fff" class="d-small">NATO</text>
+<rect class="d-accent" x="238" y="28" width="190" height="105" rx="12"/><text class="d-label" x="333" y="64" text-anchor="middle">USSR</text><text class="d-small" x="333" y="92" text-anchor="middle">Eastern bloc</text><text class="d-small" x="333" y="116" text-anchor="middle">Warsaw Pact</text>
+<path class="d-line" d="M204 80H236"/><text class="d-small" x="220" y="164" text-anchor="middle">Rivalry and arms competition</text>
+</svg><figcaption>This is a simplified diagram. The fact card gives the dates and context.</figcaption></figure>
+<ul>
+<li>The USA and the USSR were allies against Nazi Germany. After 1945 they became rivals.</li>
+<li>USA: capitalism and democracy. USSR: communism and one-party rule.</li>
+<li>The world became <b>bipolar</b>: two blocs. Europe was divided by the Iron Curtain.</li>
+<li>Berlin Blockade, 1948 to 1949: the USSR closed the routes to West Berlin. The West sent supplies by air.</li>
+<li><b>NATO</b> (1949) was the Western alliance. The <b>Warsaw Pact</b> (1955) was the Eastern alliance.</li>
+<li>The Cold War: tension and rivalry, with no direct war between the two superpowers.</li>
+</ul>
+<p class="mix"><b>Do not mix up:</b> NATO is the West. The Warsaw Pact is the East.</p>
+<label class="tick"><input type="checkbox" data-tick="b2-cw"> I can explain this</label>
+</div>
+
+<div class="card fc" id="b2-arms" data-tick="b2-arms">
+<div class="tags"><span class="tag g">In the test</span><span class="tag b">The Cold War</span></div>
+<h3>The arms race</h3>
+<ul>
+<li>Both sides built nuclear weapons. <b>Deterrence</b>: each side feared a nuclear reply, so neither attacked.</li>
+<li>Space race: the USSR launched Sputnik in 1957 and put Yuri Gagarin in space in 1961.</li>
+<li>1955: Bertrand Russell and Albert Einstein warned that a war with hydrogen bombs could end human life.</li>
+<li><b>Non-Proliferation Treaty</b> (opened in 1968): states without nuclear weapons promise not to build them. The nuclear states promise to work for disarmament.</li>
+<li>Deterrence gives negative peace, with danger.</li>
+</ul>
+<p class="mix"><b>Do not mix up:</b> deterrence keeps peace by fear. Trust is a different base for peace.</p>
+<label class="tick"><input type="checkbox" data-tick="b2-arms"> I can explain this</label>
+</div>
+
+<div class="card fc" id="b2-proxy" data-tick="b2-proxy">
+<div class="tags"><span class="tag g">In the test</span><span class="tag b">The Cold War</span></div>
+<h3>Proxy wars</h3>
+<ul>
+<li>The superpowers avoided a direct war. In some conflicts, they supported rival sides in other countries' wars. These are <b>proxy wars</b>.</li>
+<li>Korea, 1950 to 1953: the North had Soviet and Chinese support. The South had US and UN support.</li>
+<li>Some later conflicts in Vietnam, Africa and Latin America involved support from rival blocs. Local causes also mattered.</li>
+<li>Poorer countries paid the highest price: deaths, destruction and unstable states.</li>
+<li>The Cold War was cold for the superpowers, and hot for many other people.</li>
+</ul>
+<p class="mix"><b>Do not mix up:</b> in a proxy war, the big powers help others to fight. The big powers do not fight each other.</p>
+<label class="tick"><input type="checkbox" data-tick="b2-proxy"> I can explain this</label>
+</div>
+
+<div class="card fc" id="b2-cuba" data-tick="b2-cuba">
+<div class="tags"><span class="tag g">In the test</span><span class="tag b">The Cold War</span></div>
+<h3>The Cuban Missile Crisis, 1962</h3>
+<ul>
+<li>Castro led a revolution in Cuba in 1959. Cuba became an ally of the USSR.</li>
+<li>October 1962: the USA found Soviet missile sites in Cuba. President Kennedy ordered a naval quarantine against ships with weapons.</li>
+<li>For about 13 days the world feared nuclear war.</li>
+<li>The public deal: the USSR removed its missiles and the USA promised not to invade Cuba. In secret, the USA also agreed to remove its missiles from Turkey.</li>
+<li>Washington feared missiles near its coast. Moscow feared US missiles near its border. Havana feared an invasion.</li>
+</ul>
+<p class="mix"><b>Do not mix up:</b> a quarantine is a blockade of ships. An invasion is an attack on land.</p>
+<label class="tick"><input type="checkbox" data-tick="b2-cuba"> I can explain this</label>
+</div>
+
+<div class="card fc" id="b2-cwl" data-tick="b2-cwl">
+<div class="tags"><span class="tag g">In the test</span><span class="tag b">The Cold War</span></div>
+<h3>Lessons from the Cold War</h3>
+<ul>
+<li><b>Détente</b> (1970s): an easing of tension, with talks and arms control treaties.</li>
+<li>Factors that helped manage tensions: fear of nuclear destruction, talks between leaders, treaties and direct lines of communication.</li>
+<li>Lessons: talk early, small crises can grow, each side has fears, and fear alone is a weak base for peace.</li>
+<li>The superpowers did not fight a direct war against each other. This was negative peace. Many people in other countries still faced conflict and violence.</li>
+</ul>
+<p class="mix"><b>Do not mix up:</b> détente is an easing of tension. Deterrence is peace by fear.</p>
+<label class="tick"><input type="checkbox" data-tick="b2-cwl"> I can explain this</label>
+</div>
+
+<div class="card fc" id="b2-miracle" data-tick="b2-miracle">
+<div class="tags"><span class="tag g">In the test</span><span class="tag b">Social movements in Mexico</span></div>
+<h3>The Mexican Miracle and the PRI</h3>
+<ul>
+<li>From about 1940 to 1970, Mexico had fast economic growth. Cities and industry grew.</li>
+<li>The party that later became the PRI ruled. It was called the PRM from 1938 to 1946. The government controlled the big unions. Real competition in politics was limited.</li>
+<li>Many rural and Indigenous families stayed poor. The gap between rich and poor was large.</li>
+<li>This is <b>structural violence</b>: unfair systems, such as unequal land and wages.</li>
+<li>A growing country can still lack positive peace.</li>
+</ul>
+<p class="mix"><b>Do not mix up:</b> growth means a richer economy. Positive peace needs fair sharing and rights.</p>
+<label class="tick"><input type="checkbox" data-tick="b2-miracle"> I can explain this</label>
+</div>
+
+<div class="card fc" id="b2-tlat" data-tick="b2-tlat">
+<div class="tags"><span class="tag g">In the test</span><span class="tag b">Social movements in Mexico</span></div>
+<h3>Tlatelolco, 1968</h3>
+<ul>
+<li>In 1968 students and others protested for freedom and against repression. The Olympic Games in Mexico City were about to start.</li>
+<li>On 2 October 1968, in the Plaza de las Tres Culturas in Tlatelolco, soldiers and police shot at a crowd.</li>
+<li>The government said armed agitators started the shooting. Witness accounts differed. Some described the meeting as peaceful and said the attack was planned.</li>
+<li>Official figures gave a few dozen deaths. Later estimates vary, and some reach about 300. There is no agreed final total.</li>
+<li>Types: direct (the shooting), structural (no space for free protest), cultural (blaming agitators).</li>
+</ul>
+<p class="mix"><b>Do not mix up:</b> in sources, ask who is speaking and what they want you to believe.</p>
+<label class="tick"><input type="checkbox" data-tick="b2-tlat"> I can explain this</label>
+</div>
+
+<div class="card fc" id="b2-seventies" data-tick="b2-seventies">
+<div class="tags"><span class="tag g">In the test</span><span class="tag b">Social movements in Mexico</span></div>
+<h3>The 1970s: repression and missing voices</h3>
+<ul>
+<li>10 June 1971: the <b>Halconazo</b>. A paramilitary group, the Halcones, attacked a student march in Mexico City.</li>
+<li>The <b>Dirty War</b> (1960s to 1980s): state forces arrested, tortured and disappeared opponents. Disappeared means taken and never seen again.</li>
+<li>Families of the disappeared, often mothers, kept asking for truth and justice.</li>
+<li>Workers and rural groups also organised, and were repressed.</li>
+<li>Ask: whose voices were missing in official stories?</li>
+</ul>
+<p class="mix"><b>Do not mix up:</b> in 1968 soldiers and police attacked. In 1971 a paramilitary group attacked.</p>
+<label class="tick"><input type="checkbox" data-tick="b2-seventies"> I can explain this</label>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="b3" class="block" data-block="b3">
+<h2><small>Block 3 &middot; Modules 9 and 10, project and SA10 &middot; Sessions 47 to 76 &middot; Final exam</small>Final partial</h2>
+<p class="lead">The end of the Cold War, the new world order, globalisation, media and technology, and the project and SA10.</p>
+<figure class="diagram" role="img" aria-label="Final partial timeline: Gorbachev became Soviet leader in 1985; the Berlin Wall opened in 1989; the Soviet Union ended in 1991; Article 27 changed in the early 1990s; NAFTA and the Zapatista uprising began on 1 January 1994; Vicente Fox won in 2000.">
+<svg viewBox="0 0 440 450" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<text class="d-title" x="18" y="28">Final partial timeline</text><path class="d-line" d="M54 60V423"/>
+<g><circle class="d-accent" cx="54" cy="75" r="9"/><text class="d-label" x="82" y="72">1985</text><text class="d-small" x="82" y="94">Gorbachev becomes Soviet leader</text></g>
+<g><circle class="d-accent" cx="54" cy="140" r="9"/><text class="d-label" x="82" y="137">1989</text><text class="d-small" x="82" y="159">Berlin Wall opens</text></g>
+<g><circle class="d-accent" cx="54" cy="205" r="9"/><text class="d-label" x="82" y="202">1991</text><text class="d-small" x="82" y="224">Soviet Union ends</text></g>
+<g><circle class="d-accent" cx="54" cy="270" r="9"/><text class="d-label" x="82" y="267">Early 1990s</text><text class="d-small" x="82" y="289">Article 27 reform</text></g>
+<g><circle class="d-accent" cx="54" cy="335" r="9"/><text class="d-label" x="82" y="332">1994</text><text class="d-small" x="82" y="354">NAFTA; Zapatista uprising</text></g>
+<g><circle class="d-accent" cx="54" cy="400" r="9"/><text class="d-label" x="82" y="397">2000</text><text class="d-small" x="82" y="419">Vicente Fox wins presidency</text></g>
+</svg><figcaption>Dates already covered in this block.</figcaption></figure>
+<div class="panes" data-block="b3">
+<div class="pane facts on" data-pane="facts">
+
+<div class="card">
+<h3>What you need in this block</h3>
+<p>Expected final exam: 120 minutes, four essay questions, you answer two. The date and the scope are set by Tec and your teacher. Check Canvas. The whole-course self-check also covers Blocks 1 and 2.</p>
+<div class="scroll"><table>
+<tr><th>Topic</th><th>Can you do this?</th></tr>
+<tr><td><a href="#b3-cwend" class="gl">End of the Cold War</a></td><td>Explain why it ended, and who gained and lost</td></tr>
+<tr><td><a href="#b3-neo" class="gl">Neoliberalism</a>, <a href="#b3-nafta" class="gl">NAFTA and Mexico</a></td><td>Explain the ideas and the results, and judge structural violence</td></tr>
+<tr><td><a href="#b3-dem" class="gl">Mexican democracy</a></td><td>Explain the change from one-party rule</td></tr>
+<tr><td><a href="#b3-glob" class="gl">Globalisation</a>, <a href="#b3-div" class="gl">digital divide</a></td><td>Name benefits, harms and who is left out</td></tr>
+<tr><td><a href="#b3-alg" class="gl">Media and algorithms</a>, <a href="#b3-tech" class="gl">technology and peace</a></td><td>Give one harm and one help, and explain why</td></tr>
+<tr><td><a href="#b3-action" class="gl">Peace action and project tools</a>, <a href="#b3-sa10" class="gl">SA10 and the film</a></td><td>Describe a peace action and judge if it could work</td></tr>
+</table></div>
+<p><b>Good to know:</b> <a href="#b3-ai" class="gl">the AI traffic light</a>.</p>
+</div>
+
+<div class="card fc" id="b3-cwend" data-tick="b3-cwend">
+<div class="tags"><span class="tag g">In the exam</span><span class="tag b">New world order</span></div>
+<h3>How the Cold War ended</h3>
+<ul>
+<li>1985: Gorbachev became Soviet leader. During his time in office, he introduced <b>glasnost</b> (openness) and <b>perestroika</b> (economic restructuring).</li>
+<li>1989: protests and political change spread across Eastern Europe. The Berlin Wall opened on 9 November.</li>
+<li>December 1991: the Soviet Union ended. Fifteen new states appeared.</li>
+<li>Gains: many Eastern Europeans gained political freedoms and competitive elections. Losses: many people in Russia suffered an economic shock. Cuba lost Soviet support.</li>
+<li>The Cold War rivalry ended, but the threat of nuclear conflict remained. No direct war took place between the superpowers. This was negative peace. Positive peace did not arrive for everyone.</li>
+</ul>
+<p class="mix"><b>Do not mix up:</b> glasnost is political openness. Perestroika is economic change.</p>
+<label class="tick"><input type="checkbox" data-tick="b3-cwend"> I can explain this</label>
+</div>
+
+<div class="card fc" id="b3-neo" data-tick="b3-neo">
+<div class="tags"><span class="tag g">In the exam</span><span class="tag b">New world order</span></div>
+<h3>Neoliberalism</h3>
+<ul>
+<li>The idea: markets should have a larger role in the economy.</li>
+<li>Policies often include <b>privatisation</b> (the state sells companies), lower public spending, <b>free trade</b> and fewer rules.</li>
+<li>In the 1980s, governments in the USA under Reagan and Britain under Thatcher used these ideas.</li>
+<li>Supporters say it brings growth and choice. Critics say it widens the gap between rich and poor.</li>
+<li>Essay question: can unequal results be structural violence?</li>
+</ul>
+<p class="mix"><b>Do not mix up:</b> privatisation is about who owns companies. Free trade is about borders and taxes on goods.</p>
+<label class="tick"><input type="checkbox" data-tick="b3-neo"> I can explain this</label>
+</div>
+
+<div class="card fc" id="b3-nafta" data-tick="b3-nafta">
+<div class="tags"><span class="tag g">In the exam</span><span class="tag b">New world order</span></div>
+<h3>NAFTA and Mexico</h3>
+<ul>
+<li>1980s: after a debt crisis, Mexico opened its economy. It joined GATT in 1986 and sold many state companies.</li>
+<li>Early 1990s: a change to Article 27 ended the land redistribution programme and allowed ejido parcels to be sold under conditions, including approval by the ejido assembly.</li>
+<li><b>1 January 1994:</b> NAFTA began. It created free trade between the USA, Canada and Mexico.</li>
+<li>The same day, the Zapatista uprising began in Chiapas. Indigenous rebels said the new economy left them out.</li>
+<li>Winners: exporting industries. Losers: many small farmers, who faced cheap imports.</li>
+<li>Late 1994: a financial crisis hit Mexico.</li>
+</ul>
+<p class="mix"><b>Do not mix up:</b> NAFTA is a trade agreement between three countries. The Zapatistas were a rebel movement in Chiapas.</p>
+<label class="tick"><input type="checkbox" data-tick="b3-nafta"> I can explain this</label>
+</div>
+
+<div class="card fc" id="b3-dem" data-tick="b3-dem">
+<div class="tags"><span class="tag g">In the exam</span><span class="tag b">New world order</span></div>
+<h3>Mexico and democracy</h3>
+<ul>
+<li>The party that began as the PNR in 1929 and later became the PRI held power until 2000, about 71 years. Elections existed, but they were not fair.</li>
+<li>Reforms in the 1990s made elections fairer. The 1996 reform removed executive control from the IFE's leadership and strengthened its independence.</li>
+<li>2 July 2000: Vicente Fox won the presidency. He was the first president from a party outside the PRI and its predecessors since 1929. This is <b>alternation</b>.</li>
+<li>Democracy helps peace. Violence, corruption and inequality can continue.</li>
+</ul>
+<p class="mix"><b>Do not mix up:</b> alternation means the ruling party changes after a free election. It does not end all violence.</p>
+<label class="tick"><input type="checkbox" data-tick="b3-dem"> I can explain this</label>
+</div>
+
+<div class="card fc" id="b3-glob" data-tick="b3-glob">
+<div class="tags"><span class="tag g">In the exam</span><span class="tag b">Globalisation</span></div>
+<h3>Globalisation</h3>
+<ul>
+<li>Globalisation is the growth of links between countries: trade, migration, money, culture and technology.</li>
+<li>Benefits: cheaper goods, shared ideas, jobs, and families that stay connected.</li>
+<li>Harms: lost jobs, inequality, loss of local culture, and crises that spread fast.</li>
+<li>Winners and losers differ by country, class and skills.</li>
+<li>Always ask: who gains and who is left out?</li>
+</ul>
+<p class="mix"><b>Do not mix up:</b> globalisation is a process. Neoliberalism is a set of policy ideas.</p>
+<label class="tick"><input type="checkbox" data-tick="b3-glob"> I can explain this</label>
+</div>
+
+<div class="card fc" id="b3-div" data-tick="b3-div">
+<div class="tags"><span class="tag g">In the exam</span><span class="tag b">Globalisation</span></div>
+<h3>The digital divide</h3>
+<ul>
+<li>The <b>digital divide</b> is the gap between people who have good internet and devices and people who do not.</li>
+<li>The ITU estimated that 2.1 billion people were offline in 2025. It also revises earlier estimates when new data arrive.</li>
+<li>Causes: cost, no network, low skills, language and gender gaps. Rural areas and poorer countries are most affected.</li>
+<li>The divide is a kind of <b>structural violence</b>, because it limits chances in school, work and public life.</li>
+</ul>
+<p class="mix"><b>Do not mix up:</b> access means you can connect. Skills mean you can use the internet well.</p>
+<label class="tick"><input type="checkbox" data-tick="b3-div"> I can explain this</label>
+</div>
+
+<div class="card fc" id="b3-alg" data-tick="b3-alg">
+<div class="tags"><span class="tag g">In the exam</span><span class="tag b">Media and technology</span></div>
+<h3>Media and algorithms</h3>
+<ul>
+<li>An <b>algorithm</b> is a set of rules that decides what you see online. Many aim to keep your attention.</li>
+<li>Harms: <b>echo chambers</b> (you see mostly views like yours), polarisation, misinformation and hate speech.</li>
+<li>Example: in 2018 UN investigators said Facebook played a determining role in stirring up hate against Rohingya Muslims in Myanmar. They said further study was needed on how online posts affected violence in the real world.</li>
+<li>Test a claim: who said it? What is the evidence? Who benefits?</li>
+<li>Algorithms are not neutral. People choose how they work.</li>
+</ul>
+<p class="mix"><b>Do not mix up:</b> an echo chamber is a lack of different views. Polarisation is groups moving far apart.</p>
+<label class="tick"><input type="checkbox" data-tick="b3-alg"> I can explain this</label>
+</div>
+
+<div class="card fc" id="b3-tech" data-tick="b3-tech">
+<div class="tags"><span class="tag g">In the exam</span><span class="tag b">Media and technology</span></div>
+<h3>Technology and peace</h3>
+<ul>
+<li>Technology can help peace: share testimonies, raise awareness, connect communities and support citizens.</li>
+<li>The same tools can spread hate. The result depends on how people use them and on the systems behind them.</li>
+<li>A strong answer shows both sides: one harm and one help.</li>
+<li>Young people can check sources, report abuse, share peace messages, start campaigns and listen to other views.</li>
+</ul>
+<p class="mix"><b>Do not mix up:</b> awareness means people know about a problem. A peace action changes something.</p>
+<label class="tick"><input type="checkbox" data-tick="b3-tech"> I can explain this</label>
+</div>
+
+<div class="card fc" id="b3-action" data-tick="b3-action">
+<div class="tags"><span class="tag g">In the exam</span><span class="tag b">Project</span></div>
+<h3>Peace action and the project tools</h3>
+<ul>
+<li>A <b>peace action</b> is a practical step that reduces violence or improves wellbeing. Examples: an anti-bullying campaign, a dialogue circle, an inclusion activity.</li>
+<li>Link it to a type: direct (stop bullying), structural (fair access and support), cultural (challenge stereotypes).</li>
+<li><b>Problem statement:</b> one neutral sentence about the problem.</li>
+<figure class="diagram" role="img" aria-label="A stakeholder map places the problem in the centre and asks who is affected, who has power and who is silent. An iceberg below lists events, patterns, systems and mental models.">
+<svg viewBox="0 0 440 500" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<text class="d-title" x="18" y="28">Stakeholder map</text>
+<circle class="d-accent" cx="220" cy="118" r="54"/><text class="d-label" x="220" y="124" text-anchor="middle">Problem</text>
+<rect class="d-card" x="8" y="65" width="112" height="50" rx="8"/><text class="d-small" x="64" y="95" text-anchor="middle">Affected</text>
+<rect class="d-card" x="320" y="65" width="112" height="50" rx="8"/><text class="d-small" x="376" y="95" text-anchor="middle">Power</text>
+<rect class="d-card" x="164" y="194" width="112" height="50" rx="8"/><text class="d-small" x="220" y="224" text-anchor="middle">Silent voices</text>
+<path class="d-line" d="M120 90L168 108M320 90L272 108M220 172V194"/>
+<text class="d-title" x="18" y="287">Project iceberg</text><path d="M18 328H422" stroke="#1d4e89" stroke-width="4"/>
+<path d="M168 328L220 300L272 328L306 470H134Z" fill="#e7edf2" stroke="#1d4e89" stroke-width="2"/>
+<text class="d-small" x="220" y="322" text-anchor="middle">Visible event</text><text class="d-small" x="220" y="367" text-anchor="middle">Patterns</text>
+<text class="d-small" x="220" y="402" text-anchor="middle">Systems</text><text class="d-small" x="220" y="437" text-anchor="middle">Mental models</text>
+</svg><figcaption>The project text remains in the card list below.</figcaption></figure>
+<li><b>Stakeholder map:</b> who is affected, who has power, who is silent.</li>
+<li><b>Iceberg:</b> events, patterns, systems, mental models.</li>
+<li><b>Leverage point:</b> a place where a small change has a big effect. Always check for harm.</li>
+</ul>
+<p class="mix"><b>Do not mix up:</b> the problem statement describes the problem. The action plan says what you will do.</p>
+<label class="tick"><input type="checkbox" data-tick="b3-action"> I can explain this</label>
+</div>
+
+<div class="card fc" id="b3-sa10" data-tick="b3-sa10">
+<div class="tags"><span class="tag g">In the exam</span><span class="tag b">Project</span></div>
+<h3>SA10 and the film reflection</h3>
+<ul>
+<li>SA10 is the final reflection. It is worth 5 points and you upload it to eLumen.</li>
+<li>A strong answer shows how your idea of peace changed. Peace means more than no war.</li>
+<li>It links the history of the 20th century to a problem today, and it covers media and technology (harm and help) and the role of young people.</li>
+<li>It describes your film: the type of violence, the peace action, one concrete scene or problem, and whether the action is realistic.</li>
+<li>Common weakness: good general ideas with too little detail from your own film.</li>
+</ul>
+<p class="mix"><b>Do not mix up:</b> describing the action says what happened. Evaluating it says if it could reduce violence.</p>
+<label class="tick"><input type="checkbox" data-tick="b3-sa10"> I can explain this</label>
+</div>
+
+<div class="card fc" id="b3-ai" data-tick="b3-ai">
+<div class="tags"><span class="tag y">Good to know</span><span class="tag b">Project</span></div>
+<h3>The AI traffic light</h3>
+<ul>
+<li><b>Red:</b> no generative AI. Basic spelling or grammar help only.</li>
+<li><b>Yellow:</b> AI can assist your learning. It cannot write the work.</li>
+<li><b>Green:</b> AI has a set role in the task.</li>
+<li>When you use AI, say so in an Ethical Acknowledgments section.</li>
+<li>Work that is too general and has no personal detail makes a teacher ask for more.</li>
+</ul>
+<p class="mix"><b>Do not mix up:</b> check the colour of the task first. Then decide how to use AI.</p>
+<label class="tick"><input type="checkbox" data-tick="b3-ai"> I can explain this</label>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="all">
+<h2><small>All blocks</small>Whole course</h2>
+<p class="lead">A mixed self-check with questions from all three blocks. Do it near the end of the course, before the final exam.</p>
+<div id="allbox"></div>
+</section>
+
+<section id="progress">
+<h2><small>Only you can see this</small>My progress</h2>
+<p class="lead">Your ticks and scores are saved in this browser. Nothing is sent to anyone.</p>
+<div id="progbox"></div>
+</section>
+
+</main>
+<footer><div class="wrap">PH2009 Fact Guide. Made for the students of PH2009. The test dates and the final exam format are expected and can change. Canvas is always right.</div></footer>
+<script>
+
+/* ===== DATA: topics, questions, words, writing prompts ===== */
+var BLOCKS = {
+  b1: {name:"Partial 1", topics:{viol:"Three types of violence", peace:"Negative and positive peace", "3r":"The 3Rs", think:"Historical thinking", revwhy:"Why revolutions happen", mex10:"Mexico 1910", rus17:"Russia 1917", chi49:"China 1949", revjudge:"What revolutions changed", wwi:"Causes of WWI", total:"Total war", paris:"Paris 1919", interwar:"The 1920s and 1929", "const":"Constitution of 1917", cris:"Cristero War and PNR", card:"Cárdenas"}},
+  b2: {name:"Partial 2", topics:{fasc:"Fascist Italy and Nazi Germany", stal:"Stalin and Japan", appease:"Appeasement", civ:"Holocaust and civilians", mexww2:"Mexico and the end of the war", hr:"Human rights and the UN", law:"Law and rebuilding", cw:"Origins of the Cold War", arms:"The arms race", proxy:"Proxy wars", cuba:"Cuban Missile Crisis", cwl:"Lessons from the Cold War", miracle:"Mexican Miracle", tlat:"Tlatelolco 1968", seventies:"The 1970s"}},
+  b3: {name:"Final partial", topics:{cwend:"End of the Cold War", neo:"Neoliberalism", nafta:"NAFTA and Mexico", dem:"Mexican democracy", glob:"Globalisation", div:"Digital divide", alg:"Media and algorithms", tech:"Technology and peace", action:"Peace action and project tools", sa10:"SA10 and the film", ai:"AI traffic light"}}
+};
+var Q = [];
+/* m = multiple choice (correct answer FIRST, the page shuffles), g = gap fill, x = match */
+function m(b,t,q,o,w){Q.push({b:b,t:t,k:"m",q:q,o:o,w:w});}
+function g(b,t,q,a,w){Q.push({b:b,t:t,k:"g",q:q,a:a,w:w});}
+function x(b,t,q,p,w){Q.push({b:b,t:t,k:"x",q:q,p:p,w:w});}
+
+/* ---------- PARTIAL 1 ---------- */
+m("b1","viol","A town has good schools in rich areas. Schools in poor areas have no teachers and old books. Which type of violence is this?",
+  ["Structural violence","Direct violence","Cultural violence","Negative peace"],
+  "The harm comes from an unfair system, not from one act.");
+m("b1","viol","A joke says that people from one region are lazy, and many people laugh. This is most likely:",
+  ["Cultural violence","Direct violence","Structural violence","Reconstruction"],
+  "Ideas and jokes that make unfair treatment look normal are cultural violence.");
+g("b1","viol","___ violence is harm built into systems, laws and institutions.",["structural"],
+  "Structural violence works through unfair systems, such as unequal access to schools or justice.");
+x("b1","viol","Match each type of violence with its example.",
+  [["Direct violence","A police officer hits a protester"],["Structural violence","Poor families cannot reach a court"],["Cultural violence","A poster says a group is dangerous"]],
+  "Direct harm is visible. Structural harm sits in systems. Cultural harm sits in ideas.");
+
+m("b1","peace","A ceasefire stops the fighting, but the causes of the conflict stay the same. This is:",
+  ["Negative peace","Positive peace","Resolution","Reconstruction"],
+  "Negative peace means the fighting has stopped. The causes are not solved.");
+m("b1","peace","Which situation shows positive peace?",
+  ["Fair laws, safe streets and equal access to schools","A strong army keeps the streets quiet and nobody protests","A ceasefire holds, but poor families still have no homes","Two armies keep a ceasefire by threatening each other"],
+  "Positive peace means justice and fair systems, and not only the end of fighting.");
+m("b1","peace","How did the fighting in the Korean War stop in 1953?",
+  ["With an armistice that stopped the fighting without a peace treaty","With a peace treaty that solved every issue","With a revolution in the South","With a trial of the leaders"],
+  "The armistice stopped the fighting, but no peace treaty followed.");
+
+m("b1","3r","Rebuilding homes, roads and hospitals after a war is:",
+  ["Reconstruction","Reconciliation","Resolution","Deterrence"],
+  "Reconstruction repairs visible and material damage.");
+m("b1","3r","A commission lets victims tell their stories so that trust can grow again. Which R is this?",
+  ["Reconciliation","Reconstruction","Resolution","Revolution"],
+  "Reconciliation heals relationships and rebuilds trust.");
+m("b1","3r","In 1960, what happened at Sharpeville in South Africa?",
+  ["Police killed people who protested against the pass laws","Voters chose Nelson Mandela as president","Soldiers invaded from a neighbouring country","A commission began to hear victims"],
+  "Police killed 69 protesters. It is an example of direct violence under apartheid.");
+g("b1","3r","Reconstruction without ___ lets violence return.",["resolution"],
+  "Without resolution, the root causes stay, so violence can come back.");
+
+m("b1","think","Which standard means giving correct names, facts and examples?",
+  ["Precision","Clarity","Depth","Perspective"],
+  "Precision means specific and correct detail.");
+g("b1","think","The five historical concepts are cause, consequence, perspective, significance and change and ___.",["continuity"],
+  "Change and continuity asks what changed and what stayed the same.");
+
+m("b1","revwhy","Which of these is a trigger of a revolution?",
+  ["A bread shortage that leads to protests in the capital","Land held by very few families for decades","A ruler who stays in power for 30 years","A very large gap between rich and poor"],
+  "A trigger is the event that starts the action. The other options are long-term causes.");
+g("b1","revwhy","A long-term cause builds up over years. The event that starts the action is the ___.",["trigger"],
+  "The trigger explains why the revolution started at that moment.");
+
+m("b1","mex10","Which was a main long-term cause of the Mexican Revolution of 1910?",
+  ["Most land was held by very few people","A foreign army invaded Mexico","The Church ruled the government","An earthquake destroyed the cities"],
+  "Land ownership by a small group, together with unfair rule, was a main cause.");
+m("b1","mex10","What did Francisco Madero call for in 1910?",
+  ["A revolt against Porfirio Díaz","A war against the USA","An end to the Constitution of 1917","A return of the Spanish king"],
+  "Madero's Plan of San Luis Potosí called for revolt on 20 November 1910.");
+g("b1","mex10","Large estates owned by a few rich families were called ___.",["haciendas","hacienda"],
+  "Peasants worked on haciendas and often had no land of their own.");
+
+m("b1","rus17","Which event helped to cause the Russian Revolution of 1917?",
+  ["Defeats in the First World War and a lack of bread","A war against Mexico","A trade treaty with China","A new constitution written by the Tsar"],
+  "War losses and shortages of bread brought protests in 1917.");
+m("b1","rus17","What did the Bolsheviks promise in 1917?",
+  ["Peace, bread and land","Free elections and a new king","More power for the nobles","War until total victory"],
+  "Peace, bread and land appealed to soldiers, workers and peasants.");
+
+m("b1","chi49","Why did many Chinese peasants support the Communists?",
+  ["They promised land and an end to the power of landlords","They promised the return of the old emperor","They paid every peasant with money from Japan","They offered jobs in foreign factories"],
+  "Rural poverty and landlord power made the promise of land strong.");
+m("b1","chi49","What happened on 1 October 1949?",
+  ["Mao Zedong announced the People's Republic of China","The last emperor lost his throne","Japan invaded China","The Nationalists took Beijing"],
+  "Mao proclaimed the People's Republic. The Nationalists went to Taiwan.");
+g("b1","chi49","After their defeat, the Nationalist government moved to the island of ___.",["taiwan"],
+  "The Nationalist government retreated to Taiwan after losing the civil war.");
+
+m("b1","revjudge","To judge if a revolution created positive peace, which question is best?",
+  ["Did injustice and unfair systems go down?","Did the revolution last a long time?","Did the leader win the war?","Did the army become larger?"],
+  "Positive peace is about justice and fair systems.");
+m("b1","revjudge","The three revolutions (Mexico, Russia, China) had one thing in common. What was it?",
+  ["They used violence and caused many deaths","They began with a foreign invasion","They ended with free elections","They started in the same year"],
+  "All three used violence, and all three had inequality as a deep cause.");
+
+m("b1","wwi","Which is a long-term cause of the First World War?",
+  ["An arms race between the great powers","The crash on Wall Street","The Treaty of Versailles","The Russian Revolution"],
+  "Militarism, alliances, imperialism and nationalism are the long-term causes. The others came later.");
+m("b1","wwi","What was the trigger of the First World War?",
+  ["The killing of Archduke Franz Ferdinand in Sarajevo","The invasion of Poland","The sinking of a Mexican ship","The signing of the Treaty of Versailles"],
+  "The killing in Sarajevo on 28 June 1914 started the chain of events.");
+x("b1","wwi","Match each cause of the war with its meaning.",
+  [["Militarism","An arms race and big armies"],["Alliances","A network of agreements between countries. Their terms differed, and war was not automatic."],["Imperialism","Rivalry for colonies"],["Nationalism","Pride in the nation and rivalry between nations"]],
+  "These are the four long-term causes.");
+g("b1","wwi","In 1914 the killing in ___ began the chain of events that led to war.",["sarajevo"],
+  "Sarajevo is the city where the Archduke was killed.");
+
+m("b1","total","What is total war?",
+  ["A war that uses the whole society and economy","A war fought only by professional soldiers","A war that lasts less than one year","A war between two neighbouring countries"],
+  "In total war, factories, food, workers and propaganda all serve the war.");
+m("b1","total","Which battle of 1916 is a symbol of heavy losses for very little land?",
+  ["The Somme","Stalingrad","Waterloo","Trafalgar"],
+  "The Battle of the Somme is a well-known example from the Western Front.");
+
+m("b1","paris","What did the Treaty of Versailles ask of Germany?",
+  ["To lose land, keep a small army and pay reparations","To keep its army and its colonies","To rule France for ten years","To pay nothing and sign a peace plan"],
+  "Germany lost land, had a small army and had to pay reparations.");
+m("b1","paris","Which country never joined the League of Nations?",
+  ["The USA","France","Britain","Italy"],
+  "The US Senate did not ratify the treaty, so the USA never joined the League.");
+m("b1","paris","Who created the Fourteen Points?",
+  ["Woodrow Wilson","Georges Clemenceau","David Lloyd George","Vladimir Lenin"],
+  "Wilson, the US President, presented his plan in 1918.");
+
+m("b1","interwar","What was the main economic problem in Germany in 1923?",
+  ["Hyperinflation made savings lose their value","Mass unemployment after a world crash","A war with Britain over colonies","A strike of every farmer"],
+  "Prices rose so fast that money lost its value.");
+m("b1","interwar","What did the Dawes Plan do?",
+  ["It helped Germany recover with US loans and lower payments","It created the League of Nations","It ended the Great Depression","It gave Germany new colonies"],
+  "The Dawes Plan of 1924 supported German recovery and was a step in reconstruction.");
+g("b1","interwar","The world economic crisis that grew after the crash of 1929 is called the Great ___.",["depression"],
+  "The Great Depression involved bank failures, falling trade and millions without jobs.");
+
+m("b1","const","Which article of the 1917 Constitution is about workers' rights?",
+  ["Article 123","Article 3","Article 27","Article 5"],
+  "Article 123 gave an eight-hour day, the right to strike and unions.");
+m("b1","const","Which article says that land and underground resources belong to the nation?",
+  ["Article 27","Article 3","Article 123","Article 5"],
+  "Article 27 supported land reform and national ownership of resources such as oil.");
+x("b1","const","Match each article with its topic.",
+  [["Article 3","Free, secular education"],["Article 27","Land and underground resources"],["Article 123","Workers' rights"]],
+  "3 is school, 27 is land, 123 is work.");
+
+m("b1","cris","Who fought the Mexican army in the Cristero War?",
+  ["Catholic rebels","Foreign soldiers","Factory workers","University students"],
+  "The Cristeros fought the government after Calles enforced rules against the Church.");
+m("b1","cris","What did Calles found in 1929?",
+  ["The PNR, a party for the revolutionary leaders","A Catholic army for the Cristeros","A union for oil workers","A new national constitution"],
+  "The PNR kept power in one party. It later became the PRI.");
+m("b1","cris","What was the Maximato?",
+  ["Years when Calles stayed the real leader","The presidency of Cárdenas","The army of the Cristeros","A treaty with the Church"],
+  "From 1928 to 1934 other men were president, while Calles kept major political influence.");
+
+m("b1","card","Which action of Cárdenas in 1938 is famous?",
+  ["He expropriated foreign oil companies' assets","He closed the Constitution","He joined the League of Nations","He made peace with the Cristeros"],
+  "The government expropriated foreign oil assets in March 1938. Pemex was established later that year.");
+m("b1","card","What did the land reform of Cárdenas do?",
+  ["It gave land to peasant communities","It gave all land to the Church","It sold ejido land to companies","It returned haciendas to their old owners"],
+  "Land reform addressed one important cause of the revolution.");
+
+/* ---------- PARTIAL 2 ---------- */
+m("b2","fasc","According to this guide, what does fascism put first?",
+  ["The state and the leader","The rights of each person","Free elections","Equal laws for every group"],
+  "Fascism puts the nation, the state and one leader above the individual.");
+m("b2","fasc","Which law of 1935 took German citizenship away from Jews?",
+  ["The Nuremberg Laws","The Treaty of Versailles","The Dawes Plan","The Munich Agreement"],
+  "The Nuremberg Laws made racism part of the law.");
+m("b2","fasc","Nazi propaganda made hatred of Jews look normal. This is an example of:",
+  ["Cultural violence","Structural violence","Positive peace","Reconstruction"],
+  "Ideas and messages that make violence look normal are cultural violence.");
+
+m("b2","stal","Which feature did the USSR under Stalin share with Nazi Germany?",
+  ["A dictator, propaganda and fear of opposition","Free elections and a free press","A fair court for every person","A strong role for the League of Nations"],
+  "Both regimes used terror, propaganda and an all-powerful state.");
+m("b2","stal","What did Japan do in 1931?",
+  ["It invaded Manchuria","It invaded Poland","It attacked Pearl Harbor","It signed the Munich Agreement"],
+  "Japan took Manchuria in 1931 and invaded China again in 1937.");
+g("b2","stal","The Soviet system of prison camps is known as the ___.",["gulag"],
+  "Millions of people were sent to the Gulag under Stalin.");
+
+m("b2","appease","What is appeasement?",
+  ["Giving in to a dictator to avoid war","Fighting a dictator at once","Making a secret alliance","Building a bigger army"],
+  "Britain and France hoped that small concessions would keep the peace.");
+m("b2","appease","What did Britain and France agree at Munich in 1938?",
+  ["Germany could take the Sudetenland","Germany could take Poland","Germany would leave Austria","Czechoslovakia would join the League"],
+  "Czechoslovakia lost its border region and was not at the table.");
+m("b2","appease","Which event began the Second World War in Europe in 1939?",
+  ["Germany invaded Poland","Germany invaded Belgium","Italy invaded Ethiopia","Japan attacked China"],
+  "Britain and France declared war on Germany after the invasion of Poland on 1 September 1939.");
+
+m("b2","civ","Which statement about the Holocaust is correct?",
+  ["Nazi Germany murdered about six million Jews","It was a sudden event that nobody planned","It began with the building of the camps","It only affected soldiers at the front"],
+  "The Holocaust developed over time as Nazi policy became more radical. Propaganda, racist laws, ghettos, mass shootings and killing centres all played a part.");
+m("b2","civ","What did Gilberto Bosques do in Marseille?",
+  ["He gave visas to refugees","He led the Mexican air force","He signed the Munich Agreement","He ran a prison camp"],
+  "Bosques was the Mexican consul. His visas helped many refugees to leave.");
+m("b2","civ","Why does cultural violence matter in the steps towards the Holocaust?",
+  ["Hate propaganda made the later steps seem acceptable","Soldiers refused every order they were given","The laws were never used by the state","Other countries stopped the camps early"],
+  "Cultural violence came first and made direct violence look normal.");
+
+m("b2","mexww2","Why did Mexico enter the Second World War in 1942?",
+  ["German submarines sank Mexican oil ships","Japan invaded Mexican land","The USA ordered Mexico to send an army","The League of Nations asked for help"],
+  "The attacks on the Potrero del Llano and the Faja de Oro led to the declaration of war.");
+m("b2","mexww2","Which Mexican unit fought in the Philippines in 1945?",
+  ["Escuadrón 201","The Red Battalion","Zapata's brigade","The first Cristero army"],
+  "Escuadrón 201 flew with US forces against Japan.");
+g("b2","mexww2","The atomic bomb dropped on 6 August 1945 hit the city of ___.",["hiroshima"],
+  "Hiroshima was hit on 6 August. Nagasaki followed on 9 August.");
+
+m("b2","hr","When was the Universal Declaration of Human Rights adopted?",
+  ["1948","1919","1962","1991"],
+  "The UN General Assembly adopted it on 10 December 1948.");
+m("b2","hr","Which article of the Declaration says that nobody may be tortured?",
+  ["Article 5","Article 3","Article 26","Article 1"],
+  "Article 5 bans torture and cruel, inhuman or degrading treatment. Article 3 is life, liberty and security. Article 26 is education.");
+m("b2","hr","What is a main weakness of the Declaration?",
+  ["It is a declaration, not a treaty, so it has limited direct enforcement","It covers only the countries of Europe","It was signed by only one country","It ended after five years"],
+  "There is no single world police force. Courts and UN bodies can act, but enforcement depends on states and treaties.");
+
+m("b2","law","What was the purpose of the Nuremberg trials?",
+  ["To try the leaders of Nazi Germany for their crimes","To rebuild German cities","To create the United Nations","To end the Cold War"],
+  "The trials of 1945 to 1946 said that leaders are responsible for their crimes.");
+m("b2","law","What was the Marshall Plan?",
+  ["US money to rebuild Western Europe","A military alliance of Western states","A trial of Japanese leaders","A peace treaty with the USSR"],
+  "The plan helped reconstruction after 1945.");
+m("b2","law","Which of the 3Rs does the Marshall Plan mainly show?",
+  ["Reconstruction","Reconciliation","Resolution","Revolution"],
+  "Money for buildings, factories and farms is reconstruction.");
+
+m("b2","cw","What does a bipolar world mean?",
+  ["Two blocs led by two superpowers","Two wars at the same time","Two peace treaties for one war","Two kinds of nuclear weapons"],
+  "After 1945 the USA and the USSR each led a bloc.");
+m("b2","cw","What was the Berlin Blockade?",
+  ["The USSR closed the routes to West Berlin","NATO closed the borders of Berlin","Germany closed its border with Poland","The USA closed the sea routes to Cuba"],
+  "The West answered with an airlift of supplies in 1948 and 1949.");
+m("b2","cw","Which alliance did the USSR lead?",
+  ["The Warsaw Pact","NATO","The League of Nations","The Marshall Plan"],
+  "NATO was the Western alliance of 1949. The Warsaw Pact was the Eastern alliance of 1955.");
+
+m("b2","arms","What is deterrence?",
+  ["Peace kept by the fear of a nuclear reply","Peace kept by a treaty of trust","The end of all weapons","A race to reach the Moon"],
+  "Each side feared a reply, so neither side attacked.");
+m("b2","arms","What is the aim of the Non-Proliferation Treaty?",
+  ["To stop the spread of nuclear weapons","To share nuclear weapons with every state","To end the space race","To start a new arms race"],
+  "States without nuclear weapons promise not to build them. States with nuclear weapons also promise to work towards disarmament.");
+g("b2","arms","The Soviet satellite launched in 1957 was called ___.",["sputnik","sputnik 1"],
+  "Sputnik began the space race.");
+
+m("b2","proxy","What is a proxy war?",
+  ["Big powers support opposite sides in another country's war","A war between the two superpowers","A war that is fought only in space","A war that ends with a treaty at once"],
+  "The superpowers avoided a direct war.");
+m("b2","proxy","Which war between 1950 and 1953 is an example of a proxy war?",
+  ["The Korean War","The Cristero War","The Polish campaign","The Gulf War"],
+  "China sent forces to support North Korea; the USSR also gave support. The USA led the UN force that supported South Korea.");
+
+m("b2","cuba","What did the USA find in Cuba in October 1962?",
+  ["Soviet missile sites","A Chinese army","A new constitution","A Mexican base"],
+  "The missiles could reach US cities, so the crisis began.");
+m("b2","cuba","How did the Cuban Missile Crisis end?",
+  ["The USSR removed its missiles and the USA promised not to invade Cuba","The USA invaded Cuba and removed Castro","Cuba gave up its army and joined NATO","The UN sent soldiers to take the missiles"],
+  "In secret, the USA also agreed to remove its missiles from Turkey.");
+m("b2","cuba","What was the American naval quarantine?",
+  ["A blockade to stop ships with weapons reaching Cuba","A plan to invade Cuba by land","A trade treaty with Cuba","A treaty with Turkey"],
+  "A quarantine is a blockade of ships. It is not an invasion.");
+
+m("b2","cwl","What is détente?",
+  ["An easing of tension with talks and treaties","A new arms race","A kind of alliance","A blockade of a city"],
+  "Détente in the 1970s brought arms control talks.");
+x("b2","cwl","Match each event with its year.",
+  [["The United Nations begins","1945"],["Sputnik is launched","1957"],["The Cuban Missile Crisis","1962"],["Tlatelolco","1968"],["The Halconazo","1971"]],
+  "These are key years of the second half of the century.");
+
+m("b2","miracle","What was the Mexican Miracle?",
+  ["Fast economic growth from about 1940 to 1970","A civil war in the north","The Cristero War","The oil takeover of 1938"],
+  "Cities and industry grew, and many rural families stayed poor.");
+m("b2","miracle","Which is an example of structural violence in the Mexican Miracle?",
+  ["Many rural and Indigenous families stayed poor","The army shot protesters in 1968","A joke about students","A ship sunk by a submarine"],
+  "Unequal land and wages are unfair systems.");
+m("b2","miracle","Which party and its predecessor parties held power during the Mexican Miracle?",
+  ["The party that later became the PRI","The PAN","The PRD","The Communist Party"],
+  "The PNR, PRM and PRI were successive names of the ruling party. Together they held power from 1929 to 2000, about 71 years.");
+
+m("b2","tlat","What happened in Tlatelolco on 2 October 1968?",
+  ["Soldiers and police shot at a crowd","A new president took office","Students won a vote","Workers began a strike"],
+  "The shooting happened just before the Olympic Games began.");
+m("b2","tlat","Which side said that armed agitators started the shooting?",
+  ["The government","Most witnesses","The students","The Olympic committee"],
+  "Witness accounts differed. Some described the meeting as peaceful and said the attack was planned.");
+m("b2","tlat","Blaming the victims as agitators is an example of which type of violence?",
+  ["Cultural violence","Direct violence","Structural violence","Positive peace"],
+  "It is an idea that tries to justify the shooting.");
+
+m("b2","seventies","What was the Halconazo?",
+  ["A paramilitary attack on a student march in 1971","A rebellion in Chiapas","A strike of oil workers","A treaty with the USA"],
+  "The Halcones were a paramilitary group. The attack happened on 10 June 1971.");
+m("b2","seventies","In the Dirty War, what does a disappeared person mean?",
+  ["Taken by state forces or their allies, while the person's fate or location is hidden","Moved to another city by choice","Hidden by the family for safety","Sent into exile with a visa"],
+  "Families, often mothers, kept asking for truth and justice.");
+
+/* ---------- FINAL PARTIAL ---------- */
+m("b3","cwend","What was perestroika?",
+  ["Economic restructuring in the Soviet Union","Political openness and free speech","A military treaty with the USA","A new Soviet flag"],
+  "Perestroika is economic change. Glasnost is political openness.");
+x("b3","cwend","Match each year with the event.",
+  [["1985","Gorbachev becomes Soviet leader; later he introduces reforms"],["1989","The Berlin Wall opens"],["1991","The Soviet Union ends"]],
+  "These three years mark the end of the Cold War.");
+m("b3","cwend","What was glasnost?",
+  ["Political openness and freedom of speech","Economic restructuring","A military treaty with the USA","A new Soviet flag"],
+  "Glasnost is political openness. Perestroika is economic change.");
+m("b3","cwend","On 9 November 1989, what happened in Berlin?",
+  ["The Berlin Wall opened","The Soviet Union ended","The blockade began","NATO was founded"],
+  "The Wall opened during a wave of change in Eastern Europe.");
+m("b3","cwend","The Cold War ended without positive peace for everyone. Why?",
+  ["Many people lost jobs or faced new conflicts","Nuclear weapons were removed everywhere","Every country became a democracy","The UN ended all poverty"],
+  "The superpower rivalry ended. Many people still faced economic shocks and new conflicts.");
+
+m("b3","neo","What is the main idea of neoliberalism?",
+  ["Markets should have a larger role in the economy","The state should plan the whole economy","Trade between countries should be limited","Public spending should grow every year"],
+  "Neoliberal policies support markets with fewer rules.");
+m("b3","neo","Which policy is part of neoliberalism?",
+  ["Privatisation of state companies","More state control of prices","Closed borders for goods","Free housing for all"],
+  "Privatisation means that the state sells companies to private owners.");
+m("b3","neo","Which leaders used neoliberal ideas in the 1980s?",
+  ["Reagan in the USA and Thatcher in Britain","Stalin in the USSR and Mao in China","Cárdenas in Mexico and Wilson in the USA","Gorbachev in the USSR and Fox in Mexico"],
+  "These two governments made the ideas famous.");
+m("b3","neo","What do critics of neoliberalism say?",
+  ["It widens the gap between rich and poor","It stops all trade","It ends private property","It makes states stronger"],
+  "Critics link unequal results to structural violence.");
+
+m("b3","nafta","When did NAFTA begin?",
+  ["1 January 1994","1 January 1986","10 December 1948","2 July 2000"],
+  "NAFTA created free trade between the USA, Canada and Mexico.");
+m("b3","nafta","What happened in Chiapas on the same day?",
+  ["The Zapatista uprising began","A new president took office","A student march was shot at","A new oil company opened"],
+  "The Zapatistas said that changes linked to NAFTA and neoliberal policy left Indigenous people out.");
+m("b3","nafta","Which group faced the most risk from cheap imports under NAFTA?",
+  ["Many small farmers","Large car makers that export","Banks in Mexico City","Foreign investors"],
+  "Many small farmers could not compete with cheap imported maize.");
+g("b3","nafta","In 1986 Mexico joined GATT. This was a step towards free ___.",["trade"],
+  "GATT was a trade organisation. Mexico opened its economy in the 1980s.");
+
+m("b3","dem","For how many years did the PRI and its earlier forms rule Mexico, until 2000?",
+  ["71","25","40","12"],
+  "From 1929 to 2000.");
+m("b3","dem","What was special about Vicente Fox's win in 2000?",
+  ["He was the first president from a party outside the PRI and its predecessors since 1929","He ended all violence in Mexico","He joined NAFTA","He closed the electoral institute"],
+  "The ruling party changed after a free election. This is alternation.");
+m("b3","dem","What does alternation mean?",
+  ["The ruling party changes after a free election","The president rules two terms in a row","Two parties rule together","Elections are cancelled"],
+  "Alternation does not mean that all violence ends.");
+
+m("b3","glob","What is globalisation?",
+  ["Growing links between countries in trade, culture and technology","A war between several continents","A tax on trade between two states","A treaty about nuclear weapons"],
+  "Globalisation is a process with winners and losers.");
+m("b3","glob","Which is a harm linked to globalisation?",
+  ["Jobs lost in some places and a wider gap between rich and poor","Fewer connections between families","Less choice in shops","No spread of ideas"],
+  "Benefits and harms depend on country, class and skills.");
+m("b3","glob","What is the difference between globalisation and neoliberalism?",
+  ["Globalisation is a process. Neoliberalism is a set of policy ideas","They are the same word","Globalisation is a law. Neoliberalism is a war","Globalisation ended in 1991"],
+  "Neoliberal policies can speed up globalisation, but they are not the same thing.");
+
+m("b3","div","What is the digital divide?",
+  ["The gap between people with and without good internet and devices","A broken computer network","A law about digital money","A fight between two social networks"],
+  "It is a gap in access, skills and quality.");
+m("b3","div","Why is the digital divide a form of structural violence?",
+  ["It limits chances in school, work and public life","It stops all news","It makes screens too large","It ends travel"],
+  "An unfair system limits some people's opportunities.");
+m("b3","div","Which statement is correct?",
+  ["Having a connection and knowing how to use it are different things","A connection always means good skills","Skills do not matter online","Only rich countries have a divide"],
+  "Access and skills are both part of the divide.");
+
+m("b3","alg","What is an algorithm in social media?",
+  ["A set of rules that decides what you see","A kind of news website","A type of computer screen","A person who checks all posts"],
+  "Many algorithms aim to keep your attention.");
+m("b3","alg","What is an echo chamber?",
+  ["A place online where you mostly see views like your own","A loud video","A group of experts","A fact-checking website"],
+  "Echo chambers can increase polarisation.");
+m("b3","alg","What did UN investigators say in 2018 about Facebook in Myanmar?",
+  ["It had a determining role in spreading hate against the Rohingya","It stopped all violence against the Rohingya","It was not used in Myanmar","It was closed by the UN in 2018"],
+  "The UN mission described social media's role as significant. It said further study was needed on how online posts affected violence in the real world.");
+m("b3","alg","Which three questions help to test an online claim?",
+  ["Who said it? What is the evidence? Who benefits?","How many likes? How old? How long?","Who shared it? How fast? How loud?","Who is famous? Who is young? Who is rich?"],
+  "These questions help you check source, evidence and interest.");
+
+m("b3","tech","Which sentence gives the best judgement about technology and peace?",
+  ["It can help peace and spread hate, so the result depends on its use","It always creates peace because it connects every person","It always creates violence because it spreads so fast","It has no effect on how people think or act"],
+  "A strong answer shows one harm and one help.");
+m("b3","tech","Which is an example of technology helping peace?",
+  ["Sharing testimonies of victims so that others listen","Spreading false rumours quickly","Sending hate messages in a group chat","Hiding the source of a post"],
+  "Testimonies can build empathy and raise awareness.");
+m("b3","tech","What is the difference between awareness and a peace action?",
+  ["Awareness means people know about a problem. A peace action changes something","They are the same","Awareness is a law. A peace action is a speech","A peace action only happens online"],
+  "A peace action is a practical step that reduces violence or improves wellbeing.");
+
+m("b3","action","Which is a peace action for cultural violence?",
+  ["A campaign that challenges a stereotype","A new camera at the school gate","A rule that bans phones in class","A fine for students who arrive late"],
+  "Cultural violence is about ideas. Challenging stereotypes tackles ideas.");
+m("b3","action","What does a stakeholder map show?",
+  ["Who is affected, who has power and who is silent","The map of a city","The money of a group","The dates of a project"],
+  "It helps you to see all voices in a problem.");
+m("b3","action","Which are the four levels of the iceberg model?",
+  ["Events, patterns, systems and mental models","Dates, names, places and speeches","Causes, results, dates and maps","Leaders, laws, armies and money"],
+  "The iceberg model looks below the visible event.");
+m("b3","action","What is a leverage point?",
+  ["A place where a small change has a big effect","The strongest person in a group","The final day of a project","A tool to make a film"],
+  "Choose a leverage point, and check that the action does not cause harm.");
+
+m("b3","sa10","What is the strongest feature of a good SA10 answer?",
+  ["One concrete scene or problem from your own film","A long list of general ideas about peace","A copy of the course definitions","A list of dates from the Cold War"],
+  "A common weakness is general ideas with too little detail from the film.");
+m("b3","sa10","Where do you upload SA10, and how many points is it worth?",
+  ["eLumen, 5 points","Canvas, 50 points","Email, 10 points","A shared folder, 20 points"],
+  "SA10 is worth 5 points.");
+m("b3","sa10","Which sentence evaluates a peace action?",
+  ["The action is realistic because students can do it in a week, and it could reduce bullying","Our film shows a group of students","We filmed on a Tuesday","The action was our idea"],
+  "Evaluating means judging if the action could reduce violence.");
+
+m("b3","ai","Task colour: yellow. What can you do with AI?",
+  ["Use it as an assistant for learning, but not to write the work","Let it write the whole answer","Never use it for any reason","Use it only for spelling and grammar"],
+  "Yellow means AI may assist. Red means no generative AI.");
+m("b3","ai","If you use AI in a task, what should you do?",
+  ["Say so in an Ethical Acknowledgments section","Hide it from the teacher","Ask a friend to write it again","Use only one sentence from it"],
+  "Transparency is part of academic honesty.");
+
+/* ---------- WORDS (flash cards) ---------- */
+var TERMS = [
+ ["b1","direct violence","Visible harm to people, such as war or assault."],["b1","structural violence","Harm caused by unfair systems and laws."],["b1","cultural violence","Ideas that make violence look normal or right."],
+ ["b1","negative peace","The fighting has stopped."],["b1","positive peace","The causes of violence are also dealt with. There is justice and wellbeing."],["b1","ceasefire","An agreement to stop fighting for a time."],
+ ["b1","reconstruction","Rebuilding what was damaged."],["b1","reconciliation","Healing relationships and rebuilding trust."],["b1","resolution","Dealing with the root causes of a conflict."],
+ ["b1","apartheid","The system of racial separation in South Africa."],["b1","cause","Something that makes another thing happen."],["b1","consequence","A result of an action or event."],
+ ["b1","trigger","The event that starts an action."],["b1","revolution","A deep change in a country's political or social system."],["b1","inequality","A big gap between groups in money, rights or chances."],
+ ["b1","hacienda","A large estate owned by a rich family."],["b1","peasant","A poor farmer who works on land."],["b1","landlord","A person who owns land and lets others use it for rent."],
+ ["b1","Bolshevik","A member of Lenin's party in Russia."],["b1","propaganda","Messages that try to control what people think."],["b1","alliance","An agreement between countries to cooperate or support each other."],
+ ["b1","militarism","Belief in a strong army and in arms races."],["b1","imperialism","When a strong country takes control of other lands."],["b1","nationalism","Strong pride in your own nation."],
+ ["b1","trench","A long hole in the ground where soldiers lived and fought."],["b1","treaty","A written agreement between countries."],["b1","reparations","Money that a defeated country must pay for war damage."],
+ ["b1","inflation","A rise in prices, so that money buys less."],["b1","constitution","The basic law of a country."],["b1","ejido","Land held by a village community in Mexico."],
+ ["b2","dictator","A leader with all the power and no free opposition."],["b2","fascism","A system with one party, one leader and extreme nationalism."],["b2","antisemitism","Hatred of Jews."],
+ ["b2","appeasement","Giving in to a dictator to avoid war."],["b2","ghetto","A closed part of a city where a group is forced to live."],["b2","civilian","A person who is not a soldier."],
+ ["b2","genocide","Acts intended to destroy, in whole or in part, a national, ethnic, racial or religious group."],["b2","surrender","To stop fighting and accept defeat."],["b2","human rights","Basic rights that every person has."],
+ ["b2","declaration","An official statement of ideas or aims."],["b2","tribunal","A court that judges serious crimes."],["b2","aid","Help, often money or goods."],
+ ["b2","superpower","A country with very great military and economic power."],["b2","bloc","A group of countries that work together."],["b2","ideology","A set of beliefs about how society should work."],
+ ["b2","capitalism","An economy where private owners run companies for profit."],["b2","communism","An idea about common ownership and a classless society. Communist states have often had one-party rule."],["b2","deterrence","Keeping peace because each side fears a response to an attack."],
+ ["b2","arms race","A competition to build more weapons."],["b2","proxy war","A war where big powers support other sides."],["b2","blockade","Closing the routes to a place."],
+ ["b2","missile","A weapon that flies to a target."],["b2","détente","An easing of tension between rivals."],["b2","disarmament","Reducing or removing weapons."],
+ ["b2","repression","Using force to stop people from speaking or acting."],["b2","disappeared","Taken by state forces or their allies, while the person's fate or location is hidden."],["b2","massacre","The killing of many people who cannot defend themselves."],
+ ["b2","witness","A person who saw what happened."],["b2","perspective","The way a person or group sees an event."],["b2","significance","How much something matters and why."],
+ ["b3","neoliberalism","The idea that free markets work best."],["b3","privatisation","When the state sells companies to private owners."],["b3","free trade","Trade between countries with few taxes or limits."],
+ ["b3","glasnost","Openness in Soviet politics under Gorbachev."],["b3","perestroika","Economic restructuring in the Soviet Union."],["b3","globalisation","Growing links between countries in trade, culture and technology."],
+ ["b3","migration","People moving from one place to live in another."],["b3","digital divide","The gap between people with and without good internet access."],["b3","algorithm","A set of rules that decides what you see online."],
+ ["b3","echo chamber","A place online where you mostly see views like yours."],["b3","polarisation","When groups move far apart in their views."],["b3","misinformation","False information that is shared."],
+ ["b3","bias","A leaning to one side."],["b3","testimony","A person's own account of what happened to them."],["b3","wellbeing","Being healthy, safe and able to live a good life."],
+ ["b3","citizen","A member of a country with rights and duties."],["b3","youth","Young people."],["b3","peace action","A practical step that reduces violence or improves wellbeing."],
+ ["b3","stakeholder","A person or group that is affected by a problem."],["b3","iceberg model","A tool that looks below an event for patterns, systems and beliefs."],["b3","leverage point","A place where a small change has a big effect."],
+ ["b3","reflection","Thinking carefully about what you learned."],["b3","evaluate","To judge how good or effective something is."],["b3","evidence","Information that you can check and that supports a claim."],
+ ["b3","democracy","A system where people choose their leaders in free elections."],["b3","alternation","The ruling party changes after a free election."],["b3","uprising","A sudden fight by people against those in power."],["b3","empathy","Understanding how another person feels."],["b3","campaign","A planned set of actions to reach a goal."],["b3","stereotype","A simple, fixed idea about a group of people."]
+];
+
+/* ---------- WRITING PROMPTS ---------- */
+var WRITE = [
+ {id:"b1a", b:"b1", words:130, title:"Did the Mexican Revolution help create peace?",
+  q:"Did the Mexican Revolution help create peace? Give one main cause, one example of violence, and say what happened afterwards. Include one reason from the other side.",
+  start:["I think that the revolution ...","One main cause was ..., for example ...","Violence was used when ...","Afterwards, ... However, some people think that ..."],
+  check:["My position is clear in the first sentence","I give one main cause with a fact","I give one example of violence and name its type","I say what happened afterwards (for example the 1917 Constitution or Cárdenas)","I give the other side and my answer","I end with a conclusion"],
+  model:"I think that the Mexican Revolution created negative peace first, and positive peace only slowly. One main cause was land. A few people owned most of the land in large haciendas, and Díaz ruled without free elections. For example, Madero called for revolt in 1910. Violence was used in years of civil war. This was direct violence, but it came from structural violence. Afterwards, the 1917 Constitution promised land in Article 27 and workers' rights in Article 123. Some people think that the revolution failed because the Cristero War and one-party rule came next. However, Cárdenas gave land to peasant communities in the 1930s. So the revolution helped, but positive peace took many years."},
+ {id:"b1b", b:"b1", words:110, title:"Was the peace of 1919 built to last?",
+  q:"Was the peace after the First World War built to last? Use the 3Rs and one fact about Versailles or the 1920s. Include one reason from the other side.",
+  start:["I think that the peace of 1919 ...","The treaty ... for example ...","In the 3Rs, reconstruction ... but resolution ...","Some people think that ... However, ..."],
+  check:["My position is clear","I use the 3Rs correctly","I give a correct fact about the treaty, the League, 1923 or 1929","I give the other side and my answer","I end with a conclusion"],
+  model:"I think that the peace of 1919 was not built to last. The Treaty of Versailles made Germany lose land, keep a small army and pay reparations, and German delegates had no seat at the main talks. They later objected to the terms. This left anger, so resolution was weak. In the 3Rs, there was some reconstruction in the 1920s, for example the Dawes Plan in 1924. Some people think that the League of Nations and the Locarno treaties gave hope. However, the USA never joined the League, and the crash of 1929 helped end the recovery. So reconstruction happened for a short time, but the root causes stayed."},
+ {id:"b2a", b:"b2", words:120, title:"Why did the Cold War not become a direct war?",
+  q:"Why did the Cold War not become a direct war between the USA and the USSR? Give two reasons with facts. Say if this was negative or positive peace.",
+  start:["I think that the main reason was ...","One reason is ..., for example ...","Another reason is ...","This was negative peace because ... However, ..."],
+  check:["My position is clear","I give two reasons with facts (deterrence, treaties, talks, Cuba 1962)","I name negative or positive peace and say why","I give the other side and my answer","I end with a conclusion"],
+  model:"I think that the main reason was deterrence. Both sides had nuclear weapons, so each side feared a nuclear reply. For example, in the Cuban Missile Crisis in 1962 leaders found a deal because the risk was too high. Another reason is that the superpowers fought through proxy wars, for example in Korea, and not directly. Talks and treaties, such as the Non-Proliferation Treaty, also helped. This was negative peace, because the fear of destruction kept the peace and the causes of conflict stayed. However, many people in proxy wars suffered a lot, so the peace was not shared by all."},
+ {id:"b2b", b:"b2", words:120, title:"Tlatelolco and the three types of violence",
+  q:"Use direct, structural and cultural violence to explain what happened at Tlatelolco in 1968. Say whose voice is missing in the government's account.",
+  start:["The direct violence was ...","The structural violence was ...","The cultural violence was ...","The government said that ... However, witnesses said that ..."],
+  check:["I name direct, structural and cultural violence and give one example of each","I give a correct fact (2 October 1968, soldiers and police, the Olympics)","I show two perspectives (government and witnesses)","I say whose voice is missing","I end with a conclusion"],
+  model:"The direct violence was the shooting on 2 October 1968. Soldiers and police shot at a crowd in the Plaza de las Tres Culturas, just before the Olympic Games began. The structural violence was a system with little space for free protest, because one party controlled politics. The cultural violence was the idea that the students were dangerous agitators. The government said that armed agitators started the shooting. Many witnesses described the meeting as peaceful and said the attack was planned. The voices of the students and their families are missing in the official account, and later estimates vary. Some reach about 300 deaths."},
+ {id:"b3a", b:"b3", words:130, title:"Can technology build peace?",
+  q:"Can technology build peace, or does it divide people? Give one harm and one help, and say how algorithms or access shape the result.",
+  start:["I think that technology ...","One harm is ..., for example ...","One help is ..., for example ...","Some people think that ... However, ..."],
+  check:["My position is clear","I give one harm with an example (echo chamber, misinformation, hate speech)","I give one help with an example (testimonies, campaigns)","I explain the role of algorithms or access","I give the other side and my answer","I end with a conclusion"],
+  model:"I think that technology can help peace, but only if people and systems use it well. One harm is that algorithms can create echo chambers. In 2018 UN investigators said Facebook played a determining role in stirring up hate against the Rohingya in Myanmar. They said further study was needed on how online posts affected violence in the real world. One help is that people can share testimonies and start campaigns, which can build empathy. Access also matters, because about 2.1 billion people were offline in the ITU's 2025 estimate. Some people think that technology is neutral. However, some social-media systems are designed to keep our attention. So the result depends on design and use, and young people can check sources and act responsibly."},
+ {id:"b3b", b:"b3", words:130, title:"Free trade in Mexico: more or less structural violence?",
+  q:"Did free trade and privatisation in the 1980s and 1990s reduce or increase structural violence in Mexico? Give one group that gained and one that lost.",
+  start:["I think that these changes ...","One group that gained was ..., because ...","One group that lost was ..., because ...","Supporters say that ... However, critics say that ..."],
+  check:["My position is clear","I use structural violence correctly","I name one winner and one loser with a reason","I give a correct fact (NAFTA, 1994, Article 27, Zapatistas)","I give the other side and my answer","I end with a conclusion"],
+  model:"I think that these changes increased structural violence for some people, even if the economy grew. One group that gained was exporting industries, because NAFTA opened the US market in 1994. One group that lost was many small farmers, because cheap imports made it hard to sell their maize. The change to Article 27 also ended land distribution, and the Zapatistas rose in Chiapas on the same day as NAFTA began. Supporters say that free trade brings growth and choice. However, critics say that the gap between rich and poor grew. So the new system was unfair to those with little land, money or power."}
+];
+
+/* ===== ENGINE ===== */
+(function(){
+var KEY = "ph2009_factguide_v1";
+var S = {};
+try { S = JSON.parse(localStorage.getItem(KEY)) || {}; } catch(e) { S = {}; }
+S.ticks = S.ticks || {}; S.best = S.best || {}; S.stat = S.stat || {}; S.known = S.known || {}; S.write = S.write || {};
+function save(){ try { localStorage.setItem(KEY, JSON.stringify(S)); } catch(e) {} }
+
+function $(s, r){ return (r || document).querySelector(s); }
+function $$(s, r){ return Array.prototype.slice.call((r || document).querySelectorAll(s)); }
+function esc(s){ return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
+function shuffle(a){ a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+function norm(s){ return String(s).toLowerCase().replace(/[^a-z0-9\u00e0-\u00ff ]/g,"").replace(/^(the|a|an) /,"").replace(/\s+/g," ").trim(); }
+function pct(a,b){ return b ? Math.round(100 * a / b) : 0; }
+var uid = 0;
+
+Q.forEach(function(q, i){ q.id = i; });
+
+/* ---- stats ---- */
+function statAdd(q, score){
+  var b = S.stat[q.b] = S.stat[q.b] || {};
+  var t = b[q.t] = b[q.t] || {c:0, n:0};
+  t.c += score; t.n += 1; save();
+}
+
+/* ---- question builder ---- */
+function buildQ(q, n, mode, onMark){
+  var d = document.createElement("div"); d.className = "qitem"; uid++;
+  var h = '<div class="qmeta">' + esc(BLOCKS[q.b].name) + ' &middot; ' + esc(BLOCKS[q.b].topics[q.t]) + '</div>';
+  if (q.k === "m") {
+    var opts = shuffle(q.o.map(function(t, i){ return {t:t, ok:i === 0}; }));
+    h += '<p class="qtext"><b>' + n + '.</b> ' + esc(q.q) + '</p>';
+    opts.forEach(function(o, i){ h += '<label class="opt" data-ok="' + (o.ok ? 1 : 0) + '"><input type="radio" name="r' + uid + '" value="' + i + '"> ' + esc(o.t) + '</label>'; });
+  } else if (q.k === "g") {
+    h += '<p class="qtext"><b>' + n + '.</b> ' + esc(q.q).replace("___", '<input type="text" class="gapin" autocomplete="off" autocapitalize="none" spellcheck="false" aria-label="Your answer">') + '</p>';
+    if (mode === "practice") h += '<button class="minibtn alt" data-act="chk" type="button">Check</button>';
+  } else {
+    var rights = shuffle(q.p.map(function(p){ return p[1]; }));
+    h += '<p class="qtext"><b>' + n + '.</b> ' + esc(q.q) + '</p>';
+    q.p.forEach(function(p, i){
+      h += '<div class="mrow"><span>' + esc(p[0]) + '</span><select data-i="' + i + '"><option value="">Choose...</option>' + rights.map(function(r){ return '<option>' + esc(r) + '</option>'; }).join("") + '</select></div>';
+    });
+    if (mode === "practice") h += '<button class="minibtn alt" data-act="chk" type="button">Check</button>';
+  }
+  h += '<div class="qexp"></div>';
+  d.innerHTML = h;
+  d._q = q; d._done = false;
+  if (mode === "practice") {
+    if (q.k === "m") $$("input", d).forEach(function(r){ r.addEventListener("change", function(){ var s = markQ(d); if (onMark) onMark(q, s); }); });
+    else $("[data-act=chk]", d).addEventListener("click", function(){ if (d._done) return; var s = markQ(d); if (onMark) onMark(q, s); });
+  }
+  return d;
+}
+
+function markQ(d){
+  if (d._done) return d._score;
+  var q = d._q, score = 0, exp = "";
+  if (q.k === "m") {
+    var chosen = $("input:checked", d);
+    $$(".opt", d).forEach(function(l){
+      var inp = $("input", l);
+      if (l.getAttribute("data-ok") === "1") l.classList.add("right");
+      else if (inp.checked) l.classList.add("wrong");
+      inp.disabled = true;
+    });
+    if (chosen && chosen.parentNode.getAttribute("data-ok") === "1") { score = 1; exp = "Correct. "; }
+    else { var right = $(".opt.right", d).textContent.trim(); exp = (chosen ? "Not quite. " : "No answer. ") + "The answer is: " + right + ". "; }
+    exp += q.w;
+  } else if (q.k === "g") {
+    var inp2 = $(".gapin", d);
+    var ans = norm(inp2.value);
+    var ok = q.a.some(function(a){ return norm(a) === ans; });
+    score = ok ? 1 : 0; inp2.disabled = true;
+    exp = (ok ? "Correct. " : "Not quite. The answer is: " + q.a[0] + ". ") + q.w;
+  } else {
+    var good = 0, wrong = [];
+    $$("select", d).forEach(function(sel){
+      var i = +sel.getAttribute("data-i");
+      var row = sel.parentNode;
+      if (sel.value === q.p[i][1]) { good++; row.style.background = "#d8f0e4"; }
+      else { row.style.background = "#f8d2cf"; wrong.push(q.p[i][0] + " = " + q.p[i][1]); }
+      sel.disabled = true;
+    });
+    score = good / q.p.length;
+    exp = (wrong.length ? "Check these: " + wrong.join("; ") + ". " : "All correct. ") + q.w;
+  }
+  d._done = true; d._score = score;
+  $(".qexp", d).textContent = exp;
+  d.classList.add("marked", score === 1 ? "ok-i" : (score === 0 ? "bad-i" : "half-i"));
+  var btn = $("[data-act=chk]", d); if (btn) btn.style.display = "none";
+  statAdd(q, score);
+  return score;
+}
+
+/* ---- pick a mixed set, round-robin over topics ---- */
+function pick(pool, N){
+  var groups = {}, keys = [];
+  shuffle(pool).forEach(function(q){ var k = q.b + "-" + q.t; if (!groups[k]) { groups[k] = []; keys.push(k); } groups[k].push(q); });
+  keys = shuffle(keys);
+  var out = [], i = 0;
+  while (out.length < N && out.length < pool.length) {
+    var k = keys[i % keys.length];
+    if (groups[k].length) out.push(groups[k].shift());
+    i++;
+    if (i > 5000) break;
+  }
+  return shuffle(out);
+}
+function topicName(q){ return BLOCKS[q.b].topics[q.t]; }
+
+/* ---- navigation ---- */
+function showPane(block, name){
+  var wrap = $('.panes[data-block="' + block + '"]'); if (!wrap) return;
+  $$(".pane", wrap).forEach(function(p){ p.classList.toggle("on", p.getAttribute("data-pane") === name); });
+  var tabs = wrap.previousElementSibling && wrap.previousElementSibling.classList.contains("tabs") ? wrap.previousElementSibling : null;
+  if (tabs) $$("button", tabs).forEach(function(b){ b.classList.toggle("on", b.getAttribute("data-pane") === name); });
+}
+function goTo(id){
+  var el = document.getElementById(id); if (!el) return;
+  var pane = el.closest(".pane");
+  if (pane) { var blk = pane.parentNode.getAttribute("data-block"); showPane(blk, pane.getAttribute("data-pane")); }
+  el.scrollIntoView({behavior:"smooth", block:"start"});
+  if (el.classList.contains("fc")) { el.style.outline = "3px solid #f2b705"; setTimeout(function(){ el.style.outline = ""; }, 2200); }
+}
+document.addEventListener("click", function(e){
+  var a = e.target.closest && e.target.closest("a.gl");
+  if (a) { e.preventDefault(); goTo(a.getAttribute("href").slice(1)); }
+});
+
+/* ---- self-check builder (also used for whole course) ---- */
+function buildCheck(box, key, blocks, N, label){
+  var pool = Q.filter(function(q){ return blocks.indexOf(q.b) >= 0; });
+  var best = S.best[key];
+  box.innerHTML =
+    '<p>' + esc(label) + ' You do not see the answers until you press Mark.</p>' +
+    '<p class="crumb">' + (best ? 'Your best score: <b>' + best.pct + '%</b> (' + esc(best.date) + ').' : 'No score yet.') + '</p>' +
+    '<button type="button" data-act="start">Start a new self-check</button><div class="out"></div>';
+  var out = $(".out", box);
+  $("[data-act=start]", box).addEventListener("click", function(){
+    out.innerHTML = "";
+    var list = pick(pool, Math.min(N, pool.length));
+    var qs = document.createElement("div"); qs.className = "card"; out.appendChild(qs);
+    list.forEach(function(q, i){ qs.appendChild(buildQ(q, i + 1, "test")); });
+    var mb = document.createElement("button"); mb.type = "button"; mb.className = "warnb"; mb.textContent = "Mark my self-check";
+    var res = document.createElement("div");
+    out.appendChild(mb); out.appendChild(res);
+    mb.addEventListener("click", function(){
+      var items = $$(".qitem", qs);
+      var un = items.filter(function(d){ return !$(".opt input:checked", d) && !($(".gapin", d) && $(".gapin", d).value) && !($("select", d) && $$("select", d).some(function(s){ return s.value; })); }).length;
+      if (un && !confirm(un + " question(s) have no answer. Mark anyway?")) return;
+      var sum = 0, by = {};
+      items.forEach(function(d){
+        var s = markQ(d); sum += s;
+        var k = d._q.b + "-" + d._q.t;
+        by[k] = by[k] || {c:0, n:0, name:topicName(d._q), id:k}; by[k].c += s; by[k].n++;
+      });
+      mb.style.display = "none";
+      var p = pct(sum, items.length);
+      var date = new Date().toISOString().slice(0, 10);
+      if (!best || p > best.pct) { S.best[key] = {pct:p, date:date}; best = S.best[key]; save(); }
+      var verdict = p >= 85 ? "Ready" : (p >= 65 ? "Nearly there" : "Keep studying");
+      var h = '<div class="resbox"><div class="verdict">' + verdict + '</div>' +
+        '<div class="score"><span><b>' + p + '%</b> ' + (Math.round(sum * 10) / 10) + ' of ' + items.length + '</span><span>Best: <b>' + best.pct + '%</b></span></div>';
+      var keys = Object.keys(by).sort(function(a, b){ return by[a].c / by[a].n - by[b].c / by[b].n; });
+      keys.forEach(function(k){
+        var t = by[k], tp = pct(t.c, t.n);
+        h += '<div class="barlbl"><span>' + esc(t.name) + '</span><span>' + (Math.round(t.c * 10) / 10) + '/' + t.n + '</span></div><div class="bar ' + (tp < 50 ? "low" : (tp < 75 ? "mid" : "")) + '"><i style="width:' + tp + '%"></i></div>';
+      });
+      var weak = keys.filter(function(k){ return by[k].c / by[k].n < 0.7; });
+      if (weak.length) {
+        h += '<h3>Read these again</h3><ul>' + weak.map(function(k){ return '<li><a href="#' + by[k].id + '" class="gl">' + esc(by[k].name) + '</a></li>'; }).join("") + '</ul>';
+      } else h += '<p>Every topic is above 70%. Do another self-check in a few days.</p>';
+      h += '</div>';
+      res.innerHTML = h;
+      var sc = $(".resbox", res); if (sc) sc.scrollIntoView({behavior:"smooth", block:"start"});
+      renderProgress();
+    });
+  });
+}
+
+/* ---- build the panes of each block ---- */
+var CHECKN = {b1:16, b2:16, b3:14};
+$$(".panes").forEach(function(wrap){
+  var b = wrap.getAttribute("data-block");
+  var facts = $(".pane.facts", wrap);
+  /* tabs */
+  var tabs = document.createElement("div"); tabs.className = "tabs"; tabs.setAttribute("role", "tablist");
+  [["facts","Facts"],["practice","Practice"],["words","Words"],["check","Self-check"],["write","Write"]].forEach(function(t, i){
+    var bt = document.createElement("button"); bt.type = "button"; bt.setAttribute("data-pane", t[0]); bt.textContent = t[1];
+    if (i === 0) bt.className = "on";
+    bt.addEventListener("click", function(){ showPane(b, t[0]); });
+    tabs.appendChild(bt);
+  });
+  wrap.parentNode.insertBefore(tabs, wrap);
+  function mk(name){ var p = document.createElement("div"); p.className = "pane"; p.setAttribute("data-pane", name); wrap.appendChild(p); return p; }
+
+  /* practice */
+  var pp = mk("practice");
+  var topicOpts = '<option value="">All topics</option>' + Object.keys(BLOCKS[b].topics).map(function(t){ return '<option value="' + t + '">' + esc(BLOCKS[b].topics[t]) + '</option>'; }).join("");
+  pp.innerHTML = '<p>Choose a topic. After each answer you see if it is right, and why. You can start again as many times as you like.</p>' +
+    '<div class="row"><div><label for="pt-' + b + '">Topic</label><select id="pt-' + b + '">' + topicOpts + '</select></div><button type="button" data-act="go">Start</button></div>' +
+    '<div class="score" style="display:none"><span>Correct: <b class="sc">0</b> of <b class="sn">0</b> answered</span><span class="crumb">There are <b class="sl">0</b> questions in this set.</span></div><div class="card ql" style="display:none"></div>';
+  $("[data-act=go]", pp).addEventListener("click", function(){
+    var t = $("select", pp).value;
+    var pool = Q.filter(function(q){ return q.b === b && (!t || q.t === t); });
+    var list = shuffle(pool);
+    var ql = $(".ql", pp); ql.innerHTML = ""; ql.style.display = "block";
+    var sc = 0, sn = 0;
+    var sbox = $(".score", pp); sbox.style.display = "flex";
+    $(".sl", pp).textContent = list.length; $(".sc", pp).textContent = "0"; $(".sn", pp).textContent = "0";
+    list.forEach(function(q, i){
+      ql.appendChild(buildQ(q, i + 1, "practice", function(qq, s){ sc += s; sn += 1; $(".sc", pp).textContent = Math.round(sc * 10) / 10; $(".sn", pp).textContent = sn; renderProgress(); }));
+    });
+    ql.scrollIntoView({behavior:"smooth", block:"start"});
+  });
+
+  /* words (flash cards) */
+  var wp = mk("words");
+  var terms = TERMS.filter(function(t){ return t[0] === b; });
+  wp.innerHTML = '<p>Say the meaning in your head first. Then turn the card. Press I know it, or Again.</p><div class="score"><span>Known: <b class="kn">0</b> of ' + terms.length + '</span></div>' +
+    '<div class="prompt" tabindex="0" role="button" aria-label="Turn the card"></div>' +
+    '<div class="row"><button type="button" data-act="know">I know it</button><button type="button" class="alt" data-act="again">Again</button><button type="button" class="ghost" data-act="reset">Reset words</button></div>';
+  var deck = [], cur = null, shown = false;
+  function kid(t){ return b + "|" + t[1]; }
+  function next(){
+    deck = terms.filter(function(t){ return !S.known[kid(t)]; });
+    $(".kn", wp).textContent = terms.length - deck.length;
+    var card = $(".prompt", wp);
+    if (!deck.length) { cur = null; card.innerHTML = '<small>Done</small>All words known.'; return; }
+    cur = deck[Math.floor(Math.random() * deck.length)]; shown = false;
+    card.innerHTML = '<small>Word</small>' + esc(cur[1]);
+  }
+  function flip(){ if (!cur) return; shown = !shown; $(".prompt", wp).innerHTML = shown ? '<small>' + esc(cur[1]) + '</small>' + esc(cur[2]) : '<small>Word</small>' + esc(cur[1]); }
+  $(".prompt", wp).addEventListener("click", flip);
+  $(".prompt", wp).addEventListener("keydown", function(e){ if (e.key === "Enter" || e.key === " ") { e.preventDefault(); flip(); } });
+  $("[data-act=know]", wp).addEventListener("click", function(){ if (cur) { S.known[kid(cur)] = 1; save(); renderProgress(); } next(); });
+  $("[data-act=again]", wp).addEventListener("click", function(){ next(); });
+  $("[data-act=reset]", wp).addEventListener("click", function(){ if (!confirm("Mark all words of this block as not known?")) return; terms.forEach(function(t){ delete S.known[kid(t)]; }); save(); renderProgress(); next(); });
+  next();
+
+  /* self-check */
+  var cp = mk("check");
+  var cb = document.createElement("div"); cp.appendChild(cb);
+  buildCheck(cb, b, [b], CHECKN[b], "A mixed self-check of " + CHECKN[b] + " questions from all the topics of this block.");
+
+  /* writing */
+  var wr = mk("write");
+  var prompts = WRITE.filter(function(w){ return w.b === b; });
+  wr.innerHTML = '<p>Write your answer. Then mark yourself with the checklist. Then look at the model answer. Your text is saved only on this device.</p>' +
+    '<div class="row"><div><label for="ws-' + b + '">Question</label><select id="ws-' + b + '">' + prompts.map(function(w){ return '<option value="' + w.id + '">' + esc(w.title) + ' (about ' + w.words + ' words)</option>'; }).join("") + '</select></div></div><div class="wbox"></div>';
+  function showW(){
+    var id = $("select", wr).value, w = prompts.filter(function(x){ return x.id === id; })[0]; if (!w) return;
+    var st = S.write[id] = S.write[id] || {text:"", chk:[]};
+    var box = $(".wbox", wr);
+    box.innerHTML = '<div class="card"><p><b>' + esc(w.q) + '</b></p><p class="crumb">You can start like this:</p><ul>' + w.start.map(function(s){ return '<li>' + esc(s) + '</li>'; }).join("") + '</ul>' +
+      '<label for="wt-' + id + '">Your answer</label><textarea id="wt-' + id + '"></textarea><div class="wc"></div>' +
+      '<div class="chk"><b>Mark yourself</b>' + w.check.map(function(c, i){ return '<label><input type="checkbox" data-c="' + i + '"> ' + esc(c) + '</label>'; }).join("") + '</div>' +
+      '<details><summary>Show a model answer</summary><div class="in"><div class="model">' + esc(w.model) + '</div><p class="crumb">This is one good answer. Yours can be different.</p></div></details></div>';
+    var ta = $("textarea", box); ta.value = st.text || "";
+    function wc(){ var n = ta.value.trim() ? ta.value.trim().split(/\s+/).length : 0; $(".wc", box).textContent = n + " words. Aim for about " + w.words + "."; }
+    ta.addEventListener("input", function(){ st.text = ta.value; save(); wc(); });
+    wc();
+    $$("input[data-c]", box).forEach(function(c){ c.checked = !!st.chk[+c.getAttribute("data-c")]; c.addEventListener("change", function(){ st.chk[+c.getAttribute("data-c")] = c.checked; save(); }); });
+  }
+  $("select", wr).addEventListener("change", showW);
+  showW();
+});
+
+/* whole course */
+buildCheck($("#allbox"), "all", ["b1","b2","b3"], 30, "A mixed self-check of 30 questions from all three blocks.");
+
+/* ---- ticks ---- */
+$$("input[data-tick]").forEach(function(c){
+  var k = c.getAttribute("data-tick");
+  c.checked = !!S.ticks[k];
+  var card = c.closest(".fc"); if (card) card.classList.toggle("done", c.checked);
+  c.addEventListener("change", function(){ S.ticks[k] = c.checked; if (!c.checked) delete S.ticks[k]; save(); if (card) card.classList.toggle("done", c.checked); renderProgress(); });
+});
+
+
+/* ---- progress ---- */
+function progressData(){
+  var rows = [];
+  ["b1","b2","b3"].forEach(function(b){
+    var ticks = $$('input[data-tick^="' + b + '-"]');
+    var done = ticks.filter(function(c){ return c.checked; }).length;
+    var terms = TERMS.filter(function(t){ return t[0] === b; });
+    var known = terms.filter(function(t){ return S.known[b + "|" + t[1]]; }).length;
+    var topics = Object.keys(BLOCKS[b].topics).map(function(t){ var s = (S.stat[b] || {})[t]; return {name:BLOCKS[b].topics[t], n:s ? s.n : 0, p:s ? pct(s.c, s.n) : 0}; });
+    rows.push({b:b, name:BLOCKS[b].name, ticks:done, tn:ticks.length, known:known, kn:terms.length, best:S.best[b], topics:topics});
+  });
+  return rows;
+}
+function renderProgress(){
+  var box = $("#progbox"); if (!box) return;
+  var rows = progressData(), h = "";
+  rows.forEach(function(r){
+    h += '<div class="card"><h3>' + esc(r.name) + '</h3><div class="grid">' +
+      '<div><div class="barlbl"><span>Topics I can explain</span><span>' + r.ticks + '/' + r.tn + '</span></div><div class="bar"><i style="width:' + pct(r.ticks, r.tn) + '%"></i></div></div>' +
+      '<div><div class="barlbl"><span>Words I know</span><span>' + r.known + '/' + r.kn + '</span></div><div class="bar"><i style="width:' + pct(r.known, r.kn) + '%"></i></div></div>' +
+      '<div><div class="barlbl"><span>Best self-check</span><span>' + (r.best ? r.best.pct + '%' : "none yet") + '</span></div><div class="bar"><i style="width:' + (r.best ? r.best.pct : 0) + '%"></i></div></div></div>' +
+      '<details><summary>Practice accuracy by topic</summary><div class="in">' + r.topics.map(function(t){
+        return '<div class="barlbl"><span>' + esc(t.name) + '</span><span>' + (t.n ? t.p + '% (' + t.n + ' answers)' : "no answers yet") + '</span></div><div class="bar ' + (t.n && t.p < 50 ? "low" : (t.n && t.p < 75 ? "mid" : "")) + '"><i style="width:' + t.p + '%"></i></div>';
+      }).join("") + '</div></details></div>';
+  });
+  h += '<div class="card"><div class="barlbl"><span>Best whole course self-check</span><span>' + (S.best.all ? S.best.all.pct + '%' : "none yet") + '</span></div><div class="bar"><i style="width:' + (S.best.all ? S.best.all.pct : 0) + '%"></i></div></div>' +
+    '<div class="row noprint"><button type="button" data-act="copy">Copy my progress</button><button type="button" class="ghost" data-act="wipe">Delete my progress</button></div><p class="crumb" id="copymsg"></p>';
+  box.innerHTML = h;
+  $("[data-act=copy]", box).addEventListener("click", function(){
+    var t = "PH2009 Fact Guide, progress on " + new Date().toISOString().slice(0, 10) + "\n";
+    progressData().forEach(function(r){
+      t += "\n" + r.name + ": topics " + r.ticks + "/" + r.tn + ", words " + r.known + "/" + r.kn + ", best self-check " + (r.best ? r.best.pct + "%" : "none") + "\n";
+      r.topics.forEach(function(x){ if (x.n) t += "  " + x.name + ": " + x.p + "%\n"; });
+    });
+    t += "\nWhole course best: " + (S.best.all ? S.best.all.pct + "%" : "none") + "\n";
+    var msg = $("#copymsg");
+    function ok(){ msg.textContent = "Copied. Paste it in a note or an email."; }
+    function fb(){ var ta = document.createElement("textarea"); ta.value = t; document.body.appendChild(ta); ta.select(); try { document.execCommand("copy"); ok(); } catch(e) { msg.textContent = "Could not copy. Select the text yourself."; } document.body.removeChild(ta); }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(ok, fb); else fb();
+  });
+  $("[data-act=wipe]", box).addEventListener("click", function(){
+    if (!confirm("Delete all your ticks, scores and writing on this device? You cannot undo this.")) return;
+    try { localStorage.removeItem(KEY); } catch(e) {}
+    location.reload();
+  });
+}
+renderProgress();
+})();
+</script></body></html>

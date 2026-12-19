@@ -1,0 +1,1473 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Philosophy 6 | Fact Guide</title><style>
+:root{--asphalt:#1d2125;--paper:#f6f3ea;--card:#fffdf7;--line:#d9d3c2;--yellow:#f2b705;--green:#0b6b4f;--green2:#0e8a65;--red:#b3261e;--blue:#1d4e89;--muted:#5b6168;--ink:#1d2125}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 Georgia,"Iowan Old Style","Palatino Linotype",serif}
+h1,h2,h3,h4,.sans,button,input,select,textarea,nav,label,th,.tag{font-family:"Franklin Gothic Medium","Arial Narrow","Helvetica Neue",Arial,sans-serif}
+a{color:var(--blue)}
+.wrap{max-width:980px;margin:0 auto;padding:0 18px}
+header.hero{background:var(--asphalt);color:#fff;padding:34px 0 28px;position:relative;overflow:hidden}
+header.hero:after{content:"";position:absolute;left:0;right:0;bottom:14px;height:4px;background:repeating-linear-gradient(90deg,var(--yellow) 0 38px,transparent 38px 76px);opacity:.9}
+.hero h1{font-size:clamp(34px,7vw,64px);line-height:1;margin:0 0 8px;letter-spacing:.5px;text-transform:uppercase}
+.hero h1 span{color:var(--yellow)}
+.hero p{margin:0;max-width:640px;color:#d8dbde}
+.sign{display:inline-block;background:var(--green);color:#fff;border:3px solid #fff;border-radius:8px;padding:2px 12px;font-size:14px;letter-spacing:1px;text-transform:uppercase;margin-bottom:12px}
+nav.top{position:sticky;top:0;z-index:20;background:var(--asphalt);border-top:1px solid #333;overflow-x:auto;white-space:nowrap}
+nav.top a{display:inline-block;color:#e8e8e8;text-decoration:none;padding:13px 14px;font-size:15px;text-transform:uppercase;letter-spacing:.6px}
+nav.top a:hover,nav.top a:focus{background:#2c3238;color:var(--yellow);outline:none}
+section{padding:34px 0 20px;border-bottom:1px solid var(--line)}
+section h2{font-size:30px;margin:0 0 4px;text-transform:uppercase;letter-spacing:.4px}
+section h2 small{display:block;font-size:13px;color:var(--green);letter-spacing:1.5px;margin-bottom:2px}
+.lead{color:var(--muted);margin-top:4px}
+h3{font-size:20px;margin:22px 0 6px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin:14px 0}
+.card h3{margin-top:0}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.tag{display:inline-block;font-size:12px;letter-spacing:.8px;text-transform:uppercase;border-radius:4px;padding:2px 7px;background:var(--asphalt);color:#fff;margin-right:6px;vertical-align:middle}
+.tag.g{background:var(--green)} .tag.b{background:var(--blue)} .tag.y{background:var(--yellow);color:#222} .tag.n{background:#8a8f94}
+.note{border-left:5px solid var(--yellow);background:#fff8dc;padding:10px 14px;border-radius:0 8px 8px 0;margin:14px 0}
+.warn{border-left-color:var(--red);background:#fdeceb}
+.mix{border-left:5px solid var(--red);background:#fdeceb;padding:6px 12px;border-radius:0 8px 8px 0;margin:10px 0 4px;font-size:15px}
+table{border-collapse:collapse;width:100%;font-size:15px;background:var(--card)}
+th,td{border:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top}
+th{background:#ece7d7;font-size:13px;text-transform:uppercase;letter-spacing:.5px}
+.scroll{overflow-x:auto}
+details{background:var(--card);border:1px solid var(--line);border-radius:10px;margin:10px 0}
+details>summary{cursor:pointer;padding:13px 16px;font:600 17px "Franklin Gothic Medium","Arial Narrow",Arial,sans-serif;list-style:none;display:flex;justify-content:space-between;gap:10px;align-items:center}
+details>summary::-webkit-details-marker{display:none}
+details>summary:after{content:"+";font-size:22px;color:var(--green)}
+details[open]>summary:after{content:"\2212"}
+details>div.in{padding:0 18px 14px}
+details[open]>summary{border-bottom:1px solid var(--line)}
+label{display:block;font-size:14px;color:var(--muted);margin:8px 0 3px}
+input,select,textarea,button{font-size:16px}
+input[type=text],select,textarea{width:100%;padding:9px 10px;border:1px solid #b9b29c;border-radius:6px;background:#fff;color:var(--ink)}
+textarea{min-height:150px;font-family:Georgia,serif;line-height:1.5}
+button,.btn{background:var(--green);color:#fff;border:0;border-radius:6px;padding:10px 16px;cursor:pointer;text-transform:uppercase;letter-spacing:.6px;font-size:14px;text-decoration:none;display:inline-block;white-space:normal;max-width:100%;text-align:center}
+button:hover,.btn:hover{background:var(--green2)}
+button.alt{background:var(--asphalt)} button.warnb{background:var(--red)}
+button.ghost{background:transparent;color:var(--asphalt);border:1px solid var(--asphalt)}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var(--yellow);outline-offset:2px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:flex-end}
+.row>*{flex:1 1 150px}
+.row>button{flex:0 0 auto}
+.bar{background:#e6e0cc;border-radius:4px;height:16px;position:relative;overflow:hidden;margin:4px 0}
+.bar i{display:block;height:100%;background:var(--green);border-radius:4px 0 0 4px;transition:width .4s}
+.bar.low i{background:var(--red)} .bar.mid i{background:#c98f00}
+.barlbl{display:flex;justify-content:space-between;font-size:14px;gap:8px}
+.verdict{font:700 22px "Franklin Gothic Medium",Arial,sans-serif;padding:10px 14px;border-radius:8px;background:var(--asphalt);color:#fff;display:inline-block}
+.big{font:700 44px/1 "Franklin Gothic Medium","Arial Narrow",Arial,sans-serif;color:var(--green)}
+.steps{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));counter-reset:st}
+.steps .card{position:relative;padding-top:34px}
+.steps .card:before{counter-increment:st;content:counter(st);position:absolute;top:-14px;left:14px;width:34px;height:34px;border-radius:50%;background:var(--yellow);color:#222;font:700 20px/34px "Franklin Gothic Medium",Arial,sans-serif;text-align:center;border:3px solid var(--asphalt)}
+.steps .card h3{font-size:18px}
+ul,ol{padding-left:22px} li{margin:3px 0}
+.crumb{font-size:13px;color:var(--muted)}
+footer{padding:30px 0 60px;color:var(--muted);font-size:14px}
+/* block tabs and panes */
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:16px 0 6px;border-bottom:3px solid var(--asphalt);padding-bottom:0}
+.tabs button{background:#e3ddc9;color:var(--asphalt);border-radius:8px 8px 0 0;padding:10px 14px}
+.tabs button.on{background:var(--asphalt);color:var(--yellow)}
+.pane{display:none;padding-top:8px}
+.pane.on{display:block}
+/* fact cards */
+.fc{position:relative}
+.fc .tags{margin-bottom:4px}
+.fc ul{margin:6px 0}
+.fc .tick{display:flex;align-items:center;gap:8px;margin:10px 0 0;padding-top:8px;border-top:1px dashed var(--line);font-size:15px;color:var(--ink);cursor:pointer}
+.fc .tick input{width:20px;height:20px}
+.fc.done{border-left:6px solid var(--green)}
+.who{font-size:14px;color:var(--muted);margin:0 0 4px}
+.def dt{font:700 16px "Franklin Gothic Medium",Arial,sans-serif;margin-top:8px}
+.def dd{margin:0 0 4px 0}
+.cols{display:grid;gap:0 24px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+/* questions */
+.qitem{border-top:1px solid var(--line);padding:12px 0}
+.qitem:first-child{border-top:0}
+.qtext{margin:0 0 6px}
+.qmeta{font-size:12px;color:var(--muted);letter-spacing:.6px;text-transform:uppercase;font-family:"Franklin Gothic Medium",Arial,sans-serif}
+.qitem .opt{display:block;padding:8px 10px;margin:4px 0;border:1px solid var(--line);border-radius:6px;background:#fff;cursor:pointer;color:var(--ink);font-size:16px;font-family:Georgia,serif}
+.qitem .opt input{margin-right:8px}
+.qitem.ok-i{background:#eaf7f0}.qitem.bad-i{background:#fdeceb}.qitem.half-i{background:#fff8dc}
+.qitem .opt.right{border-color:var(--green);background:#d8f0e4}
+.qitem .opt.wrong{border-color:var(--red);background:#f8d2cf}
+.qexp{font-size:15px;margin-top:6px;color:#33383d;display:none}
+.qitem.marked .qexp{display:block}
+.gapin{width:180px!important;display:inline-block;padding:3px 6px!important}
+.mrow{display:flex;gap:10px;align-items:center;margin:6px 0;flex-wrap:wrap}
+.mrow span{flex:1 1 180px}
+.mrow select{flex:2 1 240px;width:auto}
+.minibtn{padding:6px 12px;font-size:13px}
+.score{display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin:8px 0;font-family:"Franklin Gothic Medium",Arial,sans-serif}
+.score b{font-size:22px}
+.resbox{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:14px 0}
+.prompt{font-size:22px;padding:22px 14px;background:#fff;border:2px dashed var(--green);border-radius:10px;margin:10px 0;text-align:center;min-height:90px;cursor:pointer}
+.prompt small{display:block;font-size:13px;color:var(--muted);margin-bottom:4px;font-family:"Franklin Gothic Medium",Arial,sans-serif;text-transform:uppercase;letter-spacing:.8px}
+.wc{font-size:14px;color:var(--muted);margin:2px 0 8px}
+.chk label{display:flex;gap:8px;align-items:center;font-size:16px;color:var(--ink);margin:4px 0}
+.chk input{width:20px;height:20px}
+.model{background:#f1faf5;border:1px solid var(--green);border-radius:8px;padding:10px 14px;margin-top:10px}
+@media(max-width:600px){body{font-size:16px}section h2{font-size:25px}}
+@media print{
+ nav.top,button,.tabs,.noprint,#start .steps,#progress,#all,.tick{display:none!important}
+ body{background:#fff;font-size:12px}
+ header.hero{background:#fff;color:#000;padding:0}.hero p{color:#000}.hero:after{display:none}
+ .pane{display:none!important}
+ .pane.facts{display:block!important}
+ section.block{page-break-before:always}
+ .card{break-inside:avoid}
+}
+/* Refined responsive visual system. Banner art is embedded for offline use. */
+@media screen {
+:root{--asphalt:#17232d;--paper:#f4f5f3;--card:#fff;--line:#d7dee2;--yellow:#f2bd24;--green:#176b54;--green2:#0e5642;--red:#a42d28;--blue:#155b78;--muted:#48535c;--ink:#17232d}
+body{font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-size:17px;line-height:1.62}
+h1,h2,h3,h4,.sans,button,input,select,textarea,nav,label,th,.tag{font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+.wrap{max-width:1080px}
+header.hero{min-height:260px;padding:50px 0 48px;background-color:var(--asphalt);background-image:radial-gradient(circle at 84% 45%,rgba(242,189,36,.95) 0 28px,rgba(242,189,36,.17) 29px 47px,transparent 48px),linear-gradient(135deg,transparent 67%,rgba(242,189,36,.18) 67.4% 68%,transparent 68.4%),radial-gradient(ellipse at 77% 68%,rgba(107,156,145,.3) 0 55px,transparent 56px),linear-gradient(90deg,#17232d 0%,#203341 56%,#344753 100%);background-size:cover;background-position:center right}
+.hero h1{max-width:820px;line-height:1.08;letter-spacing:-.035em;text-transform:none;font-size:clamp(36px,6vw,68px)}
+.hero p{max-width:590px;font-size:18px;line-height:1.5;color:#edf0f1}
+.sign{background:var(--yellow);color:#17232d;border:0;border-radius:999px;font-weight:700;letter-spacing:.08em;padding:5px 13px}
+nav.top{box-shadow:0 4px 14px rgba(18,31,40,.17);scrollbar-width:thin}
+nav.top a{padding:14px 16px;font-weight:650;letter-spacing:.03em;text-transform:none}
+nav.top a:hover,nav.top a:focus{background:#263743;color:#ffe17a;outline:2px solid #ffe17a;outline-offset:-3px}
+section{padding:40px 0 28px;scroll-margin-top:68px}
+section h2{font-size:clamp(26px,4vw,34px);letter-spacing:-.025em;text-transform:none}
+section h2 small{font-size:12px;letter-spacing:.11em;text-transform:uppercase}
+.lead{max-width:72ch;font-size:18px}
+h3{font-size:21px;letter-spacing:-.015em}
+.card,details,.resbox{border-color:var(--line);border-radius:14px;box-shadow:0 3px 12px rgba(20,38,48,.045)}
+.card{padding:20px 22px;margin:16px 0}
+.grid,.steps{gap:16px}
+.tag{font-size:11px;letter-spacing:.07em;border-radius:999px;padding:4px 10px}
+.note{background:#fff5d5;border-left-color:#c28a00}
+.warn{background:#fff0ed}
+th{background:#e8edf0}
+td,th{padding:10px 12px}
+button,.btn{min-height:44px;border-radius:8px;text-transform:none;font-weight:700;letter-spacing:.015em;padding:10px 16px}
+input[type=text],select,textarea{min-height:44px;border-radius:8px}
+.fc .tick{min-height:44px}
+.tabs{gap:5px;border-bottom:2px solid var(--asphalt);overflow-x:auto;flex-wrap:nowrap;scrollbar-width:thin}
+.tabs button{min-height:44px;flex:0 0 auto;padding:10px 16px;border-radius:9px 9px 0 0}
+.tabs button.on{box-shadow:inset 0 -3px 0 var(--yellow)}
+.pane{padding-top:12px}
+.qitem{padding:16px 12px;border-radius:10px}
+.qitem.ok-i{background:#e9f5ee}.qitem.bad-i{background:#fff0ed}.qitem.half-i{background:#fff8df}
+.qitem .opt{min-height:44px;display:flex;align-items:center;border-radius:8px;padding:9px 12px}
+.qexp{border-left:3px solid var(--green);padding:8px 12px;background:#f4f8f5;border-radius:0 8px 8px 0}
+.prompt{border-radius:14px;border-style:solid;background:#f6f8f7;font-size:24px}
+@media(max-width:600px){body{font-size:16px}.wrap{padding:0 16px}.hero{min-height:240px!important;padding:34px 0 40px!important}.hero h1{font-size:clamp(34px,11vw,48px)}section{padding-top:30px}.card{padding:16px}.tabs{margin-right:-16px;padding-right:16px}.tabs button{padding:10px 13px}.row>button{flex:1 1 100%}.mrow{align-items:stretch}.mrow span,.mrow select{flex:1 1 100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+@media print{body{font-family:Georgia,"Times New Roman",serif}.card{box-shadow:none;border-color:#aaa}a{color:#000;text-decoration:none}}
+}
+.skip-link{position:absolute;left:12px;top:-60px;z-index:100;background:#fff;color:#17232d;padding:10px 14px;border:3px solid #f2bd24;border-radius:6px;font:700 16px system-ui,sans-serif}
+.skip-link:focus{top:10px}</style></head><body>
+<header class="hero"><div class="wrap">
+<div class="sign">Philosophy &middot; Semester 6</div>
+<h1>Philosophy 6 <span>Fact Guide</span></h1>
+<p>The facts you need for the tests, in one short file. Read the facts, practise, then test yourself. It works on a laptop, an iPad or a phone. You do not need internet.</p>
+</div></header>
+<a class="skip-link" href="#maincontent">Skip to main content</a>
+<nav class="top" aria-label="Sections">
+<a href="#start">Start here</a><a href="#p1">Partial 1</a><a href="#p2">Partial 2</a><a href="#fin">Final period</a><a href="#all">Whole semester</a><a href="#progress">My progress</a>
+</nav>
+<main class="wrap" id="maincontent" tabindex="-1">
+
+<section id="start">
+<h2><small>Start here</small>How to use this guide</h2>
+<p class="lead">One file. Three blocks: Partial 1, Partial 2 and the Final period. Each block has the same five tabs.</p>
+<div class="steps">
+<div class="card"><h3>Facts</h3><p>One short page for each topic. Read it in 10 minutes. Tick the topics you can explain.</p></div>
+<div class="card"><h3>Practice</h3><p>Choose a topic. You see the answer and the reason after each question.</p></div>
+<div class="card"><h3>Words</h3><p>Flash cards for the key words. Say the meaning first, then turn the card.</p></div>
+<div class="card"><h3>Self-check</h3><p>A mixed test. At the end you see your score for each topic and what to read again.</p></div>
+<div class="card"><h3>Write</h3><p>Practise a written answer. Use the checklist to mark yourself.</p></div>
+</div>
+<div class="note"><b>In this course, support each opinion with a reason. In writing questions, give a reason, an example, and one point from the other side.</div>
+
+<h3>Key dates</h3>
+<div class="scroll"><table>
+<tr><th>What</th><th>When</th></tr>
+<tr><td>Partial 1 test (Canvas, in class, alone)</td><td>Mon 22 Feb 2027</td></tr>
+<tr><td>Partial 2 test (Canvas, in class, alone)</td><td>Mon 12 Apr 2027</td></tr>
+<tr><td>Final product due</td><td>Mon 3 May 2027</td></tr>
+<tr><td>Our class Olympiad</td><td>Wed 5 May 2027</td></tr>
+</table></div>
+<p class="crumb">There is no final exam.</p>
+
+<h3>How your grade is made</h3>
+<div class="grid">
+<div class="card"><b>Whole course, 100</b><ul><li>Partials: 60 (the average of the two)</li><li>Core activity: 25</li><li>Final period activities: 15</li></ul></div>
+<div class="card"><b>Each partial, 100</b><ul><li>Class work and activities: 40</li><li>Test: 30</li><li>Core activity preparation: 30</li></ul></div>
+</div>
+
+<h3>The five steps for a written answer</h3>
+<ol><li><b>Position.</b> Say what you think.</li><li><b>Reason 1</b> with an example.</li><li><b>Reason 2</b> with an example.</li><li><b>The other side</b> and your answer to it.</li><li><b>Conclusion.</b> Say your position again in new words.</li></ol>
+
+<h3>How to open it</h3>
+<details open><summary>Laptop</summary><div class="in"><p>Download the file and double-click it. Use Chrome or Edge. Always use the same computer and the same browser. Your ticks and scores are saved there.</p></div></details>
+<details><summary>iPad, iPhone or Android</summary><div class="in"><p>Save the file first. Do not open it from the Canvas preview. On an iPad, open it with Microsoft Edge from the Files app. Your progress may not save when you close the browser, so use the Copy button in My progress.</p></div></details>
+<details><summary>What is saved, and who can see it</summary><div class="in"><p>Your ticks, scores and writing stay in your own browser. Nothing is sent to anyone. If you change computer, your progress does not move with you.</p></div></details>
+<p class="crumb">This guide has the basic facts only. It does not replace your lessons and your notes.</p>
+</section>
+
+<section id="p1" class="block" data-block="p1">
+<h2><small>Block 1 &middot; Sessions 1 to 19 &middot; Test Mon 22 Feb</small>Partial 1</h2>
+<p class="lead">Thinking tools, Socrates, Plato, Aristotle, Descartes and Hume.</p>
+<div class="panes" data-block="p1">
+<div class="pane facts on" data-pane="facts">
+
+<div class="card">
+<h3>What is in the test</h3>
+<div class="scroll"><table>
+<tr><th>Topic</th><th>Can you do this?</th></tr>
+<tr><td><a href="#p1-args" class="gl">Arguments</a></td><td>Find the claim and the reason</td></tr>
+<tr><td><a href="#p1-fall" class="gl">Fallacies</a></td><td>Name the trick: personal attack, straw man, false choice, slippery slope, popularity, hasty generalisation</td></tr>
+<tr><td><a href="#p1-valid" class="gl">True and valid</a></td><td>Explain the difference</td></tr>
+<tr><td><a href="#p1-news" class="gl">News</a></td><td>Use the three questions: Who said it? What is the evidence? Who benefits?</td></tr>
+<tr><td><a href="#p1-soc" class="gl">Socrates</a></td><td>Explain how he used questions and counter-examples, and why Athens put him on trial</td></tr>
+<tr><td><a href="#p1-pla" class="gl">Plato</a></td><td>Explain the cave and the chariot</td></tr>
+<tr><td><a href="#p1-ari" class="gl">Aristotle</a></td><td>Explain matter and form, and the golden mean</td></tr>
+<tr><td><a href="#p1-des" class="gl">Descartes</a></td><td>Explain how he used doubt, and what he found</td></tr>
+<tr><td><a href="#p1-hum" class="gl">Hume</a></td><td>Explain the difference between habit and proof</td></tr>
+</table></div>
+<p><b>Not in the test:</b> dates, the first philosophers, Locke, Protagoras, Kant and Plato's idea of love.</p>
+</div>
+
+<div class="card">
+<h3>The big picture</h3>
+<ul>
+<li>Philosophy asks questions about knowledge, right and wrong, government, the mind, meaning and beauty.</li>
+<li>In the ancient Greek tradition studied here, early thinkers such as Thales looked for natural explanations of the world instead of stories about the gods.</li>
+<li>Six big areas: <b>knowledge</b>, <b>ethics</b>, <b>politics</b>, <b>mind</b>, <b>meaning</b> and <b>beauty</b>.</li>
+<li>A philosopher asks a question, gives an answer, and explains why. Then other people look for a problem with the answer.</li>
+</ul>
+</div>
+
+<div class="card fc" id="p1-args" data-tick="p1-args">
+<div class="tags"><span class="tag g">In the test</span><span class="tag b">Thinking tools</span></div>
+<h3>Arguments: claim and reason</h3>
+<ul>
+<li>A <b>claim</b> is what someone wants you to believe.</li>
+<li>A <b>reason</b> supports a claim. It may come after the word because.</li>
+<li>Check whether each reason is true and whether it really supports the claim.</li>
+<li>Signal words show the parts: because, since (reason), so, therefore (claim).</li>
+<li>A <b>fact</b> can be checked. An <b>opinion</b> is what a person thinks.</li>
+</ul>
+<p class="mix"><b>Do not mix up:</b> the claim is what. The reason is why.</p>
+<label class="tick"><input type="checkbox" data-tick="p1-args"> I can explain this</label>
+</div>
+
+<div class="card fc" id="p1-fall" data-tick="p1-fall">
+<div class="tags"><span class="tag g">In the test</span><span class="tag b">Thinking tools</span></div>
+<h3>Fallacies: six tricks</h3>
+<p>A fallacy is a mistake in reasoning that weakens an argument.</p>
+<div class="scroll"><table>
+<tr><th>Fallacy</th><th>The trick</th><th>Example</th></tr>
+<tr><td><b>Personal attack</b></td><td>They attack the person, not the idea</td><td>Do not listen to her about healthy food. She eats chips.</td></tr>
+<tr><td><b>Straw man</b></td><td>They change what you said, then attack it</td><td>I want a shorter test. So you want to learn nothing!</td></tr>
+<tr><td><b>False choice</b></td><td>They say there are only two options</td><td>Either you join the team, or you do not care about the school.</td></tr>
+<tr><td><b>Slippery slope</b></td><td>They say one small step ends in disaster</td><td>If we allow one late arrival, soon nobody will come on time.</td></tr>
+<tr><td><b>Popularity</b></td><td>They say a claim is true or good because many people accept it</td><td>Millions use this app, so it is safe.</td></tr>
+<tr><td><b>Hasty generalisation</b></td><td>They use one or two cases to make a rule for everyone</td><td>My cousin hated that film, so it is a bad film.</td></tr>
+</table></div>
+<p>A fallacy makes the <b>argument</b> weak. The <b>claim</b> can still be true. Name the trick, then say why the reason does not help.</p>
+<label class="tick"><input type="checkbox" data-tick="p1-fall"> I can explain this</label>
+</div>
+
+<div class="card fc" id="p1-valid" data-tick="p1-valid">
+<div class="tags"><span class="tag g">In the test</span><span class="tag b">Thinking tools</span></div>
+<h3>True and valid</h3>
+<ul>
+<li><b>True</b> means: it matches the real world.</li>
+<li><b>Valid</b> means: if the reasons are true, the claim <b>must</b> be true.</li>
+<li>Example: All fish are mammals. Nemo is a fish. So Nemo is a mammal. The argument is valid. The claim is not true, because the first reason is false.</li>
+<li>To test an argument, ask: if the reasons are true, must the claim be true?</li>
+</ul>
+<p class="mix"><b>Do not mix up:</b> true is about the world. Valid is about the shape of the argument.</p>
+<label class="tick"><input type="checkbox" data-tick="p1-valid"> I can explain this</label>
+</div>
+
+<div class="card fc" id="p1-news" data-tick="p1-news">
+<div class="tags"><span class="tag g">In the test</span><span class="tag b">Thinking tools</span></div>
+<h3>News: three questions</h3>
+<ol>
+<li><b>Who said it?</b> Look at the source.</li>
+<li><b>What is the evidence?</b> Is there a link, a study, a number?</li>
+<li><b>Who benefits?</b> Does the writer gain money or power?</li>
+</ol>
+<p>Then choose: <b>trust</b>, <b>doubt</b> or <b>reject</b>.</p>
+<ul>
+<li><b>Bias</b> means a source leans to one side.</li>
+<li>A new account with no link and big news: doubt it.</li>
+<li>A real study can still come from a source that benefits. Check it.</li>
+</ul>
+<label class="tick"><input type="checkbox" data-tick="p1-news"> I can explain this</label>
+</div>
+
+<div class="card fc" id="p1-soc" data-tick="p1-soc">
+<div class="tags"><span class="tag g">In the test</span><span class="tag y">Ancient Greece</span></div>
+<h3>Socrates</h3>
+<p class="who">Athens, about 470 to 399 BCE (sources give 470 or 469). Dates are not in the test.</p>
+<ul>
+<li>He asked simple questions in the market: What is courage? What is justice?</li>
+<li>People answered. He showed that their answers did not work.</li>
+<li>His tool is the <b>counter-example</b>: one case that breaks a definition.</li>
+<li>His questions: What do you mean by ...? Can you give an example? Is there a case where that is false?</li>
+<li>He wrote no books. Plato and other writers recorded conversations with him. Plato also gives Socrates longer speeches, so it is too simple to say he only asked questions.</li>
+<li><b>The trial (399 BCE):</b> three citizens took him to court. Two charges: he did not respect the gods of the city, and he was a bad influence on the young.</li>
+<li>A jury of about 500 citizens decided.</li>
+<li>He said he was like a fly that wakes up a big, lazy horse: his questions help Athens.</li>
+</ul>
+<p class="mix"><b>Remember:</b> Socrates used questions to examine claims. Plato’s dialogues also show him giving arguments and longer speeches.</p>
+<label class="tick"><input type="checkbox" data-tick="p1-soc"> I can explain this</label>
+</div>
+
+<div class="card fc" id="p1-pla" data-tick="p1-pla">
+<div class="tags"><span class="tag g">In the test</span><span class="tag y">Ancient Greece</span></div>
+<h3>Plato</h3>
+<p class="who">Student of Socrates. Traditional dates: about 428 to 348 BCE.</p>
+<ul>
+<li>Our senses can trick us. We see only <b>copies</b> of things.</li>
+<li>To find the truth, we must use <b>reason</b>.</li>
+<li>Ideas: a perfect circle exists, even if nobody can draw one. The perfect Idea is more real than the circle you draw.</li>
+</ul>
+<h4>The cave</h4>
+<ol>
+<li>Prisoners sit in chains in a dark cave. They see only shadows on a wall. A fire is behind them.</li>
+<li>They think the shadows are real.</li>
+<li>One prisoner is freed. He sees the fire, then goes outside and sees trees, water, the sky and at last the sun. It hurts at first. Now he knows the shadows were copies.</li>
+<li>He goes back. The others laugh at him and do not want to leave.</li>
+</ol>
+<p>The journey out of the cave stands for <b>learning</b>, which can hurt at first. The shadows are what we believe without checking.</p>
+<h4>The chariot</h4>
+<p>The soul is a chariot. <b>Reason</b> is the driver. There are two horses: a noble, brave one, and a wild one that wants pleasure (<b>desire</b>). Reason must hold the reins.</p>
+<p class="mix"><b>Do not mix up:</b> Plato says reason finds the truth. Aristotle says we look at the real world.</p>
+<label class="tick"><input type="checkbox" data-tick="p1-pla"> I can explain this</label>
+</div>
+
+<div class="card fc" id="p1-ari" data-tick="p1-ari">
+<div class="tags"><span class="tag g">In the test</span><span class="tag y">Ancient Greece</span></div>
+<h3>Aristotle</h3>
+<p class="who">Student of Plato. About 384 to 322 BCE.</p>
+<ul>
+<li>He disagreed with Plato. We learn by looking at the real world and using our <b>senses</b>.</li>
+<li>You learn what a dog is by seeing many dogs and finding what they share.</li>
+<li><b>Matter and form.</b> A bronze statue of a horse: the bronze is the <b>matter</b>. The shape of a horse is the <b>form</b>. A wooden table and a wooden chair have the same matter and a different form.</li>
+<li><b>The golden mean.</b> A <b>virtue</b> is a mean between too little and too much. Courage lies between cowardice and recklessness (rashness). The mean depends on the situation. It is not always the same amount.</li>
+<li>We become good by <b>practice</b>. We repeat good actions until they are a <b>habit</b>.</li>
+</ul>
+<p class="mix"><b>Do not mix up:</b> jumping off a roof for a dare is not courage. It is too much (reckless).</p>
+<label class="tick"><input type="checkbox" data-tick="p1-ari"> I can explain this</label>
+</div>
+
+<div class="card fc" id="p1-des" data-tick="p1-des">
+<div class="tags"><span class="tag g">In the test</span><span class="tag y">Knowledge</span></div>
+<h3>Descartes</h3>
+<p class="who">France, about 1596 to 1650.</p>
+<ul>
+<li>He doubted everything that he could. Our senses trick us. A dream can feel real.</li>
+<li>He wanted to find something <b>certain</b>.</li>
+<li>One thing was left: he was thinking, so he had to <b>exist</b>. I think, therefore I am.</li>
+<li>He is a <b>rationalist</b>: the best knowledge comes from reason.</li>
+</ul>
+<p class="mix"><b>Do not mix up:</b> Descartes doubts to find certainty. He does not say that nothing is real.</p>
+<label class="tick"><input type="checkbox" data-tick="p1-des"> I can explain this</label>
+</div>
+
+<div class="card fc" id="p1-hum" data-tick="p1-hum">
+<div class="tags"><span class="tag g">In the test</span><span class="tag y">Knowledge</span></div>
+<h3>Hume</h3>
+<p class="who">Scotland, about 1711 to 1776.</p>
+<ul>
+<li>You believe the sun will rise tomorrow. Why? Because it always has.</li>
+<li>Hume says this is a <b>habit</b>, not a <b>proof</b>. We expect the future to be like the past.</li>
+<li>So we can trust many things, but we cannot prove them with reason alone.</li>
+<li>He is an <b>empiricist</b>: knowledge comes from experience.</li>
+</ul>
+<p class="mix"><b>Do not mix up:</b> habit is what we expect. Proof is what we can show must be true.</p>
+<label class="tick"><input type="checkbox" data-tick="p1-hum"> I can explain this</label>
+</div>
+
+<div class="card fc" id="p1-views" data-tick="p1-views">
+<div class="tags"><span class="tag n">Good to know</span><span class="tag y">Knowledge</span></div>
+<h3>Four views of knowledge</h3>
+<div class="scroll"><table>
+<tr><th>View</th><th>Main idea</th><th>Who</th></tr>
+<tr><td><b>Rationalism</b></td><td>Reason has a key role in knowledge</td><td>Descartes</td></tr>
+<tr><td><b>Empiricism</b></td><td>Experience has a key role in knowledge</td><td>Locke, Hume</td></tr>
+<tr><td><b>Scepticism</b></td><td>Some sceptics question whether we can know a claim with certainty</td><td>Hume helps here</td></tr>
+<tr><td><b>Relativism</b></td><td>What counts as true can depend on the person or viewpoint</td><td>Protagoras</td></tr>
+</table></div>
+<p>Locke said the mind starts like white paper, and experience writes on it. Protagoras said each person is the measure of all things. Locke and Protagoras are not in the test. The words rationalism and empiricism can be.</p>
+<label class="tick"><input type="checkbox" data-tick="p1-views"> I can explain this</label>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="p2" class="block" data-block="p2">
+<h2><small>Block 2 &middot; Sessions 20 to 36 &middot; Test Mon 12 Apr</small>Partial 2</h2>
+<p class="lead">Ethics, mind and identity, politics and justice.</p>
+<div class="panes" data-block="p2">
+<div class="pane facts on" data-pane="facts">
+
+<div class="card">
+<h3>What is in the test</h3>
+<div class="scroll"><table>
+<tr><th>Topic</th><th>Can you do this?</th></tr>
+<tr><td><a href="#p2-val" class="gl">Values</a></td><td>Say which value is in danger in a problem</td></tr>
+<tr><td><a href="#p2-mill" class="gl">Mill</a></td><td>Use the happiness test and explain its problem</td></tr>
+<tr><td><a href="#p2-kant" class="gl">Kant</a></td><td>Use the everyone test and explain its problem</td></tr>
+<tr><td><a href="#p2-free" class="gl">Free will and responsibility</a></td><td>Say who is responsible in a short case, and why</td></tr>
+<tr><td><a href="#p2-id" class="gl">Identity</a></td><td>Use body, memory and character in the ship of Theseus</td></tr>
+<tr><td><a href="#p2-mach" class="gl">Machines</a></td><td>Explain Turing's test</td></tr>
+<tr><td><a href="#p2-hob" class="gl">Hobbes</a></td><td>Explain why people want a government</td></tr>
+<tr><td><a href="#p2-loc" class="gl">Locke</a></td><td>Explain rights, and what a government must do</td></tr>
+<tr><td><a href="#p2-raw" class="gl">Rawls</a></td><td>Explain why we make the rules before we know our place</td></tr>
+</table></div>
+<p><b>Not in the test:</b> dates, Comte-Sponville, Augustine's name, Machiavelli and Rousseau.</p>
+</div>
+
+<div class="card fc" id="p2-val">
+<div class="tags"><span class="tag g">In the test</span><span class="tag b">Ethics</span></div>
+<h3>Values and choices</h3>
+<ul>
+<li>Ethics asks: what is the right thing to do?</li>
+<li>A <b>value</b> is something that is important to us, for example honesty, fairness, safety, life or freedom.</li>
+<li>When two values clash, we must make a <b>choice</b>.</li>
+<li>A <b>side effect</b> is an extra result that was not part of the aim. It can be good or bad.</li>
+<li><b>The lever.</b> A train comes. Five people are on one track, one person on the other. Would you pull the lever?</li>
+<li><b>The bridge.</b> Would you push a person off a bridge to stop the train? Many people see the person being pushed as a means to stop the train. Philosophers debate why the two cases feel different.</li>
+<li>Good question to ask: which value helps me to choose?</li>
+</ul>
+<label class="tick"><input type="checkbox" data-tick="p2-val"> I can explain this</label>
+</div>
+
+<div class="card fc" id="p2-mill">
+<div class="tags"><span class="tag g">In the test</span><span class="tag b">Ethics</span></div>
+<h3>Mill: the happiness test</h3>
+<p class="who">England, about 1806 to 1873.</p>
+<ul>
+<li>Look at the <b>results</b>. The right action brings the most happiness to the most people.</li>
+<li>Everyone's happiness counts the same, and yours too. Mill is not selfish.</li>
+<li><b>The test:</b> for each group (students, teachers, families, other people) ask: happier or less happy? How much? Then compare.</li>
+<li><b>The problem:</b> the <b>majority</b> can be happy while one person suffers. Can we <b>harm</b> one person to help many?</li>
+<li>In simple English: an action is better when it brings more happiness.</li>
+</ul>
+<label class="tick"><input type="checkbox" data-tick="p2-mill"> I can explain this</label>
+</div>
+
+<div class="card fc" id="p2-kant">
+<div class="tags"><span class="tag g">In the test</span><span class="tag b">Ethics</span></div>
+<h3>Kant: the everyone test</h3>
+<p class="who">Königsberg, Prussia (today Kaliningrad, Russia), 1724 to 1804.</p>
+<ul>
+<li>Look at your <b>rule</b>, not at the result.</li>
+<li><b>The test:</b> would you want everyone to follow your rule? If not, do not do it.</li>
+<li>Never use a person only as a <b>tool</b>.</li>
+<li><b>Duty</b> means doing the right thing because it is right, and not for a reward.</li>
+<li>Kant asks whether a rule could be followed by everyone. He also says to treat each person as an end, never only as a tool. His duties need careful thought in difficult cases.</li>
+<li><b>The problem:</b> a good rule can give a terrible result. Example: the man at the door asks where your friend is hiding.</li>
+</ul>
+<p class="mix"><b>Do not mix up:</b> Mill asks about the result. Kant asks about the rule.</p>
+<label class="tick"><input type="checkbox" data-tick="p2-kant"> I can explain this</label>
+</div>
+
+<div class="card fc" id="p2-free">
+<div class="tags"><span class="tag g">In the test</span><span class="tag b">Mind</span></div>
+<h3>Free will and responsibility</h3>
+<ul>
+<li><b>Free will</b> is the power to choose your action.</li>
+<li>One view says you are <b>responsible</b> when you chose the action. Other views ask how choice, causes and responsibility fit together.</li>
+<li>If you did not choose (a strong wind pushes you), you are less responsible or not responsible.</li>
+<li>One view says that choices can make us responsible. Other views ask how choice, causes and responsibility fit together.</li>
+</ul>
+<label class="tick"><input type="checkbox" data-tick="p2-free"> I can explain this</label>
+</div>
+
+<div class="card fc" id="p2-id">
+<div class="tags"><span class="tag g">In the test</span><span class="tag b">Mind</span></div>
+<h3>Identity: the ship of Theseus</h3>
+<ul>
+<li>You change every piece of wood on a ship, one by one. Is it the same ship?</li>
+<li>Your body changes too. So what makes you the same person?</li>
+<li>Three answers: <b>body</b>, <b>memory</b> or <b>character</b>.</li>
+<li><b>Identity</b> means who you are, and what makes you the same person over time.</li>
+</ul>
+<label class="tick"><input type="checkbox" data-tick="p2-id"> I can explain this</label>
+</div>
+
+<div class="card fc" id="p2-mach">
+<div class="tags"><span class="tag g">In the test</span><span class="tag b">Mind</span></div>
+<h3>Machines: Turing's test</h3>
+<p class="who">Alan Turing, England. He asked the question in 1950.</p>
+<ul>
+<li>Question: can a machine think?</li>
+<li>The test uses written conversation. If a judge cannot tell the machine’s replies from a person’s replies, the machine passes this test. This result does not settle every question about what thinking is.</li>
+
+<li>The other side: to answer well is not the same as to understand.</li>
+</ul>
+<label class="tick"><input type="checkbox" data-tick="p2-mach"> I can explain this</label>
+</div>
+
+<div class="card fc" id="p2-hob">
+<div class="tags"><span class="tag g">In the test</span><span class="tag b">Politics</span></div>
+<h3>Hobbes: why a government?</h3>
+<p class="who">England, about 1588 to 1679. He lived in a time of war.</p>
+<ul>
+<li>Life with no government is a <b>war of all against all</b>. People live in <b>fear</b>.</li>
+<li>The deal: we give up some freedom, and we get safety and <b>order</b>.</li>
+<li>The government has the <b>power</b> to keep order.</li>
+<li>The other side: people also help each other.</li>
+</ul>
+<label class="tick"><input type="checkbox" data-tick="p2-hob"> I can explain this</label>
+</div>
+
+<div class="card fc" id="p2-loc">
+<div class="tags"><span class="tag g">In the test</span><span class="tag b">Politics</span></div>
+<h3>Locke: rights</h3>
+<p class="who">England, about 1632 to 1704.</p>
+<ul>
+<li>Every person has <b>rights</b>: life, liberty and <b>property</b>.</li>
+<li>A government must <b>protect</b> these rights.</li>
+<li>If it does not, people can change it.</li>
+<li>Locke wrote about rights and property. His work does not establish that personal data is a person’s property. That is a separate modern legal question.</li>
+</ul>
+<div class="scroll"><table>
+<tr><th>Question</th><th>Hobbes</th><th>Locke</th></tr>
+<tr><td>Life with no government</td><td>A war of all against all</td><td>People have rights, but nobody protects them well</td></tr>
+<tr><td>Why a government?</td><td>For order and safety</td><td>To protect our rights</td></tr>
+<tr><td>Can we change a bad one?</td><td>He warns that rebellion can bring disorder</td><td>Yes</td></tr>
+</table></div>
+<label class="tick"><input type="checkbox" data-tick="p2-loc"> I can explain this</label>
+</div>
+
+<div class="card fc" id="p2-raw">
+<div class="tags"><span class="tag g">In the test</span><span class="tag b">Politics</span></div>
+<h3>Rawls: fair rules</h3>
+<p class="who">United States, about 1921 to 2002.</p>
+<ul>
+<li>Make the rules <b>before</b> you know your place in society. Rawls called this the <b>veil of ignorance</b>.</li>
+<li>You could be rich or poor, healthy or ill. So you choose rules that are <b>fair</b> for everyone.</li>
+<li>Many differences between people come from <b>luck</b>, not from effort.</li>
+<li>A difference can be fair if it also helps the people who have least.</li>
+<li>In the mini society, rules looked different when we knew our <b>role</b>. A rule that helps only some people is <b>unfair</b>.</li>
+</ul>
+<label class="tick"><input type="checkbox" data-tick="p2-raw"> I can explain this</label>
+</div>
+
+<div class="card fc" id="p2-also">
+<div class="tags"><span class="tag n">Good to know</span></div>
+<h3>Also taught, not in the test</h3>
+<ul>
+<li><b>Aristotle on character.</b> Ask: what kind of person do I want to be? We become good by practice.</li>
+<li><b>Politeness.</b> It comes first, and it is not enough. It is not always fake.</li>
+<li><b>Mind and body.</b> Descartes said they are two different things. Then how does a thought move your hand?</li>
+<li><b>Free will.</b> Augustine said that we are free, so we are responsible.</li>
+<li><b>Debate words.</b> A <b>motion</b> is what the debate is about. A <b>reply</b> answers the other side. A <b>closing</b> is the last speech.</li>
+</ul>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="fin" class="block" data-block="fin">
+<h2><small>Block 3 &middot; Sessions 37 to 45 &middot; No test</small>Final period</h2>
+<p class="lead">Art and reality, then meaning. There is no test in this block. You use these ideas in your final product, in your class tasks and in the Olympiad.</p>
+<div class="panes" data-block="fin">
+<div class="pane facts on" data-pane="facts">
+
+<div class="card">
+<h3>What you need in this block</h3>
+<div class="scroll"><table>
+<tr><th>Topic</th><th>Can you do this?</th></tr>
+<tr><td><a href="#fin-art" class="gl">Plato on art</a></td><td>Explain why art is a copy of a copy, and why Plato worried about it</td></tr>
+<tr><td><a href="#fin-nie" class="gl">Nietzsche on art</a></td><td>Explain order and wild feeling, and why a sad work can be great</td></tr>
+<tr><td><a href="#fin-prof" class="gl">You and your profile</a></td><td>Use the cave to talk about an online profile</td></tr>
+<tr><td><a href="#fin-sar" class="gl">Sartre</a></td><td>Explain: first you exist, then you choose who you become</td></tr>
+<tr><td><a href="#fin-bea" class="gl">Beauvoir</a></td><td>Explain how society teaches roles</td></tr>
+<tr><td><a href="#fin-cam" class="gl">Camus</a></td><td>Explain the rock of Sisyphus and the word absurd</td></tr>
+<tr><td><a href="#fin-prod" class="gl">Your final product</a></td><td>Use the five steps and Plato or Nietzsche</td></tr>
+</table></div>
+</div>
+
+<div class="card fc" id="fin-art">
+<div class="tags"><span class="tag y">Art and reality</span></div>
+<h3>Plato: is art only a copy?</h3>
+<ul>
+<li>There are three beds. The first is the perfect <b>Idea</b> of a bed. The second is the bed that a carpenter makes. The third is the bed that a painter paints.</li>
+<li>So art is a <b>copy of a copy</b>. The artist is three steps from the truth.</li>
+<li>Plato also worried: art makes us feel so much that we can stop thinking.</li>
+<li>So he wanted the city to <b>control</b> art, because stories and music change how people feel and act.</li>
+<li>The other side: art can show us something that we did not see.</li>
+</ul>
+<p>Words: <b>art</b>, <b>copy</b>, <b>original</b>.</p>
+<label class="tick"><input type="checkbox" data-tick="fin-art"> I can explain this</label>
+</div>
+
+<div class="card fc" id="fin-nie">
+<div class="tags"><span class="tag y">Art and reality</span></div>
+<h3>Nietzsche: order and wild feeling</h3>
+<p class="who">Germany, about 1844 to 1900.</p>
+<ul>
+<li>Great art mixes two powers: <b>order</b> (Apollo) and wild <b>feeling</b> (Dionysus).</li>
+<li>A sad song or a <b>tragedy</b> can look at pain and still say yes to life.</li>
+<li>Art is close to life, and it gives us strength. He said: Art is the great stimulus to life.</li>
+<li>Each person can live like an artist who creates a life.</li>
+</ul>
+<div class="scroll"><table>
+<tr><th></th><th>Plato</th><th>Nietzsche</th></tr>
+<tr><td>Art is</td><td>Far from the truth</td><td>Close to life</td></tr>
+<tr><td>Strong feeling is</td><td>A danger. Reason must control it</td><td>A power. Great art needs it</td></tr>
+</table></div>
+<label class="tick"><input type="checkbox" data-tick="fin-nie"> I can explain this</label>
+</div>
+
+<div class="card fc" id="fin-prof">
+<div class="tags"><span class="tag y">Metaphysics</span></div>
+<h3>You or your profile?</h3>
+<ul>
+<li>A profile is an <b>image</b> of a person. For Plato, it is like a <b>shadow</b> on the cave wall.</li>
+<li>Always ask: what does the profile hide?</li>
+<li>The other side: a screen can show a true part of you.</li>
+</ul>
+<label class="tick"><input type="checkbox" data-tick="fin-prof"> I can explain this</label>
+</div>
+
+<div class="card fc" id="fin-sar">
+<div class="tags"><span class="tag y">Meaning</span></div>
+<h3>Sartre: you choose who you become</h3>
+<p class="who">France, about 1905 to 1980.</p>
+<ul>
+<li>First you are born. Then you make yourself. You are what you choose to do.</li>
+<li>Even when you do nothing, you are choosing.</li>
+<li>The limit: not all doors are open to everyone.</li>
+<li>Words: <b>freedom</b>, <b>choice</b>, <b>become</b>.</li>
+</ul>
+<label class="tick"><input type="checkbox" data-tick="fin-sar"> I can explain this</label>
+</div>
+
+<div class="card fc" id="fin-bea">
+<div class="tags"><span class="tag y">Meaning</span></div>
+<h3>Beauvoir: who decides who you are?</h3>
+<p class="who">France, about 1908 to 1986.</p>
+<ul>
+<li>From the first day, <b>society</b> teaches you what a woman or a man should be.</li>
+<li>Did you choose these rules? Some rules help us. Some limit us.</li>
+<li>Some of our choices are still free.</li>
+<li>Words: <b>society</b>, <b>role</b>, <b>free</b>.</li>
+</ul>
+<label class="tick"><input type="checkbox" data-tick="fin-bea"> I can explain this</label>
+</div>
+
+<div class="card fc" id="fin-cam">
+<div class="tags"><span class="tag y">Meaning</span></div>
+<h3>Camus: the rock of Sisyphus</h3>
+<p class="who">France and Algeria, about 1913 to 1960.</p>
+<ul>
+<li>Sisyphus must push a rock up a mountain for ever. The rock always falls.</li>
+<li>We ask if life has a meaning. The world is silent and gives no ready answer. Camus calls this <b>absurd</b>.</li>
+<li>His answer: we can still live fully.</li>
+<li>Words: <b>absurd</b>, <b>meaning</b>, <b>control</b>. Ask: what can I control?</li>
+</ul>
+<label class="tick"><input type="checkbox" data-tick="fin-cam"> I can explain this</label>
+</div>
+
+<div class="card fc" id="fin-prod">
+<div class="tags"><span class="tag y">Core activity</span></div>
+<h3>Your final product</h3>
+<ul>
+<li>You use the same type of product as in March: essay, speech, debate or videoblog. The topic is art and reality.</li>
+<li>Use <b>Plato and Nietzsche</b>. You can add other thinkers from the course.</li>
+<li>Always use the five steps: position, reason 1, reason 2, the other side, conclusion.</li>
+<li>Due Mon 3 May. The rubric is on Canvas.</li>
+</ul>
+<label class="tick"><input type="checkbox" data-tick="fin-prod"> I can explain this</label>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="all">
+<h2><small>All blocks</small>Whole semester</h2>
+<p class="lead">A mixed self-check with questions from all three blocks. Do it near the end of the course.</p>
+<div id="allbox"></div>
+</section>
+
+<section id="progress">
+<h2><small>Only you can see this</small>My progress</h2>
+<p class="lead">Your ticks and scores are saved in this browser. Nothing is sent to anyone.</p>
+<div id="progbox"></div>
+</section>
+
+</main>
+<footer><div class="wrap">Philosophy 6 Fact Guide. Made for the students of Philosophy 6. Dates of thinkers are only for orientation and are not in the tests.</div></footer>
+<script>
+
+/* ===== DATA: topics, questions, words, writing prompts ===== */
+var BLOCKS = {
+  p1:  {name:"Partial 1", topics:{args:"Arguments", fall:"Fallacies", valid:"True and valid", news:"News", soc:"Socrates", pla:"Plato", ari:"Aristotle", des:"Descartes", hum:"Hume", views:"Views of knowledge"}},
+  p2:  {name:"Partial 2", topics:{val:"Values", mill:"Mill", kant:"Kant", free:"Free will and responsibility", id:"Identity", mach:"Machines", hob:"Hobbes", loc:"Locke", raw:"Rawls"}},
+  fin: {name:"Final period", topics:{art:"Plato on art", nie:"Nietzsche on art", prof:"You and your profile", sar:"Sartre", bea:"Beauvoir", cam:"Camus", prod:"Final product"}}
+};
+var Q = [];
+/* m = multiple choice (correct answer FIRST, the page shuffles), g = gap fill, x = match */
+function m(b,t,q,o,w){Q.push({b:b,t:t,k:"m",q:q,o:o,w:w});}
+function g(b,t,q,a,w){Q.push({b:b,t:t,k:"g",q:q,a:a,w:w});}
+function x(b,t,q,p,w){Q.push({b:b,t:t,k:"x",q:q,p:p,w:w});}
+
+/* ---------- PARTIAL 1 ---------- */
+m("p1","args","Ali says: Schools should start later, because teenagers need more sleep. What is the reason?",
+  ["Teenagers need more sleep","Schools should start later","Ali is a teenager","Schools are important"],
+  "The reason comes after because. The claim is what Ali wants us to believe.");
+m("p1","args","Mia says: You must vote, because every vote counts. What is the claim?",
+  ["You must vote","Every vote counts","Mia is a good citizen","Many people do not vote"],
+  "The claim is what someone wants you to believe. The reason comes after because.");
+m("p1","args","Which statement is a checkable scientific fact?",
+  ["Pure water freezes at 0 degrees Celsius at standard air pressure","Winter is the best season","Everyone should learn to swim","Cold weather is too unpleasant"],
+  "A fact can be checked. The other sentences say what a person thinks.");
+g("p1","args","A good argument has ___ reasons that really support the claim.",["true"],
+  "True reasons that support the claim make an argument good.");
+m("p1","args","Which reason is the best evidence for the claim: This school needs a new library?",
+  ["A survey shows that 300 students cannot find the book they need","My friend likes reading","Libraries are nice places","Other schools have a new library"],
+  "Evidence is information that you can check and that really supports the claim.");
+
+m("p1","fall","You say that we need more bike lanes. He answers: Why listen to you? You do not even have a bike. Which fallacy is this?",
+  ["Personal attack","Straw man","False choice","Slippery slope"],
+  "He attacks the person and not the idea.");
+m("p1","fall","I want a shorter school day. Answer: So you want students to learn nothing! Which fallacy is this?",
+  ["Straw man","Personal attack","Popularity","Hasty generalisation"],
+  "The answer changes what you said, and then attacks the changed version.");
+m("p1","fall","Either we ban all phones, or students will never learn anything. Which fallacy is this?",
+  ["False choice","Straw man","Popularity","Personal attack"],
+  "It says there are only two options. There are more.");
+m("p1","fall","If we allow one late arrival, everyone will come late and the school will close. Which fallacy is this?",
+  ["Slippery slope","False choice","Straw man","Popularity"],
+  "One small step is said to end in disaster, with no proof.");
+m("p1","fall","Millions of people watch this series, so it must be good. Which fallacy is this?",
+  ["Popularity","Hasty generalisation","Slippery slope","False choice"],
+  "Many people do it, so it is right. That is not a reason.");
+m("p1","fall","My neighbour's dog bit me, so all dogs are dangerous. Which fallacy is this?",
+  ["Hasty generalisation","Popularity","Personal attack","Straw man"],
+  "One case is used to make a rule for everyone.");
+g("p1","fall","A fallacy is a ___ in reasoning that weakens an argument.",["mistake","mistake in reasoning"],
+  "A fallacy is a mistake in reasoning that weakens an argument.");
+m("p1","fall","A person attacks Ana, who says: The Earth is round. Does this make her claim false?",
+  ["No. An attack on the person does not change the claim","Yes. A bad person cannot tell the truth","Yes. Fallacies always make a claim false","No. Because many people agree with her"],
+  "A fallacy makes the argument weak. The claim can still be true.");
+x("p1","fall","Match each fallacy with its trick.",
+  [["Personal attack","Attacks the person, not the idea"],["Straw man","Changes what you said, then attacks it"],["False choice","Says there are only two options"],["Slippery slope","Says one small step ends in disaster"],["Popularity","Says a claim is true or good because many people accept it"],["Hasty generalisation","Makes a rule from one or two cases"]],
+  "These are the six tricks of the course.");
+
+m("p1","valid","What does valid mean?",
+  ["If the reasons are true, the claim must be true","The claim is true in real life","Many people agree with the claim","The argument has a good example"],
+  "Valid is about the shape of the argument, not about the real world.");
+m("p1","valid","All birds can fly. Penguins are birds. So penguins can fly. Is this argument valid?",
+  ["Yes, it is valid, but the first reason is not true","No, because penguins cannot fly","No, because penguins live in cold places","Yes, because the claim is true"],
+  "If both reasons were true, the claim would have to be true. So it is valid. The first reason is false.");
+m("p1","valid","An argument has true reasons, but the claim does not follow from them. What can we say?",
+  ["The argument is not valid","The argument is valid, because the reasons are true","The claim is a fact","The argument is a fallacy of popularity"],
+  "In a valid argument, the true reasons must lead to the claim.");
+g("p1","valid","A true claim matches the real world. A ___ argument is one where true reasons must give a true claim.",["valid"],
+  "True is about the world. Valid is about the argument.");
+
+g("p1","news","Three questions for news: Who said it? What is the evidence? Who ___?",["benefits","benefit"],
+  "Ask who gains money or power from the news.");
+m("p1","news","A new account, three days old, posts big news with no link. What do you do?",
+  ["Doubt it until you find evidence","Share it quickly","Trust it, because it is new","Trust it if a friend shared it"],
+  "A new account and no link are reasons to check further. Look for evidence before you share it.");
+m("p1","news","A juice company pays for a study that says its juice is very healthy. What is the problem?",
+  ["The source may be biased, because the company benefits","Studies are never true","Juice is never healthy","The study is too old"],
+  "A source that benefits can lean to one side. Check the study before you trust it.");
+
+m("p1","soc","Where did Socrates ask his questions?",
+  ["In the market of Athens","In a school that he built","In the army","In the courts only"],
+  "He talked to people in the market every day.");
+m("p1","soc","About how many citizens were in the jury at the trial of Socrates?",
+  ["About 500","12","About 50","About 5,000"],
+  "A jury of about 500 citizens decided.");
+m("p1","soc","Socrates said he was like a fly on a big, lazy horse. What did he mean?",
+  ["His questions wake Athens up","He wanted to hurt Athens","He was small and not important","He wanted to run away"],
+  "His questions help Athens to think, even if they are annoying.");
+m("p1","soc","Tom says: A fair teacher gives everyone the same mark. Which counter-example breaks this?",
+  ["A teacher gives the same mark to a student who worked hard and to one who did nothing. That is not fair","A teacher who is kind to everyone","A teacher who explains very well","A teacher whom many students like"],
+  "A counter-example is one case that breaks the definition.");
+g("p1","soc","Name one writer who recorded conversations with Socrates: ___.",["Plato","Xenophon"],
+  "Socrates wrote no books. Plato and Xenophon recorded conversations with him.");
+m("p1","soc","Which is one charge against Socrates?",
+  ["He did not respect the gods of the city","He took money from the young","He wanted to become king","He refused to pay tax"],
+  "The two charges: no respect for the gods, and a bad influence on the young.");
+
+m("p1","pla","In Plato's cave, what are the shadows?",
+  ["Copies that the prisoners think are real","The sun","The freed prisoner","The fire"],
+  "The prisoners see only shadows and think that they are the real things.");
+m("p1","pla","The freed prisoner goes back and tells the others. What do they do?",
+  ["They laugh and do not want to leave","They thank him and follow him","They free themselves at once","They do not hear him"],
+  "Learning can be hard, and people do not like to leave what they know.");
+m("p1","pla","What is Plato's chariot a picture of?",
+  ["The soul, with reason as the driver and two horses","The city and its laws","The body and its senses","The cave and the fire"],
+  "Reason drives. One horse is noble and brave. The other is wild and wants pleasure.");
+m("p1","pla","You are tired and want to scroll your phone, but you promised to study. Who should hold the reins in Plato's chariot?",
+  ["Reason","The horse that wants pleasure","The brave horse","Your friends"],
+  "Reason must control both horses.");
+m("p1","pla","Why does Plato not trust the senses?",
+  ["They can trick us, and we see only copies","They are too slow","They only work in the dark","They cannot see colours"],
+  "In the cave, the senses show only shadows.");
+m("p1","pla","For Plato, how do we find the truth?",
+  ["By using reason","By looking at as many things as we can","By asking the most people","By trusting our feelings"],
+  "Plato trusts reason. Looking at the real world is Aristotle's way.");
+g("p1","pla","In the cave story, the prisoner who leaves at last sees the ___.",["sun"],
+  "The sun stands for the truth.");
+
+m("p1","ari","A bronze statue of a horse. For Aristotle, what is the form?",
+  ["The shape of a horse","The bronze","The shadow of the statue","The perfect horse in another world"],
+  "Matter is what it is made of (bronze). Form is its shape or kind.");
+m("p1","ari","How do we learn what a cat is, for Aristotle?",
+  ["By looking at many cats and seeing what they share","By remembering a perfect cat","By never trusting our eyes","By reading the word cat"],
+  "Aristotle starts from the real world and the senses.");
+m("p1","ari","Aristotle says courage is in the middle. What are the two extremes?",
+  ["Cowardice and recklessness","Anger and calm","Fear and sadness","Pride and shame"],
+  "Too little courage is cowardice. Too much is recklessness.");
+m("p1","ari","Jana wants to be generous. How does she become generous, for Aristotle?",
+  ["By practising generous acts until they are a habit","By being born generous","By giving away everything once","By reading about generosity"],
+  "We become good by practice.");
+g("p1","ari","Aristotle says a virtue is in the ___ between too little and too much.",["middle","mean"],
+  "This is the golden mean.");
+
+m("p1","des","What did Descartes do with his beliefs?",
+  ["He doubted everything that he could","He believed everything","He asked other people to vote","He wrote them down and stopped"],
+  "He doubted to find something certain.");
+g("p1","des","Descartes said: I think, so I ___.",["exist","am"],
+  "If he was thinking, he had to exist.");
+m("p1","des","Descartes is a rationalist. What does this mean?",
+  ["Reason has a key role in knowledge","The best knowledge comes from experience","The best knowledge comes from other people","The best knowledge comes from dreams"],
+  "Rationalism trusts reason.");
+m("p1","des","Why could Descartes not trust his senses completely?",
+  ["They sometimes trick us, and dreams can feel real","They never work","They only work for scientists","They are not part of the body"],
+  "He asked: how do I know that I am not dreaming now?");
+
+m("p1","hum","Hume asks why you believe the sun will rise tomorrow. What is his answer?",
+  ["It is a habit: it always did, but that is not proof","We can prove it with reason","The sun wants to rise","Everyone agrees"],
+  "Hume says the future may not be like the past, and we cannot prove that it will.");
+m("p1","hum","Ben has never been bitten by his dog, so he expects that it will never bite. Which word fits Hume best?",
+  ["Habit","Proof","Virtue","Valid"],
+  "He expects it from experience. It is not proof.");
+x("p1","views","Match each view of knowledge with its main idea.",
+  [["Rationalism","Reason has a key role in knowledge"],["Empiricism","Experience has a key role in knowledge"],["Scepticism","Some sceptics question whether we can know a claim with certainty"],["Relativism","What counts as true can depend on the person or viewpoint"]],
+  "These four views are in the unit on knowledge.");
+x("p1","hum","Match each thinker with one idea.",
+  [["Socrates","Questions and counter-examples"],["Plato","Shadows in a cave, reason finds truth"],["Aristotle","Matter and form, the middle way"],["Descartes","Doubt everything, then: I think"],["Hume","Habit, not proof"]],
+  "These are the five thinkers of Partial 1.");
+
+/* ---------- PARTIAL 2 ---------- */
+m("p2","val","A friend asks you to lie to protect her feelings. Which two values clash?",
+  ["Honesty and kindness","Beauty and safety","Property and power","Order and luck"],
+  "When two values clash, you must make a choice.");
+m("p2","val","A new factory gives jobs to a town, but the river gets dirty. What is the dirty river?",
+  ["A side effect","A value","A right","A duty"],
+  "A side effect is an extra result that was not part of the aim. It can be good or bad.");
+g("p2","val","A ___ is something that is important to us, for example honesty or fairness.",["value"],
+  "Ethics often asks which value matters most.");
+m("p2","val","In the lever case, one person dies. In the bridge case, you push a person. Why do many people feel the bridge case is different?",
+  ["In the bridge case, the person is used as a means to stop the train","More people die on the bridge","The bridge is higher","Nobody is in danger"],
+  "Many people see the person being pushed as a means to stop the train. Philosophers debate why the cases feel different.");
+
+m("p2","mill","What is the right action for Mill?",
+  ["The one that brings the most happiness to the most people","The one that follows the oldest rule","The one that makes you happiest","The one that a brave person chooses"],
+  "Mill looks at results.");
+m("p2","mill","In Mill's happiness test, whose happiness do we count?",
+  ["Everyone's, and every person counts the same","Only the majority","Only your own","Only the leader's"],
+  "Mill is not selfish. Your happiness counts, and so does the happiness of every other person.");
+m("p2","mill","Which problem does the happiness test have?",
+  ["One person can suffer while the majority is happy","It ignores the results","It says that only rules matter","It is only for rich people"],
+  "Can we harm one person to help many?");
+g("p2","mill","Mill asks us to look at the ___ of an action.",["results","result","consequences"],
+  "Mill is about results. Kant is about rules.");
+m("p2","mill","A class votes to cancel a test. Most students are happy, but two students needed the test to improve their grade. How does Mill look at this?",
+  ["He counts all the happiness and unhappiness, and asks which is bigger","He asks which rule is the oldest","He counts only the two students","He ignores the vote"],
+  "The happiness test compares what all groups gain and lose.");
+
+m("p2","kant","Which question belongs to Kant?",
+  ["Could I accept everyone following my rule?","Which choice makes most people happy?","What kind of person do I want to be?","Who benefits most?"],
+  "This is the everyone test.");
+m("p2","kant","Eva wants to skip the queue just this once. Why does Kant say no?",
+  ["If everyone did it, queues would not work","It makes people unhappy, so the total is bad","Eva is not brave enough","Somebody will see her"],
+  "Test the rule: what happens if everyone does it?");
+m("p2","kant","Which action uses a person only as a tool?",
+  ["Pretending to like a classmate only to get invited to her party","Paying a driver and thanking him","Asking a friend for help and helping him later","Asking a teacher a question in class"],
+  "Kant says: never use a person only as a tool.");
+g("p2","kant","Kant says: never use a person only as a ___.",["tool","means"],
+  "Respect every person as more than a tool.");
+m("p2","kant","Kant says to keep a promise even when nobody sees. Which word fits?",
+  ["Duty","Luck","Result","Majority"],
+  "Duty means doing the right thing because it is right.");
+m("p2","kant","The man at the door asks where your friend is hiding, and you know he wants to hurt her. Kant's rule says never lie. What is the problem?",
+  ["A good rule can give a terrible result","The rule only counts the majority","The rule asks about happiness","The rule is too short"],
+  "This is the main problem of Kant's idea.");
+
+m("p2","free","What does free will mean?",
+  ["The power to choose your action","The power to do anything","A gift from the government","A habit"],
+  "If you choose, you have free will.");
+m("p2","free","Some thinkers say every choice has a cause. What is a cause?",
+  ["Something that makes another thing happen","A rule from the school","A reason to feel proud","A kind of luck"],
+  "A cause leads to an effect. Maybe our choices have causes too.");
+m("p2","free","Daniel drives fast because he is late for a party. He knows the road is dangerous. Is he responsible?",
+  ["Yes, because he chose to do it","No, because he was late","No, because the road is dangerous","No, because the car is a machine"],
+  "You are responsible for what you choose.");
+g("p2","free","A person is ___ for an action when they chose it, so we can blame or praise them.",["responsible"],
+  "Responsibility depends on choice.");
+
+m("p2","id","Every piece of wood on a ship is replaced, one by one. What is the puzzle?",
+  ["Is it still the same ship?","How does a ship float?","Who built the ship?","How much does it cost?"],
+  "This is the ship of Theseus.");
+m("p2","id","What are the three answers to: what makes you you?",
+  ["Body, memory and character","Name, age and address","Mind, soul and luck","Power, fear and order"],
+  "Memory, body and character are the three answers of the lesson.");
+m("p2","id","Your body changes over the years. Which answer to what makes you you does this make difficult?",
+  ["The body","Memory","Character","All three equally"],
+  "If the body changes completely, like the ship, the body cannot be what makes you you.");
+g("p2","id","Identity means what makes you the ___ person over time.",["same"],
+  "The ship of Theseus asks the same question about a ship.");
+
+m("p2","mach","In Turing's test, how do you question the machine?",
+  ["In writing, without seeing it","With a brain scan","By looking at the metal inside","By asking it to lift something"],
+  "You judge only the answers.");
+m("p2","mach","What does it mean for a machine to pass Turing's test?",
+  ["A judge cannot tell its written replies from a person's","It can answer every question correctly","It understands every word","It can speak without a computer"],
+  "The test checks whether a judge can tell the machine's written replies from a person's. It does not settle every question about thinking.");
+m("p2","mach","What is the main problem of Turing's test?",
+  ["To answer well is not the same as to understand","Machines cannot write","People cannot write questions","Computers are too slow"],
+  "This is the other side in the lesson.");
+
+m("p2","hob","For Hobbes, what is life like with no government?",
+  ["A war of all against all","Peaceful and equal","Happy and free","Slow but fair"],
+  "Without a government, people fear each other and may use force to protect themselves.");
+m("p2","hob","What is the deal in Hobbes?",
+  ["We give up some freedom, and we get safety and order","We give up property, and we get happiness","We give up fear, and we get power","We give up laws, and we get peace"],
+  "We accept a government with power, and it gives us order.");
+g("p2","hob","Hobbes lived in a time of ___, and this changed his ideas.",["war"],
+  "He saw what life looks like when order breaks.");
+m("p2","hob","Which feeling is the main problem with no government, for Hobbes?",
+  ["Fear","Pride","Boredom","Luck"],
+  "People fear each other and may use force to protect themselves.");
+
+m("p2","loc","Which three rights does Locke name?",
+  ["Life, liberty and property","Life, power and fame","Order, safety and fear","Duty, habit and luck"],
+  "A government must protect them.");
+m("p2","loc","A government does not protect rights. What can the people do, for Locke?",
+  ["Change the government","Obey it more","Give up their rights","Leave and never return"],
+  "A government that does not protect rights can be changed.");
+m("p2","loc","Hobbes and Locke both want a government. What is the difference?",
+  ["Hobbes wants it for order and safety. Locke wants it to protect rights","Hobbes wants it to protect rights. Locke wants it for order","Both say it must make people equal","Both say it can never be changed"],
+  "Hobbes is about order. Locke is about rights.");
+m("p2","loc","What should a government do, for Locke?",
+  ["Protect people's rights to life, liberty and property","Choose what people are allowed to believe","Take away rights when people disagree","Give rights only to wealthy people"],
+  "Locke says a government's role is to protect people's rights.");
+
+m("p2","raw","For Rawls, when do we choose the rules?",
+  ["Before we know our place in society","After we become rich","When the strong decide","When most people vote"],
+  "We do not know if we will be rich or poor.");
+m("p2","raw","Why does not knowing your place help, for Rawls?",
+  ["You could be anyone, so you choose rules that are fair for everyone","You choose rules that help you","You do not need rules","You cannot choose"],
+  "Fear of being the one who loses makes us choose fair rules.");
+g("p2","raw","Rawls asks: what rules would you choose if you did not know your ___ in society?",["place","role"],
+  "In the mini society, we got our role only after we made the rules.");
+m("p2","raw","For Rawls, when can a difference between people be fair?",
+  ["When it also helps the people who have least","When it comes from luck","When the people at the top decide","When most people vote for it"],
+  "A fair rule must be acceptable to the person with least.");
+x("p2","raw","Match each thinker with one idea.",
+  [["Mill","The most happiness for the most people"],["Kant","Could you accept everyone following the same rule?"],["Hobbes","Without a government, a war of all against all"],["Locke","Rights: life, liberty and property"],["Rawls","Make the rules before you know your place"]],
+  "These are the five thinkers of Partial 2.");
+x("p2","val","Match each word with its meaning.",
+  [[ "Side effect","An extra result that was not part of the aim. It can be good or bad"],["Majority","More than half of the people"],["Duty","What you must do because it is right"],["Exception","A case that does not follow the rule"],["Responsible","Can be blamed or praised for a choice"]],
+  "These words are from the lessons on ethics and free will.");
+
+/* ---------- FINAL PERIOD ---------- */
+m("fin","art","Plato says there are three beds. Which is the most real?",
+  ["The perfect Idea of a bed","The painting of a bed","The bed that a carpenter makes","All three are equally real"],
+  "The Idea is the most real. The carpenter copies it, and the painter copies the carpenter.");
+m("fin","art","Why is art a copy of a copy, for Plato?",
+  ["The painter copies the carpenter's bed, and that bed copies the Idea","Painters always copy other painters","Art is made from old materials","Artists never see real things"],
+  "This is why the artist is three steps from the truth.");
+m("fin","art","Why was Plato worried about art?",
+  ["It makes us feel so much that we can stop thinking","It costs too much","It is too difficult to understand","It makes people lazy workers"],
+  "Strong feelings can win over reason.");
+g("fin","art","Plato says the artist is three steps from the ___.",["truth"],
+  "Idea, object, picture: three steps.");
+m("fin","art","What did Plato want the city to do about art?",
+  ["Control it, because stories and music change how people act","Pay all artists","Ignore it","Teach only art"],
+  "He thought art has power over feelings and behaviour.");
+
+m("fin","nie","Nietzsche says that great art mixes two powers. Which?",
+  ["Order and wild feeling","Reason and fear","Matter and form","Duty and result"],
+  "Order is Apollo. Wild feeling is Dionysus.");
+m("fin","nie","Why can a sad tragedy be great art, for Nietzsche?",
+  ["It looks at pain and still says yes to life","It helps us forget pain","It teaches us to avoid pain","It copies real life exactly"],
+  "Art gives strength to face life.");
+g("fin","nie","Nietzsche said: Art is the great stimulus to ___.",["life"],
+  "In simple English: art gives us the energy to live.");
+m("fin","nie","What is the main difference between Plato and Nietzsche about art?",
+  ["Plato says art is far from the truth. Nietzsche says art is close to life","Plato loves art. Nietzsche hates art","Plato says art is a business. Nietzsche says it is a game","They agree that art is a copy"],
+  "They give opposite answers to: is art only a copy?");
+m("fin","nie","Which work is closest to wild feeling, on the line from order to wild feeling?",
+  ["A street party with drums","A slow piano piece","A photo of an empty white room","A list of rules"],
+  "Order is calm and clear. Wild feeling is loud and strong.");
+
+m("fin","prof","In the invented profile task, what is the profile like in Plato's cave?",
+  ["A shadow","The sun","The fire","The freed prisoner"],
+  "A profile is an image of a person, a copy that can look real.");
+m("fin","prof","What do we look for behind a profile?",
+  ["What the profile hides","How many followers it has","Which app it uses","Who made the best photo"],
+  "The task asks you to find what the profile hides.");
+m("fin","prof","What is the other side of the argument about profiles?",
+  ["A screen can show a true part of you","A profile is always false","A profile is the Idea of a person","You are your followers"],
+  "A profile can be a copy and still show something true.");
+
+m("fin","sar","Sartre says: first you are born. Then...",
+  ["You choose who you become","Society chooses for you","You follow your nature","You wait for a purpose"],
+  "First you exist, then you make yourself.");
+m("fin","sar","For Sartre, when you do nothing, what are you doing?",
+  ["Choosing","Resting from choices","Following a rule","Avoiding freedom"],
+  "Even when you do nothing, you choose.");
+m("fin","sar","Which sentence is a limit on freedom in the lesson?",
+  ["Not all doors are open to everyone","Everybody has the same choices","We are never free","Rules are always fair"],
+  "Our choices depend on our situation too.");
+g("fin","sar","Sartre: first you ___, and then you make yourself.",["exist","are born"],
+  "First you exist. Your purpose comes after.");
+
+m("fin","bea","What question did Beauvoir ask?",
+  ["Did you choose the rules about what a woman or a man should be?","Is art a copy of a copy?","Can a machine think?","Who owns your data?"],
+  "She asked how society teaches roles from the first day.");
+m("fin","bea","Where do we learn the rules about roles, for Beauvoir?",
+  ["From society, from the first day","From our genes only","From philosophers only","We are born knowing them"],
+  "Society teaches us roles.");
+m("fin","bea","Which is an example of Beauvoir's idea?",
+  ["A child is told that some jobs are for boys and others for girls","A child learns to read","A child likes music","A child wins a prize"],
+  "A rule about roles that the child did not choose.");
+g("fin","bea","Beauvoir says society teaches us our ___ from the first day.",["roles","role"],
+  "Roles are rules about how a woman or a man should be.");
+
+m("fin","cam","In the story of Sisyphus, what must the man do?",
+  ["Push a rock up a mountain for ever","Climb a mountain once","Build a wall","Carry water to the gods"],
+  "The rock always falls, so he starts again.");
+m("fin","cam","What does Camus say about the world?",
+  ["It gives no ready answer, and we can still live fully","It always gives the answer","It has a purpose that we can find","It is not real"],
+  "This is the absurd, and Camus says we can still live fully.");
+g("fin","cam","Camus uses the word ___ for the meeting of our questions and a silent world.",["absurd"],
+  "The absurd.");
+
+m("fin","prod","What are the five steps of a good written answer?",
+  ["Position, reason 1, reason 2, the other side, conclusion","Question, answer, proof, example, summary","Opinion, quotation, fact, date, name","Introduction, story, joke, quotation, thanks"],
+  "Use the five steps in the essay, the speech, the debate and the videoblog.");
+m("fin","prod","Which two thinkers do you use in the final product on art and reality?",
+  ["Plato and Nietzsche","Mill and Kant","Hobbes and Locke","Socrates and Hume"],
+  "The topic of the final product is art and reality.");
+x("fin","art","Match each thinker with one idea.",
+  [["Plato","Art is a copy of a copy"],["Nietzsche","Art mixes order and wild feeling"],["Sartre","First you exist, then you choose"],["Beauvoir","Society teaches roles"],["Camus","Live fully in an absurd world"]],
+  "These five thinkers are in the final period.");
+x("fin","sar","Match each word with its meaning.",
+  [["Tragedy","A sad story that looks at pain"],["Profile","An image of a person online"],["Society","All the people who live together, with their rules"],["Absurd","A clash between our search for meaning and a world that gives no answer"],["Freedom","The power to choose"]],
+  "These are words of the last unit.");
+
+/* ---------- WORDS (flash cards) ---------- */
+var TERMS = [
+ ["p1","claim","What someone wants you to believe."],["p1","reason","The part after because. It says why."],["p1","evidence","Information that you can check and that supports a claim."],
+ ["p1","bias","When a source leans to one side."],["p1","source","The person or place that gives the information."],["p1","fact","Something that can be checked."],
+ ["p1","opinion","What a person thinks."],["p1","fallacy","A mistake in reasoning that weakens an argument."],["p1","valid","If the reasons are true, the claim must be true."],
+ ["p1","counter-example","One case that breaks a rule or a definition."],["p1","definition","A sentence that says what a word means."],["p1","contradict","To say the opposite."],
+ ["p1","myth","An old story, often about gods, that explains the world."],["p1","trial","A meeting in court to decide if a person is guilty."],["p1","jury","A group of citizens who decide in a trial."],
+ ["p1","shadow","In Plato's cave, a copy that the prisoners think is real."],["p1","copy","Something made to look like the original."],["p1","prisoner","A person who cannot leave."],
+ ["p1","soul","For Plato, the part of you that thinks and feels."],["p1","desire","A strong wish for something."],["p1","matter","What a thing is made of."],
+ ["p1","form","The shape or kind of a thing."],["p1","senses","Sight, hearing, smell, taste and touch."],["p1","virtue","A good quality of character, like courage."],
+ ["p1","extreme","Too much or too little."],["p1","habit","Something that you do again and again."],["p1","doubt","To not be sure."],
+ ["p1","certain","Completely sure."],["p1","exist","To be real."],["p1","experience","What you see, hear and do in life."],
+ ["p1","rationalism","Reason has a key role in knowledge."],["p1","empiricism","Experience has a key role in knowledge."],["p1","scepticism","Some sceptics question whether we can know a claim with certainty."],
+ ["p1","relativism","What counts as true can depend on the person or viewpoint."],["p1","prove","To show that something must be true."],["p1","expect","To think that something will happen."],
+ ["p1","truth","What is really so."],
+ ["p2","value","Something that is important to us, like honesty."],["p2","choice","When you decide between two or more things."],["p2","side effect","An extra result that was not part of the aim. It can be good or bad."],
+ ["p2","result","What happens after an action."],["p2","majority","More than half of the people."],["p2","harm","To hurt a person or to do damage."],
+ ["p2","rule","A sentence that says what to do."],["p2","duty","What you must do because it is right."],["p2","exception","A case that does not follow the rule."],
+ ["p2","character","The kind of person you are, in how you act."],["p2","free will","The power to choose your action."],["p2","cause","Something that makes another thing happen."],
+ ["p2","responsible","Can be blamed or praised for a choice."],["p2","identity","Who you are, and what makes you the same person over time."],["p2","memory","What you remember about your life."],
+ ["p2","machine","A thing that works without being alive, for example a computer."],["p2","test","A way to find out if something is true or possible."],["p2","power","The ability to make others do things."],
+ ["p2","fear","The feeling when you think that something bad can happen."],["p2","order","When people follow rules and there is no chaos."],["p2","rights","What every person can ask for, like life and liberty."],
+ ["p2","property","Something that belongs to you."],["p2","protect","To keep safe."],["p2","fair","The same rules for everyone, with no unfair advantage."],
+ ["p2","unequal","Not the same."],["p2","luck","Good or bad things that happen without a reason or effort."],["p2","role","Your place and job in a group."],
+ ["p2","unfair","Not right, because it helps some people more than others."],["p2","justice","When people get what is fair."],["p2","government","The group of people who make and use the laws of a country."],
+ ["p2","motion","The sentence that a debate is about."],["p2","reply","An answer to the other side."],["p2","closing","The last speech of a debate."],
+ ["fin","art","Something made to show a feeling or an idea."],["fin","original","The first one that other things copy."],["fin","tragedy","A sad story that looks at pain and loss."],
+ ["fin","feeling","What you feel inside, for example joy or fear."],["fin","profile","A page that shows a person online."],["fin","image","A picture or an idea of something."],
+ ["fin","real","True, not made up."],["fin","freedom","The power to choose."],["fin","become","To start to be something new."],
+ ["fin","society","All the people who live together, with their rules."],["fin","absurd","A clash between our search for meaning and a world that gives no answer."],["fin","meaning","The reason or the purpose of something."],
+ ["fin","control","To decide what happens."]
+];
+
+/* ---------- WRITING PROMPTS ---------- */
+var WRITE = [
+ {id:"p1a", b:"p1", words:50, title:"Socrates and a definition",
+  q:"Mia says: A good friend is a person who always agrees with you. Break this definition with one counter-example. Then write a better definition.",
+  start:["One case that breaks it is ...","A better definition is ..."],
+  check:["I give a real counter-example","The counter-example really breaks the definition","My new definition is better and has a reason"],
+  model:"One case that breaks it is a friend who agrees with everything, even when you are about to make a big mistake. That is not a good friend. A better definition is: a good friend is a person who is honest with you and cares about you, because a friend should help you to see the truth."},
+ {id:"p1b", b:"p1", words:100, title:"Should we trust our eyes?",
+  q:"Should we trust our eyes? Use Plato or Aristotle. Give an example, one reason from the other side, and your answer.",
+  start:["I think that ...","Plato / Aristotle said that ...","For example, ...","Some people think that ... However, ..."],
+  check:["Position is clear","The thinker's idea is correct","I give an example","I give the other side and my answer","I end with a conclusion"],
+  model:"I think that we should trust our eyes, together with our reason. Plato said that our senses can trick us, like the shadows on the cave wall. For example, a straight stick looks bent in water. Aristotle said that we learn about the world by looking at it. For example, I learn what a dog is by seeing many dogs. Some people think that our eyes are never safe. However, we can check what we see with reason and with other people. So we should use both."},
+ {id:"p2a", b:"p2", words:60, title:"Fair rules for a trip",
+  q:"You and four friends will share the money for a school trip. You do not know which of you is rich and which is poor. Which rules do you choose? Use Rawls and give one reason from the other side.",
+  start:["I would choose ...","Rawls would say that ... because ...","Some people think that ... However, ..."],
+  check:["I choose clear rules","I explain the idea of not knowing my place","I give the other side and my answer"],
+  model:"I would choose rules that help the person with least money, for example, everybody pays a part that fits their money. Rawls would say that we choose fair rules when we do not know our place, because we could be the poor one. Some people think that everyone should pay the same. However, the same price can be too much for a poor family."},
+ {id:"p2b", b:"p2", words:100, title:"A trip, or a person left out",
+  q:"The class wants a trip to the water park. One student cannot swim and will feel left out. Use Mill or Kant to decide. Give an example, one reason from the other side, and your answer.",
+  start:["I think that the class should ...","Mill / Kant would say that ...","The value that matters most is ...","Some people think that ... However, ..."],
+  check:["Position is clear","Mill or Kant is used correctly","I name one value","I give the other side and my answer","I end with a conclusion"],
+  model:"I think that the class should choose a trip where everybody can join. Mill would count the happiness of all students, and one student who feels left out makes the total smaller. Kant would ask: would we want a rule that always leaves one person out? The value that matters most is fairness. Some people think that the majority should decide. However, a trip that all enjoy gives more happiness and it respects every person."},
+ {id:"fa", b:"fin", words:80, title:"A sad song",
+  q:"Can a sad song be great art? Use Nietzsche, and say what Plato would answer.",
+  start:["I think that ...","Nietzsche would say that ...","Plato would answer that ...","I agree with ... because ..."],
+  check:["Position is clear","Nietzsche is used correctly","Plato's answer is correct","I give a reason and an example"],
+  model:"I think that a sad song can be great art. Nietzsche would say that great art mixes order and wild feeling, and a sad song looks at pain and still says yes to life. Plato would answer that the song makes us feel so much that we stop thinking. I agree with Nietzsche, because a sad song after a bad day can give me strength, and then I can think better."},
+ {id:"fb", b:"fin", words:100, title:"Do you choose who you become?",
+  q:"Do you choose who you become? Use Sartre or Beauvoir. Give an example and one reason from the other side.",
+  start:["I think that ...","Sartre / Beauvoir said that ...","For example, ...","Some people think that ... However, ..."],
+  check:["Position is clear","The thinker's idea is correct","I give an example","I give the other side and my answer","I end with a conclusion"],
+  model:"I think that we choose a large part of who we become, but not everything. Sartre said that first we are born and then we make ourselves, so even when we do nothing, we choose. For example, I choose which subject to study. Beauvoir asked if we chose the rules that society teaches us from the first day. Some people think that society decides everything. However, we can see these rules and say yes or no to them. So I choose, but inside a situation that I did not choose."}
+];
+
+/* ===== ENGINE ===== */
+(function(){
+var KEY = "phil6_factguide_v1";
+var S = {};
+try { S = JSON.parse(localStorage.getItem(KEY)) || {}; } catch(e) { S = {}; }
+S.ticks = S.ticks || {}; S.best = S.best || {}; S.stat = S.stat || {}; S.known = S.known || {}; S.write = S.write || {};
+function save(){ try { localStorage.setItem(KEY, JSON.stringify(S)); } catch(e) {} }
+
+function $(s, r){ return (r || document).querySelector(s); }
+function $$(s, r){ return Array.prototype.slice.call((r || document).querySelectorAll(s)); }
+function esc(s){ return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
+function shuffle(a){ a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+function norm(s){ return String(s).toLowerCase().replace(/[^a-z0-9\u00e0-\u00ff ]/g,"").replace(/^(the|a|an) /,"").replace(/\s+/g," ").trim(); }
+function pct(a,b){ return b ? Math.round(100 * a / b) : 0; }
+var uid = 0;
+
+Q.forEach(function(q, i){ q.id = i; });
+
+/* ---- stats ---- */
+function statAdd(q, score){
+  var b = S.stat[q.b] = S.stat[q.b] || {};
+  var t = b[q.t] = b[q.t] || {c:0, n:0};
+  t.c += score; t.n += 1; save();
+}
+
+/* ---- question builder ---- */
+function buildQ(q, n, mode, onMark){
+  var d = document.createElement("div"); d.className = "qitem"; d.setAttribute("role","group"); d.setAttribute("aria-label","Question " + n); uid++;
+  var h = '<div class="qmeta">' + esc(BLOCKS[q.b].name) + ' &middot; ' + esc(BLOCKS[q.b].topics[q.t]) + '</div>';
+  if (q.k === "m") {
+    var opts = shuffle(q.o.map(function(t, i){ return {t:t, ok:i === 0}; }));
+    h += '<p class="qtext"><b>' + n + '.</b> ' + esc(q.q) + '</p>';
+    opts.forEach(function(o, i){ h += '<label class="opt" data-ok="' + (o.ok ? 1 : 0) + '"><input type="radio" name="r' + uid + '" value="' + i + '"> ' + esc(o.t) + '</label>'; });
+  } else if (q.k === "g") {
+    h += '<p class="qtext"><b>' + n + '.</b> ' + esc(q.q).replace("___", '<input type="text" class="gapin" autocomplete="off" autocapitalize="none" spellcheck="false" aria-label="Your answer">') + '</p>';
+    if (mode === "practice") h += '<button class="minibtn alt" data-act="chk" type="button">Check</button>';
+  } else {
+    var rights = shuffle(q.p.map(function(p){ return p[1]; }));
+    h += '<p class="qtext"><b>' + n + '.</b> ' + esc(q.q) + '</p>';
+    q.p.forEach(function(p, i){
+      h += '<div class="mrow"><span>' + esc(p[0]) + '</span><select data-i="' + i + '"><option value="">Choose...</option>' + rights.map(function(r){ return '<option>' + esc(r) + '</option>'; }).join("") + '</select></div>';
+    });
+    if (mode === "practice") h += '<button class="minibtn alt" data-act="chk" type="button">Check</button>';
+  }
+  h += '<div class="qexp" role="status" aria-live="polite"></div>';
+  d.innerHTML = h;
+  d._q = q; d._done = false;
+  if (mode === "practice") {
+    if (q.k === "m") $$("input", d).forEach(function(r){ r.addEventListener("change", function(){ var s = markQ(d); if (onMark) onMark(q, s); }); });
+    else $("[data-act=chk]", d).addEventListener("click", function(){ if (d._done) return; var s = markQ(d); if (onMark) onMark(q, s); });
+  }
+  return d;
+}
+
+function markQ(d){
+  if (d._done) return d._score;
+  var q = d._q, score = 0, exp = "";
+  if (q.k === "m") {
+    var chosen = $("input:checked", d);
+    $$(".opt", d).forEach(function(l){
+      var inp = $("input", l);
+      if (l.getAttribute("data-ok") === "1") l.classList.add("right");
+      else if (inp.checked) l.classList.add("wrong");
+      inp.disabled = true;
+    });
+    if (chosen && chosen.parentNode.getAttribute("data-ok") === "1") { score = 1; exp = "Correct. "; }
+    else { var right = $(".opt.right", d).textContent.trim(); exp = (chosen ? "Not quite. " : "No answer. ") + "The answer is: " + right + ". "; }
+    exp += q.w;
+  } else if (q.k === "g") {
+    var inp2 = $(".gapin", d);
+    var ans = norm(inp2.value);
+    var ok = q.a.some(function(a){ return norm(a) === ans; });
+    score = ok ? 1 : 0; inp2.disabled = true;
+    exp = (ok ? "Correct. " : "Not quite. The answer is: " + q.a[0] + ". ") + q.w;
+  } else {
+    var good = 0, wrong = [];
+    $$("select", d).forEach(function(sel){
+      var i = +sel.getAttribute("data-i");
+      var row = sel.parentNode;
+      if (sel.value === q.p[i][1]) { good++; row.style.background = "#d8f0e4"; }
+      else { row.style.background = "#f8d2cf"; wrong.push(q.p[i][0] + " = " + q.p[i][1]); }
+      sel.disabled = true;
+    });
+    score = good / q.p.length;
+    exp = (wrong.length ? "Check these: " + wrong.join("; ") + ". " : "All correct. ") + q.w;
+  }
+  d._done = true; d._score = score;
+  $(".qexp", d).textContent = exp;
+  d.classList.add("marked", score === 1 ? "ok-i" : (score === 0 ? "bad-i" : "half-i"));
+  var btn = $("[data-act=chk]", d); if (btn) btn.style.display = "none";
+  statAdd(q, score);
+  return score;
+}
+
+/* ---- pick a mixed set, round-robin over topics ---- */
+function pick(pool, N){
+  var groups = {}, keys = [];
+  shuffle(pool).forEach(function(q){ var k = q.b + "-" + q.t; if (!groups[k]) { groups[k] = []; keys.push(k); } groups[k].push(q); });
+  keys = shuffle(keys);
+  var out = [], i = 0;
+  while (out.length < N && out.length < pool.length) {
+    var k = keys[i % keys.length];
+    if (groups[k].length) out.push(groups[k].shift());
+    i++;
+    if (i > 5000) break;
+  }
+  return shuffle(out);
+}
+function topicName(q){ return BLOCKS[q.b].topics[q.t]; }
+
+/* ---- navigation ---- */
+function showPane(block, name){
+  var wrap = $('.panes[data-block="' + block + '"]'); if (!wrap) return;
+  $$(".pane", wrap).forEach(function(p){ var active = p.getAttribute("data-pane") === name; p.classList.toggle("on", active); p.hidden = !active; p.setAttribute("aria-hidden", active ? "false" : "true"); if (!p.id) { p.id = "pane-" + block + "-" + p.getAttribute("data-pane"); p.setAttribute("role","tabpanel"); p.setAttribute("aria-labelledby","tab-" + block + "-" + p.getAttribute("data-pane")); p.setAttribute("tabindex","0"); } });
+  var tabs = wrap.previousElementSibling && wrap.previousElementSibling.classList.contains("tabs") ? wrap.previousElementSibling : null;
+  if (tabs) $$("button", tabs).forEach(function(b){ var active = b.getAttribute("data-pane") === name; b.classList.toggle("on", active); b.setAttribute("aria-selected", active ? "true" : "false"); b.tabIndex = active ? 0 : -1; });
+}
+function goTo(id){
+  var el = document.getElementById(id); if (!el) return;
+  var pane = el.closest(".pane");
+  if (pane) { var blk = pane.parentNode.getAttribute("data-block"); showPane(blk, pane.getAttribute("data-pane")); }
+  el.scrollIntoView({behavior:"smooth", block:"start"});
+  if (el.classList.contains("fc")) { el.style.outline = "3px solid #f2b705"; setTimeout(function(){ el.style.outline = ""; }, 2200); }
+}
+document.addEventListener("click", function(e){
+  var a = e.target.closest && e.target.closest("a.gl");
+  if (a) { e.preventDefault(); goTo(a.getAttribute("href").slice(1)); }
+});
+
+/* ---- self-check builder (also used for whole semester) ---- */
+function buildCheck(box, key, blocks, N, label){
+  var pool = Q.filter(function(q){ return blocks.indexOf(q.b) >= 0 && q.t !== "views"; });
+  var best = S.best[key];
+  box.innerHTML =
+    '<p>' + esc(label) + ' You do not see the answers until you press Mark.</p>' +
+    '<p class="crumb">' + (best ? 'Your best score: <b>' + best.pct + '%</b> (' + esc(best.date) + ').' : 'No score yet.') + '</p>' +
+    '<button type="button" data-act="start">Start a new self-check</button><div class="out"></div>';
+  var out = $(".out", box);
+  $("[data-act=start]", box).addEventListener("click", function(){
+    out.innerHTML = "";
+    var list = pick(pool, Math.min(N, pool.length));
+    var qs = document.createElement("div"); qs.className = "card"; out.appendChild(qs);
+    list.forEach(function(q, i){ qs.appendChild(buildQ(q, i + 1, "test")); });
+    var mb = document.createElement("button"); mb.type = "button"; mb.className = "warnb"; mb.textContent = "Mark my self-check";
+    var res = document.createElement("div");
+    out.appendChild(mb); out.appendChild(res);
+    mb.addEventListener("click", function(){
+      var items = $$(".qitem", qs);
+      var un = items.filter(function(d){ return !$(".opt input:checked", d) && !($(".gapin", d) && $(".gapin", d).value) && !($("select", d) && $$("select", d).some(function(s){ return s.value; })); }).length;
+      if (un && !confirm(un + " question(s) have no answer. Mark anyway?")) return;
+      var sum = 0, by = {};
+      items.forEach(function(d){
+        var s = markQ(d); sum += s;
+        var k = d._q.b + "-" + d._q.t;
+        by[k] = by[k] || {c:0, n:0, name:topicName(d._q), id:k}; by[k].c += s; by[k].n++;
+      });
+      mb.style.display = "none";
+      var p = pct(sum, items.length);
+      var date = new Date().toISOString().slice(0, 10);
+      if (!best || p > best.pct) { S.best[key] = {pct:p, date:date}; best = S.best[key]; save(); }
+      var verdict = p >= 85 ? "Ready" : (p >= 65 ? "Nearly there" : "Keep studying");
+      var h = '<div class="resbox"><div class="verdict">' + verdict + '</div>' +
+        '<div class="score"><span><b>' + p + '%</b> ' + (Math.round(sum * 10) / 10) + ' of ' + items.length + '</span><span>Best: <b>' + best.pct + '%</b></span></div>';
+      var keys = Object.keys(by).sort(function(a, b){ return by[a].c / by[a].n - by[b].c / by[b].n; });
+      keys.forEach(function(k){
+        var t = by[k], tp = pct(t.c, t.n);
+        h += '<div class="barlbl"><span>' + esc(t.name) + '</span><span>' + (Math.round(t.c * 10) / 10) + '/' + t.n + '</span></div><div class="bar ' + (tp < 50 ? "low" : (tp < 75 ? "mid" : "")) + '"><i style="width:' + tp + '%"></i></div>';
+      });
+      var weak = keys.filter(function(k){ return by[k].c / by[k].n < 0.7; });
+      if (weak.length) {
+        h += '<h3>Read these again</h3><ul>' + weak.map(function(k){ return '<li><a href="#' + by[k].id + '" class="gl">' + esc(by[k].name) + '</a></li>'; }).join("") + '</ul>';
+      } else h += '<p>Every topic is above 70%. Do another self-check in a few days.</p>';
+      h += '</div>';
+      res.innerHTML = h;
+      var sc = $(".resbox", res); if (sc) sc.scrollIntoView({behavior:"smooth", block:"start"});
+      renderProgress();
+    });
+  });
+}
+
+/* ---- build the panes of each block ---- */
+var CHECKN = {p1:16, p2:16, fin:12};
+$$(".panes").forEach(function(wrap){
+  var b = wrap.getAttribute("data-block");
+  var facts = $(".pane.facts", wrap);
+  /* tabs */
+  var tabs = document.createElement("div"); tabs.className = "tabs"; tabs.setAttribute("role", "tablist"); tabs.setAttribute("aria-label", BLOCKS[b].name + " study sections");
+  [["facts","Facts"],["practice","Practice"],["words","Words"],["check","Self-check"],["write","Write"]].forEach(function(t, i){
+    var bt = document.createElement("button"); bt.type = "button"; bt.setAttribute("role","tab"); bt.id = "tab-" + b + "-" + t[0]; bt.setAttribute("aria-controls","pane-" + b + "-" + t[0]); bt.setAttribute("aria-selected", i === 0 ? "true" : "false"); bt.tabIndex = i === 0 ? 0 : -1; bt.setAttribute("data-pane", t[0]); bt.textContent = t[1];
+    if (i === 0) bt.className = "on";
+    bt.addEventListener("click", function(){ showPane(b, t[0]); });
+    bt.addEventListener("keydown", function(e){ var ts = $$(".tabs button", wrap.parentNode); var ix = ts.indexOf(bt), nx = ix; if (e.key === "ArrowRight") nx = (ix + 1) % ts.length; else if (e.key === "ArrowLeft") nx = (ix + ts.length - 1) % ts.length; else if (e.key === "Home") nx = 0; else if (e.key === "End") nx = ts.length - 1; else return; e.preventDefault(); ts[nx].focus(); showPane(b, ts[nx].getAttribute("data-pane")); });
+    tabs.appendChild(bt);
+  });
+  wrap.parentNode.insertBefore(tabs, wrap);
+  function mk(name){ var p = document.createElement("div"); p.className = "pane"; p.id = "pane-" + b + "-" + name; p.setAttribute("role","tabpanel"); p.setAttribute("aria-labelledby","tab-" + b + "-" + name); p.setAttribute("tabindex","0"); p.setAttribute("data-pane", name); wrap.appendChild(p); return p; }
+
+  /* practice */
+  var pp = mk("practice");
+  var topicOpts = '<option value="">All topics</option>' + Object.keys(BLOCKS[b].topics).map(function(t){ return '<option value="' + t + '">' + esc(BLOCKS[b].topics[t]) + '</option>'; }).join("");
+  pp.innerHTML = '<p>Choose a topic. After each answer you see if it is right, and why. You can start again as many times as you like.</p>' +
+    '<div class="row"><div><label for="pt-' + b + '">Topic</label><select id="pt-' + b + '">' + topicOpts + '</select></div><button type="button" data-act="go">Start</button></div>' +
+    '<div class="score" style="display:none"><span>Correct: <b class="sc">0</b> of <b class="sn">0</b> answered</span><span class="crumb">There are <b class="sl">0</b> questions in this set.</span></div><div class="card ql" style="display:none"></div>';
+  $("[data-act=go]", pp).addEventListener("click", function(){
+    var t = $("select", pp).value;
+    var pool = Q.filter(function(q){ return q.b === b && (!t || q.t === t); });
+    var list = shuffle(pool);
+    var ql = $(".ql", pp); ql.innerHTML = ""; ql.style.display = "block";
+    var sc = 0, sn = 0;
+    var sbox = $(".score", pp); sbox.style.display = "flex";
+    $(".sl", pp).textContent = list.length; $(".sc", pp).textContent = "0"; $(".sn", pp).textContent = "0";
+    list.forEach(function(q, i){
+      ql.appendChild(buildQ(q, i + 1, "practice", function(qq, s){ sc += s; sn += 1; $(".sc", pp).textContent = Math.round(sc * 10) / 10; $(".sn", pp).textContent = sn; renderProgress(); }));
+    });
+    ql.scrollIntoView({behavior:"smooth", block:"start"});
+  });
+
+  /* words (flash cards) */
+  var wp = mk("words");
+  var terms = TERMS.filter(function(t){ return t[0] === b; });
+  wp.innerHTML = '<p>Say the meaning in your head first. Then turn the card. Press I know it, or Again.</p><div class="score"><span>Known: <b class="kn">0</b> of ' + terms.length + '</span></div>' +
+    '<div class="prompt" tabindex="0" role="button" aria-label="Turn the card"></div>' +
+    '<div class="row"><button type="button" data-act="know">I know it</button><button type="button" class="alt" data-act="again">Again</button><button type="button" class="ghost" data-act="reset">Reset words</button></div>';
+  var deck = [], cur = null, shown = false;
+  function kid(t){ return b + "|" + t[1]; }
+  function next(){
+    deck = terms.filter(function(t){ return !S.known[kid(t)]; });
+    $(".kn", wp).textContent = terms.length - deck.length;
+    var card = $(".prompt", wp);
+    if (!deck.length) { cur = null; card.innerHTML = '<small>Done</small>All words known.'; return; }
+    cur = deck[Math.floor(Math.random() * deck.length)]; shown = false;
+    card.innerHTML = '<small>Word</small>' + esc(cur[1]);
+  }
+  function flip(){ if (!cur) return; shown = !shown; $(".prompt", wp).innerHTML = shown ? '<small>' + esc(cur[1]) + '</small>' + esc(cur[2]) : '<small>Word</small>' + esc(cur[1]); }
+  $(".prompt", wp).addEventListener("click", flip);
+  $(".prompt", wp).addEventListener("keydown", function(e){ if (e.key === "Enter" || e.key === " ") { e.preventDefault(); flip(); } });
+  $("[data-act=know]", wp).addEventListener("click", function(){ if (cur) { S.known[kid(cur)] = 1; save(); renderProgress(); } next(); });
+  $("[data-act=again]", wp).addEventListener("click", function(){ next(); });
+  $("[data-act=reset]", wp).addEventListener("click", function(){ if (!confirm("Mark all words of this block as not known?")) return; terms.forEach(function(t){ delete S.known[kid(t)]; }); save(); renderProgress(); next(); });
+  next();
+
+  /* self-check */
+  var cp = mk("check");
+  var cb = document.createElement("div"); cp.appendChild(cb);
+  buildCheck(cb, b, [b], CHECKN[b], "A mixed self-check of " + CHECKN[b] + " questions from all the topics of this block.");
+
+  /* writing */
+  var wr = mk("write");
+  var prompts = WRITE.filter(function(w){ return w.b === b; });
+  wr.innerHTML = '<p>Write your answer. Then mark yourself with the checklist. Then look at the model answer. Your text is saved only on this device.</p>' +
+    '<div class="row"><div><label for="ws-' + b + '">Question</label><select id="ws-' + b + '">' + prompts.map(function(w){ return '<option value="' + w.id + '">' + esc(w.title) + ' (about ' + w.words + ' words)</option>'; }).join("") + '</select></div></div><div class="wbox"></div>';
+  function showW(){
+    var id = $("select", wr).value, w = prompts.filter(function(x){ return x.id === id; })[0]; if (!w) return;
+    var st = S.write[id] = S.write[id] || {text:"", chk:[]};
+    var box = $(".wbox", wr);
+    box.innerHTML = '<div class="card"><p><b>' + esc(w.q) + '</b></p><p class="crumb">You can start like this:</p><ul>' + w.start.map(function(s){ return '<li>' + esc(s) + '</li>'; }).join("") + '</ul>' +
+      '<label for="wt-' + id + '">Your answer</label><textarea id="wt-' + id + '"></textarea><div class="wc"></div>' +
+      '<div class="chk"><b>Mark yourself</b>' + w.check.map(function(c, i){ return '<label><input type="checkbox" data-c="' + i + '"> ' + esc(c) + '</label>'; }).join("") + '</div>' +
+      '<details><summary>Show a model answer</summary><div class="in"><div class="model">' + esc(w.model) + '</div><p class="crumb">This is one good answer. Yours can be different.</p></div></details></div>';
+    var ta = $("textarea", box); ta.value = st.text || "";
+    function wc(){ var n = ta.value.trim() ? ta.value.trim().split(/\s+/).length : 0; $(".wc", box).textContent = n + " words. Aim for about " + w.words + "."; }
+    ta.addEventListener("input", function(){ st.text = ta.value; save(); wc(); });
+    wc();
+    $$("input[data-c]", box).forEach(function(c){ c.checked = !!st.chk[+c.getAttribute("data-c")]; c.addEventListener("change", function(){ st.chk[+c.getAttribute("data-c")] = c.checked; save(); }); });
+  }
+  $("select", wr).addEventListener("change", showW);
+  showW();
+  showPane(b,"facts");
+});
+
+/* whole semester */
+buildCheck($("#allbox"), "all", ["p1","p2","fin"], 30, "A mixed self-check of 30 questions from all three blocks.");
+
+/* ---- ticks ---- */
+$$("input[data-tick]").forEach(function(c){
+  var k = c.getAttribute("data-tick");
+  c.checked = !!S.ticks[k];
+  var card = c.closest(".fc"); if (card) card.classList.toggle("done", c.checked);
+  c.addEventListener("change", function(){ S.ticks[k] = c.checked; if (!c.checked) delete S.ticks[k]; save(); if (card) card.classList.toggle("done", c.checked); renderProgress(); });
+});
+
+
+/* ---- progress ---- */
+function progressData(){
+  var rows = [];
+  ["p1","p2","fin"].forEach(function(b){
+    var ticks = $$('input[data-tick^="' + b + '-"]');
+    var done = ticks.filter(function(c){ return c.checked; }).length;
+    var terms = TERMS.filter(function(t){ return t[0] === b; });
+    var known = terms.filter(function(t){ return S.known[b + "|" + t[1]]; }).length;
+    var topics = Object.keys(BLOCKS[b].topics).map(function(t){ var s = (S.stat[b] || {})[t]; return {name:BLOCKS[b].topics[t], n:s ? s.n : 0, p:s ? pct(s.c, s.n) : 0}; });
+    rows.push({b:b, name:BLOCKS[b].name, ticks:done, tn:ticks.length, known:known, kn:terms.length, best:S.best[b], topics:topics});
+  });
+  return rows;
+}
+function renderProgress(){
+  var box = $("#progbox"); if (!box) return;
+  var rows = progressData(), h = "";
+  rows.forEach(function(r){
+    h += '<div class="card"><h3>' + esc(r.name) + '</h3><div class="grid">' +
+      '<div><div class="barlbl"><span>Topics I can explain</span><span>' + r.ticks + '/' + r.tn + '</span></div><div class="bar"><i style="width:' + pct(r.ticks, r.tn) + '%"></i></div></div>' +
+      '<div><div class="barlbl"><span>Words I know</span><span>' + r.known + '/' + r.kn + '</span></div><div class="bar"><i style="width:' + pct(r.known, r.kn) + '%"></i></div></div>' +
+      '<div><div class="barlbl"><span>Best self-check</span><span>' + (r.best ? r.best.pct + '%' : "none yet") + '</span></div><div class="bar"><i style="width:' + (r.best ? r.best.pct : 0) + '%"></i></div></div></div>' +
+      '<details><summary>Practice accuracy by topic</summary><div class="in">' + r.topics.map(function(t){
+        return '<div class="barlbl"><span>' + esc(t.name) + '</span><span>' + (t.n ? t.p + '% (' + t.n + ' answers)' : "no answers yet") + '</span></div><div class="bar ' + (t.n && t.p < 50 ? "low" : (t.n && t.p < 75 ? "mid" : "")) + '"><i style="width:' + t.p + '%"></i></div>';
+      }).join("") + '</div></details></div>';
+  });
+  h += '<div class="card"><div class="barlbl"><span>Best whole semester self-check</span><span>' + (S.best.all ? S.best.all.pct + '%' : "none yet") + '</span></div><div class="bar"><i style="width:' + (S.best.all ? S.best.all.pct : 0) + '%"></i></div></div>' +
+    '<div class="row noprint"><button type="button" data-act="copy">Copy my progress</button><button type="button" class="ghost" data-act="wipe">Delete my progress</button></div><p class="crumb" id="copymsg"></p>';
+  box.innerHTML = h;
+  $("[data-act=copy]", box).addEventListener("click", function(){
+    var t = "Philosophy 6 Fact Guide, progress on " + new Date().toISOString().slice(0, 10) + "\n";
+    progressData().forEach(function(r){
+      t += "\n" + r.name + ": topics " + r.ticks + "/" + r.tn + ", words " + r.known + "/" + r.kn + ", best self-check " + (r.best ? r.best.pct + "%" : "none") + "\n";
+      r.topics.forEach(function(x){ if (x.n) t += "  " + x.name + ": " + x.p + "%\n"; });
+    });
+    t += "\nWhole semester best: " + (S.best.all ? S.best.all.pct + "%" : "none") + "\n";
+    var msg = $("#copymsg");
+    function ok(){ msg.textContent = "Copied. Paste it in a note or an email."; }
+    function fb(){ var ta = document.createElement("textarea"); ta.value = t; document.body.appendChild(ta); ta.select(); try { document.execCommand("copy"); ok(); } catch(e) { msg.textContent = "Could not copy. Select the text yourself."; } document.body.removeChild(ta); }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(ok, fb); else fb();
+  });
+  $("[data-act=wipe]", box).addEventListener("click", function(){
+    if (!confirm("Delete all your ticks, scores and writing on this device? You cannot undo this.")) return;
+    try { localStorage.removeItem(KEY); } catch(e) {}
+    location.reload();
+  });
+}
+renderProgress();
+})();
+</script></body></html>
