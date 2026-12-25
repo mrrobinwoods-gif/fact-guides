@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PH2009 | Writing Practice</title>
+<style>
+:root{--asphalt:#1d2125;--paper:#f6f3ea;--card:#fffdf7;--line:#d9d3c2;--yellow:#f2b705;--green:#0b6b4f;--green2:#0e8a65;--red:#b3261e;--blue:#1d4e89;--muted:#5b6168;--ink:#1d2125}
+*{box-sizing:border-box}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 Georgia,"Iowan Old Style","Palatino Linotype",serif;overflow-wrap:break-word}
+h1,h2,h3,button,select,nav,label,th,.sans{font-family:"Franklin Gothic Medium","Arial Narrow","Helvetica Neue",Arial,sans-serif}
+a{color:var(--blue)}
+.wrap{max-width:860px;margin:0 auto;padding:0 18px}
+header{background:var(--asphalt);color:#fff;padding:30px 0 24px;border-bottom:4px solid var(--yellow)}
+h1{font-size:clamp(32px,7vw,54px);line-height:1;margin:0 0 8px;text-transform:uppercase}
+h1 span{color:var(--yellow)}
+header p{margin:0;max-width:620px;color:#d8dbde}
+nav{position:sticky;top:0;z-index:5;background:var(--asphalt)}
+nav .wrap{display:flex;flex-wrap:wrap}
+nav button{background:transparent;color:#e8e8e8;border-radius:0;padding:14px 12px}
+nav button.on{color:var(--yellow);box-shadow:inset 0 -3px var(--yellow)}
+main{padding:20px 0 60px;min-height:60vh}
+h2{font-size:28px;margin:10px 0 4px}
+h3{font-size:20px;margin:18px 0 6px}
+.muted{color:var(--muted);font-size:15px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin:14px 0}
+.card h3:first-child{margin-top:0}
+.note{border-left:5px solid var(--yellow);background:#fff8dc;padding:10px 14px;margin:14px 0}
+.answer{white-space:pre-line;font-size:18px}
+button{background:var(--green);color:#fff;border:0;border-radius:6px;padding:11px 16px;min-height:44px;cursor:pointer;font-size:15px}
+button:hover{background:var(--green2)}
+nav button:hover{background:#2c3238}
+button.alt{background:#e3ddc9;color:var(--asphalt)}
+button.alt:hover{background:#d5cdb3}
+button.alt.on{background:var(--asphalt);color:var(--yellow)}
+button:disabled{background:#d8d5ca;color:#666;cursor:not-allowed}
+button:focus-visible,select:focus-visible,textarea:focus-visible,input:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0;align-items:center}
+.opts{display:grid;gap:8px;margin:10px 0}
+.opts button{text-align:left}
+label{display:block;margin:12px 0 4px;font-size:16px}
+label.chk{display:flex;gap:10px;align-items:flex-start;font-family:Georgia,serif}
+label.chk input{width:20px;height:20px;flex:none;margin-top:3px}
+select,textarea{width:100%;font-size:16px;padding:10px;border:1px solid #8f8976;border-radius:6px;background:#fff;color:var(--ink)}
+textarea{min-height:120px;font-family:Georgia,serif;line-height:1.5}
+textarea.long{min-height:280px}
+textarea.short{min-height:66px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top}
+th{background:#ece7d7}
+.scroll{overflow-x:auto}
+summary{cursor:pointer;padding:10px 0;color:var(--blue)}
+.res{border-top:1px solid var(--line);padding:10px 0}
+.ok{color:var(--green);font-weight:bold}.near{color:#805b00;font-weight:bold}.off{color:var(--red);font-weight:bold}
+.total{font-size:22px;margin:8px 0}
+mark{background:#fff0b3;color:inherit;padding:1px 2px;border-bottom:2px solid #b98a00}
+mark.c{background:#dcebfb;border-color:#1d4e89}
+mark.v{background:#fbe0dd;border-color:#b3261e}
+mark.f{background:#e5e2f6;border-color:#5a4a9f}
+mark.l{background:#dcf1e8;border-color:#0b6b4f}
+mark b{font:bold 11px Arial,sans-serif;margin-left:4px;text-transform:uppercase}
+.timer{font:700 30px Arial,sans-serif;min-width:95px}
+footer{color:var(--muted);font-size:14px;padding:0 0 50px}
+@media(max-width:480px){nav button{padding:12px 8px;font-size:14px}.card{padding:14px}}
+</style></head>
+<body>
+<header><div class="wrap"><h1>PH2009 <span>Writing Practice</span></h1><p>See what makes an answer strong. Then write your own.</p></div></header>
+<nav aria-label="Main"><div class="wrap" id="nav"></div></nav>
+<main><div class="wrap" id="app" tabindex="-1"></div></main>
+<footer><div class="wrap"><p>All sample answers are invented for practice. The marks are examples. Your writing is saved only in this browser. It is not sent to me, so copy it into Canvas if I ask for it.</p></div></footer>
+<noscript><p>This page needs JavaScript. Open the link in Chrome, Edge or Safari.</p></noscript>
+<script>
+"use strict";
+/* ---------- MARKING CRITERIA ---------- */
+var RUB = {
+  test: {max:10, bands:["9 to 10","7 to 8","5 to 6","1 to 4"], low:[9,7,5,1], crit:[
+    {k:"Focus", d:["Answers all three parts clearly","Answers all three, but one is thin","One part is missing","Mostly off the question"]},
+    {k:"Accuracy", d:["Precise, correct evidence","Correct, but less precise","General, or one clear error","Little or wrong evidence"]},
+    {k:"Argument and judgement", d:["Clear judgement, explains how and why, shows a limit","Judgement with good explanation","Some explanation, weak judgement","Description only"]}
+  ]},
+  final: {max:5, bands:["5","4","3","1 to 2"], low:[5,4,3,1], crit:[
+    {k:"Clarity", d:["The first sentence answers the question and every part is easy to follow","Clear position, with one part less clear","The position comes late or is hard to find","No clear position"]},
+    {k:"Precision", d:["Specific and correct names, dates or numbers","Correct facts, but some are general","Few facts, or one clear error","Little or wrong evidence"]},
+    {k:"Depth", d:["Explains causes, results and another perspective, and links them to peace","Good explanation, but one of these is thin","Some explanation, little link to peace","Description only"]}
+  ]}
+};
+/* ---------- BE THE MARKER ----------
+   Codes inside answers: {j|judgement} {c|cause} {v|violence} {f|fact} {l|limit or other side} */
+var PARTS = "Explain one main cause, how violence was used, and whether what happened afterwards helped create peace.";
+var CASES = [
+{id:"cris", b:"Partial 1", rub:"test", t:"The Cristero War", q:PARTS, a:[
+ {x:"The Cristero War was in Mexico from 1926 to 1929. President Calles enforced the rules of the Constitution against the Church, and many Catholics were angry. This was the main cause.\n\nThe Cristeros fought the army for three years. There was direct violence because people were killed on both sides.\n\nIn 1929 there was a deal and the war ended. I think this helped to create peace, because the fighting stopped and people could go to church again.",
+  m:[8,8,6], w:["All three parts are here. The part about violence is thin, with no explanation of who suffered or why.","The dates, Calles and the deal are correct. More detail would make them stronger.","There is a judgement and one reason. It treats the end of fighting as full peace and shows no limit."]},
+ {x:"{c|The main cause of the Cristero War was the conflict between the state and the Catholic Church.} {f|In 1926 President Calles enforced the limits that the 1917 Constitution put on the Church.} Many Catholics saw this as an attack on their faith, so a legal conflict became an armed one.\n\n{v|The violence was direct, because Cristero rebels and the army killed each other until 1929.} Many Catholics also felt that the law itself was unfair and limited their religious life. They would call this structural violence. The government saw the same law as a way to limit the power of the Church.\n\n{f|The deal of 1929 stopped the war and public worship returned.} {j|I think it created negative peace, because the fighting ended but the laws that caused the conflict did not change.} {l|It was still an important step, since talks saved lives.}",
+  m:[10,9,9], w:["Each paragraph answers one part of the question.","The law, the dates and the deal are correct and specific.","It explains why the peace was negative, gives two views of the law and shows a limit."]},
+ {x:"The Cristero War happened because people in Mexico were very religious and the government was bad. They fought for many years and a lot of people died. It was a very sad time for the country. War is never a good solution because everybody loses. In the end there was peace and Mexico was better.",
+  m:[5,4,3], w:["The cause and the violence are very general. Peace has only one short sentence.","There are no names and no dates. It does not mention Calles, the Constitution or the deal.","Mexico was better is a claim with no reason. The rest is opinion about war in general."]}
+ ], lesson:"All three writers know the topic. The strong answer uses the word because after each claim, and it tests the peace: what stopped, and what stayed the same?"},
+{id:"apar", b:"Partial 1", rub:"test", t:"South Africa under apartheid", q:PARTS, a:[
+ {x:"{c|The main cause of the conflict was a system of laws that gave power to the white minority.} {f|The Population Registration Act of 1950 put every person in a racial group,} and other laws decided where people could live. {v|This is structural violence, because the law itself limited people's lives.}\n\nThe state also used direct violence to protect this system. {f|In 1960 police killed 69 people at Sharpeville who were protesting against the pass laws.} Racist ideas made these laws look normal to many white people. {v|This is cultural violence, because ideas helped to justify harm.}\n\n{f|In 1994 all adults could vote for the first time, and the Truth and Reconciliation Commission later let victims speak.} {j|I think this moved the country towards positive peace, because it changed the laws and helped people to hear the truth.} {l|However, large differences in money and land stayed, so resolution was not complete.}",
+  m:[10,10,9], w:["All three parts are clear and complete.","The law, the event and the dates are precise and correct.","It connects the three types of violence and gives a clear judgement with a limit. One example of the differences that stayed would make it even stronger."]},
+ {x:"Apartheid was in South Africa. Black people and white people were separated and this was racism. Nelson Mandela was in prison for many years and then he was president. He was a great leader and he won the Nobel Peace Prize. Today everybody in South Africa is equal and there is peace.",
+  m:[4,5,2], w:["Most of the answer is about Mandela's life. The cause and the use of violence are not explained.","The facts about Mandela are correct, but they do not answer the question. Everybody is equal is not correct, because large inequality remains.","It describes and praises. It gives no reasons for its claim about peace."]},
+ {x:"The cause of the conflict was apartheid. Laws separated people by race and black South Africans could not vote in national elections. This was structural violence.\n\nPolice used direct violence against protesters, for example at Sharpeville in 1960.\n\nIn 1994 there were elections for everybody. After that there was a Truth and Reconciliation Commission. This helped peace because victims could tell their stories and the country could start again.",
+  m:[8,8,7], w:["All three parts are answered. The part about violence is only one sentence.","Correct examples, with two dates. What happened at Sharpeville is not explained.","A good reason for the judgement. It does not ask what was still unfair after 1994."]}
+ ], lesson:"A famous person is not an argument. The strong answer explains the system, then the violence that protected it, then what changed and what did not."},
+{id:"kor", b:"Partial 2", rub:"test", t:"The Korean War", q:PARTS, a:[
+ {x:"The Korean War was between North Korea and South Korea. The USA helped the South and the communists helped the North. There were many battles and bombs, and many soldiers died. In 1953 they signed a peace treaty and the war finished. Now South Korea is a rich country with famous music and technology, so there was peace.",
+  m:[5,4,3], w:["It names the two sides but does not explain a cause. The other two parts are short.","There is a clear error. In 1953 the two sides signed an armistice, which stops the fighting. They did not sign a peace treaty.","Being rich does not prove peace. The answer needs a reason linked to the conflict."]},
+ {x:"The main cause was the division of Korea after the Second World War. The North was communist and the South was supported by the USA. In June 1950 the North invaded the South.\n\nThere was direct violence for three years. It was a proxy war, because the superpowers supported different sides. Many civilians died.\n\nIn 1953 there was an armistice. This was negative peace because the fighting stopped but the country was still divided.",
+  m:[9,8,7], w:["All three parts are clear, in a good order.","Correct dates and terms. One more detail about the violence would help.","The judgement is correct and has a reason. It needs a limit, or a sentence that explains why division matters."]},
+ {x:"{c|The main cause was the division of Korea in 1945 into two zones, one under Soviet and one under US control.} Each side built its own government, and each wanted to rule the whole country. {f|On 25 June 1950 North Korea invaded the South.}\n\n{v|The violence was direct, with battles and heavy bombing of towns.} Outside powers made the war bigger. {f|US and UN forces fought for the South, and China sent soldiers to help the North.} Propaganda showed the other side as an enemy to destroy, which is cultural violence.\n\n{f|The armistice of July 1953 stopped the fighting, but no peace treaty followed.} {j|I think it created only negative peace, because the border, the armies and the fear all stayed.} {l|It did prevent more deaths on the same scale, so it had real value.}",
+  m:[10,9,9], w:["Every part of the question gets a full paragraph.","The division, the invasion, the outside powers and the armistice are all correct.","It explains why the armistice was not full peace, and it also says what the armistice achieved."]}
+ ], lesson:"One word can change the meaning. An armistice stops fighting. A peace treaty ends a war by agreement. Use the exact word and your judgement becomes easier to defend."},
+{id:"jap", b:"Partial 2", rub:"test", t:"Japan's war in Asia", q:PARTS, a:[
+ {x:"One main cause was that military leaders had a lot of power in Japan in the 1930s. They wanted land and resources, so Japan invaded Manchuria in 1931.\n\nIn 1937 Japan invaded China. Soldiers killed many civilians, for example in Nanjing. This was direct violence. Propaganda also praised the emperor and the army.\n\nAfter the war there were trials in Tokyo for Japanese leaders. This was good for peace because leaders had to answer for their crimes.",
+  m:[8,9,7], w:["All three parts are answered. The part about peace gives only one example.","The dates and events are correct and specific.","There is a judgement with a reason. Propaganda is named, but the answer does not say what type of violence it is or why it matters."]},
+ {x:"Japan wanted to be powerful and have more land. They attacked many countries and Pearl Harbor too. The Japanese soldiers were very cruel. Then the USA used two atomic bombs in 1945 and Japan surrendered. After this Japan was peaceful and never had problems again.",
+  m:[6,5,3], w:["It touches all three parts, but cause and peace are only one short sentence each.","Pearl Harbor and 1945 are correct. The rest is general, and never had problems again is too strong to prove.","It tells the story. It does not explain why Japan became peaceful."]},
+ {x:"{c|One main cause was the power of military leaders, who wanted land and resources during a world economic crisis.} {f|Japan invaded Manchuria in 1931 and the rest of China in 1937.}\n\n{v|The direct violence included the mass killing of civilians in Nanjing in 1937.} {v|Propaganda was cultural violence, because it praised the army and taught people that Japan had a right to rule others.}\n\n{f|After 1945 the Tokyo trials judged some leaders, and the new constitution of 1947 rejected war.} {j|I think these changes helped to build positive peace inside Japan, because they changed the system that had led to war.} {l|Between Japan and its neighbours, reconciliation was slower. Many victims felt that the harm was never fully admitted.}",
+  m:[10,9,10], w:["The three parts are balanced and clear.","The dates and events are precise. The new constitution is strong evidence.","It explains how the change worked, and it separates peace inside Japan from peace with other countries."]}
+ ], lesson:"Ask: peace for whom? The strong answer sees that one country can change while its neighbours are still waiting for the truth."},
+{id:"y2000", b:"Final", rub:"final", t:"Mexico's election of 2000", q:"Did the election of 2000 bring Mexico closer to positive peace?", a:[
+ {x:"In 2000 there was an election in Mexico and Vicente Fox won. He was from the PAN. Before him the PRI was in power for many years. Many people were happy and celebrated. Democracy means that people can vote for their president. Mexico still has problems today.",
+  m:[2,3,2], w:["It never answers the question. The reader cannot find a position.","Fox, the PAN and the year are correct. For many years should be a number or a date.","It describes the event. It does not link voting to peace."]},
+ {x:"{j|The election of 2000 brought Mexico closer to positive peace, but it was only one step.}\n\nFirst, it gave people a real choice. {f|The PRI and its earlier forms had ruled since 1929, and in 2000 Vicente Fox became the first opposition president in modern Mexico.} This reduced structural violence, because people could now remove a government without fighting.\n\nSecond, the rules had changed. {f|In 1996 the electoral institute became independent of the government,} so more people could trust the result.\n\n{l|Some people say that little changed, because poverty, corruption and violence continued.} This is a strong point. A fair election changes who governs, but it does not repair every unfair system.\n\nFor this reason, the election built one part of positive peace, a political voice, and left other parts for later.",
+  m:[5,5,5], w:["The first sentence answers the question, and the last sentence gives a clear conclusion.","1929, 1996, 2000 and Fox are all correct and useful.","It explains how voting can reduce structural violence, and it answers the other side."]},
+ {x:"I think the election of 2000 was good for peace in Mexico. The PRI had power for 71 years and people wanted a change. Vicente Fox won, so there was alternation. This is important because people had a voice in politics.\n\nHowever, there was still corruption and inequality after 2000. So Mexico was more democratic but it still had problems.",
+  m:[4,4,3], w:["There is a position in the first sentence. Good for peace could say which type of peace.","The number, the name and the term alternation are correct. One more fact would help.","It sees two sides. It does not explain how democracy and peace are connected."]}
+ ], lesson:"Use the words of the question. The question asks about positive peace, so the strong answer says which part of positive peace changed."},
+{id:"divide", b:"Final", rub:"final", t:"The digital divide", q:"Is the digital divide a form of violence? Explain your view.", a:[
+ {x:"I agree that the digital divide is a form of violence. Some people have internet and other people do not. This is structural violence because people without internet have fewer opportunities to study and find work.\n\nFor example, in the pandemic many students could not go to online classes. This was unfair.\n\nSome people think internet is not a basic need. I do not agree because today we use it for everything.",
+  m:[5,3,4], w:["A clear position in the first sentence and a clear order.","The pandemic is a good example, but there are no numbers, places or sources.","It explains why this is structural violence. The answer to the other side is short."]},
+ {x:"{j|The digital divide is a form of structural violence when people are left out by an unfair system.}\n\nMy first reason is education. {f|When schools moved online in 2020, UNICEF and the ITU said that about two thirds of the world's school-age children had no internet at home.} Nobody attacked them, but they lost chances to learn.\n\nMy second reason is public life. {f|The ITU says that about two billion people are still offline.} Many live in rural areas or poorer countries, so an old inequality creates a new one.\n\n{l|Some people say that violence is the wrong word, because nobody planned this harm.} However, structural violence does not need one guilty person. It needs a system that harms people and could be changed.\n\nSo I would use the word, and I would use it to ask who can close the gap.",
+  m:[5,5,5], w:["The position is clear, and the first sentence also sets a condition.","Two specific facts, each with its source.","It explains the concept, answers a serious objection and ends with a useful idea."]},
+ {x:"Technology is very important in our lives. We use phones every day for social media, videos and homework. Some people are addicted to their phones and this is bad for their health. Also there is cyberbullying, which is violence. In my opinion we should use technology in a better way.",
+  m:[2,2,2], w:["The position is about using phones better. It does not answer the question.","No fact is about the digital divide. Cyberbullying is a different problem.","The topic changes from access to phone habits. There is no link between access and violence."]}
+ ], lesson:"Define the key idea first. The digital divide is about who has access. If you miss that, good sentences cannot save the answer."}
+];
+/* ---------- FIX IT ---------- */
+var FIX = [
+{id:"f1", t:"The cause is too general", b:"First World War", x:"The First World War started because the countries of Europe did not like each other and they wanted to fight.",
+ q:"What is the main problem?", o:["The cause could describe almost any war","It has too many dates","It needs an opinion about peace"], r:0,
+ why:"Did not like each other could describe any war. Name one real cause and say how it led to this war.",
+ task:"Rewrite it in two sentences. Name one cause and explain how it made the war bigger.",
+ chk:["I name one specific cause","I explain how it worked, with because or so","I give one correct fact"],
+ good:"One main cause was the alliance system. When Austria-Hungary declared war on Serbia in 1914, other powers joined to support their allies, so a regional conflict became a European war."},
+{id:"f2", t:"The type of violence is named, not explained", b:"The Halconazo, 1971", x:"In 1971 there was the Halconazo in Mexico City. This was direct violence and also structural violence.",
+ q:"What should the writer add?", o:["A longer list of types of violence","A reason why each type fits","A sentence that says violence is bad"], r:1,
+ why:"A label is only the start. Say what happened and use because to show why the label fits.",
+ task:"Rewrite it in two or three sentences. Use because at least once.",
+ chk:["I say who attacked whom","I explain why it is direct violence","I explain what was unfair in the system"],
+ good:"On 10 June 1971 a paramilitary group called the Halcones attacked a student march in Mexico City. This was direct violence because protesters were physically attacked. It also shows structural violence, because students had little protection from a state that did not accept their protest."},
+{id:"f3", t:"Peace has no proof", b:"Mexico and the PNR", x:"In 1929 Calles founded the PNR. After this there was peace in Mexico and everything was better.",
+ q:"Which question should the writer answer next?", o:["Where was Calles born?","How many people joined the PNR?","What improved, and what was still unfair?"], r:2,
+ why:"Everything was better cannot be tested. Say what improved, then name a limit.",
+ task:"Rewrite it in two or three sentences. Use negative peace or positive peace.",
+ chk:["I say what improved","I name negative or positive peace","I give a reason and a limit"],
+ good:"The PNR, founded in 1929, brought more stability because leaders could compete inside one party and not with armies. However, this was closer to negative peace, because one party kept the power and people had little real choice."},
+{id:"f4", t:"Good facts, no judgement", b:"The Marshall Plan", x:"The Marshall Plan was proposed in 1947. The USA gave money to Western Europe. Factories, roads and homes were rebuilt.",
+ q:"The facts are correct. What is missing?", o:["What the facts show about peace","Three more facts","The names of all the countries"], r:0,
+ why:"The facts wait for a judgement. Tell the reader what they prove.",
+ task:"Keep the best fact. Add a judgement about peace and a limit.",
+ chk:["My judgement is easy to find","I explain how the fact supports it","I show one limit"],
+ good:"The Marshall Plan, proposed in 1947, helped peace because rebuilding homes and jobs made life more stable. It was strong reconstruction, but it reached only Western Europe, and the continent was still divided by the Cold War."},
+{id:"f5", t:"Two ideas are mixed up", b:"Negative and positive peace", x:"After the war of 1914 to 1918 the fighting stopped in Western Europe. This is positive peace because peace is a positive thing.",
+ q:"What is wrong?", o:["The fighting did not stop","Positive peace means that the causes are also dealt with","Negative peace means that a war is still happening"], r:1,
+ why:"Negative peace means that direct violence has stopped. Positive peace also needs fair systems and work on the root causes.",
+ task:"Correct the idea and use one fact about the years after 1918.",
+ chk:["I use the correct type of peace","I explain what it means","I give one fact as evidence"],
+ good:"When the fighting stopped in 1918, Western Europe had negative peace. The causes were not resolved, because the Treaty of Versailles left many Germans angry and Germany could not negotiate its terms."},
+{id:"f6", t:"Only one side", b:"Mexico's oil in 1938", x:"Cárdenas took over the foreign oil companies in 1938. This was a perfect decision and nobody can say it was wrong.",
+ q:"How can the writer make this stronger?", o:["Use stronger words, such as amazing","Remove the opinion","Include another view and answer it"], r:2,
+ why:"Your opinion can stay. It becomes stronger when you answer a fair point from the other side.",
+ task:"Rewrite it in three sentences: your view with a reason, the other side, your answer.",
+ chk:["I give my view and a reason","I give a fair point from the other side","I answer that point"],
+ good:"I think the oil takeover of 1938 helped Mexico, because it used Article 27 to give the nation control of its own resource. Foreign companies said it was unfair to lose what they had built. However, the government promised compensation, and many Mexicans believed the oil had always belonged to the nation."}
+];
+/* ---------- WRITE ONE ---------- */
+var F3 = ["My judgement about peace","One main cause, with a fact","How violence was used, with an example and its type","What happened afterwards, and one limit"];
+var F5 = ["My position","Reason 1, with a fact","Reason 2, with a fact","The other side, and my answer","My conclusion"];
+var C3 = ["I answer all three parts","I use at least two correct facts, such as a name, a date or an example","I name a type of violence and explain why it fits","My judgement says negative or positive peace","I show one limit"];
+var C5 = ["My first sentence answers the question","I give two reasons, each with a specific fact","I include a different perspective and answer it","I link my answer to peace or violence","My conclusion follows from my reasons"];
+var WRITE = [
+{id:"w1", b:"Partial 1", min:20, words:"150 to 200", q:"The First World War. Explain one main cause, how violence was used, and whether the agreements of 1919 helped create peace.", p:F3, c:C3},
+{id:"w2", b:"Partial 1", min:20, words:"150 to 200", q:"Did the reforms of Lázaro Cárdenas move Mexico towards positive peace? Explain one problem he faced, one reform, and one limit.", p:["My judgement","The problem, and the type of violence it shows","One reform, with a fact","What changed, and one limit"], c:["I answer all three parts: problem, reform and limit","I use at least two correct facts","I explain why the problem is a type of violence","My judgement about positive peace is clear","I explain how or why, and I do more than describe"]},
+{id:"w3", b:"Partial 2", min:20, words:"150 to 200", q:"The USSR under Stalin. Explain one way the state took control, how violence was used, and whether a country without war is a country at peace.", p:["My judgement about peace","How the state took control, with a fact","How violence was used, with an example and its type","Why no war is not always peace"], c:C3},
+{id:"w4", b:"Partial 2", min:20, words:"150 to 200", q:"After 1945, which helped peace more: the trials of leaders or the money to rebuild? Explain what each one did and give your judgement.", p:["My judgement","What the trials did, with a fact","What the rebuilding did, with a fact","Why one helped more, and one limit"], c:["I explain both the trials and the rebuilding","I use at least two correct facts","I use one of the 3Rs correctly","I say which helped more, and why","I show one limit"]},
+{id:"w5", b:"Final", min:40, words:"250 to 350", q:"Does globalisation bring people closer to peace, or does it create new conflicts?", p:F5, c:C5},
+{id:"w6", b:"Final", min:40, words:"250 to 350", q:"Why does it matter whose voice is missing from an official story? Use two examples from this course.", p:F5, c:C5}
+];
+/* ---------- ENGINE ---------- */
+var KEY = "ph2009_writing_v1", S = {}, canSave = true;
+try { S = JSON.parse(localStorage.getItem(KEY)) || {}; localStorage.setItem(KEY, JSON.stringify(S)); } catch(e) { S = {}; canSave = false; }
+S.mk = S.mk || {}; S.fx = S.fx || {}; S.wr = S.wr || {};
+function save(){ if(!canSave) return; try { localStorage.setItem(KEY, JSON.stringify(S)); } catch(e) { canSave = false; } }
+var app = document.getElementById("app"), nav = document.getElementById("nav");
+var view = {tab:"start", c:0, a:0, f:0, w:0}, tick = null, left = 0, timerFor = null;
+function esc(s){ return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
+var LAB = {j:"judgement", c:"cause", v:"violence", f:"fact", l:"limit or other side"};
+function text(s, show){ return esc(s).replace(/\{([jcvfl])\|([^}]*)\}/g, function(_, k, t){ return show ? '<mark class="'+k+'">'+t+'<b>'+LAB[k]+'</b></mark>' : t; }); }
+function band(r, m){ for(var i=0;i<4;i++) if(m >= r.low[i]) return i; return 3; }
+function words(s){ var m = s.trim().match(/\S+/g); return m ? m.length : 0; }
+function sum(a){ return a.reduce(function(x,y){ return x+y; }, 0); }
+var TABS = [["start","Start"],["mark","Be the marker"],["fix","Fix it"],["write","Write one"]];
+function doneMark(){ var n=0; CASES.forEach(function(c){ c.a.forEach(function(_, i){ if((S.mk[c.id+i]||{}).done) n++; }); }); return n; }
+function doneFix(){ return FIX.filter(function(f){ return (S.fx[f.id]||{}).done; }).length; }
+function doneWrite(){ return WRITE.filter(function(w){ return words((S.wr[w.id]||{}).text||"") >= 100; }).length; }
+function go(tab){ view.tab = tab; draw(); window.scrollTo(0,0); app.focus({preventScroll:true}); }
+function draw(){
+  nav.innerHTML = TABS.map(function(t){ return '<button data-go="'+t[0]+'" class="'+(view.tab===t[0]?"on":"")+'"'+(view.tab===t[0]?' aria-current="page"':'')+'>'+t[1]+'</button>'; }).join("");
+  app.innerHTML = {start:vStart, mark:vMark, fix:vFix, write:vWrite}[view.tab]();
+}
+function rubTable(r){
+  return '<details><summary>See the marking criteria</summary><div class="scroll"><table><tr><th>Points</th>'+r.crit.map(function(c){ return '<th>'+c.k+'</th>'; }).join("")+'</tr>'+
+    r.bands.map(function(b,i){ return '<tr><th>'+b+'</th>'+r.crit.map(function(c){ return '<td>'+c.d[i]+'</td>'; }).join("")+'</tr>'; }).join("")+'</table></div></details>';
+}
+function vStart(){
+  return '<h2>How to use this page</h2>'+(canSave?'':'<p class="note">This browser cannot save your work. Copy your writing before you close the page.</p>')+
+  '<div class="card"><h3>1. Be the marker</h3><p>Read three answers to the same question. Give each one a mark, then see mine and the reasons.</p><p class="muted">Marked: '+doneMark()+' of '+CASES.length*3+' answers. About 10 minutes for each topic.</p><button data-go="mark">Start marking</button></div>'+
+  '<div class="card"><h3>2. Fix it</h3><p>Find the problem in a short text. Rewrite it, then compare.</p><p class="muted">Fixed: '+doneFix()+' of '+FIX.length+'. About 5 minutes each.</p><button data-go="fix">Fix a text</button></div>'+
+  '<div class="card"><h3>3. Write one</h3><p>Plan and write a full answer with a timer and a checklist.</p><p class="muted">Written: '+doneWrite()+' of '+WRITE.length+' answers with 100 words or more.</p><button data-go="write">Write an answer</button></div>'+
+  '<p class="note">Do not learn these answers by heart. Your test essay will ask about other topics, or a wider one. Learn how a strong answer works, then use the same steps with your own topic.</p>'+
+  '<p>Need the facts first? Open the <a href="https://mrrobinwoods-gif.github.io/fact-guides/ph2009.html">PH2009 Fact Guide</a>.</p>'+
+  '<p><button class="alt" data-act="wipe">Delete all my work</button></p>';
+}
+function picker(list, cur, act){
+  var out = "", last = "";
+  return '<label for="pick">Choose a topic</label><select id="pick" data-pick="'+act+'">'+list.map(function(c,i){
+    var g = ""; if(c.b !== last && act !== "f"){ g = (last?'</optgroup>':'')+'<optgroup label="'+c.b+'">'; last = c.b; }
+    return g+'<option value="'+i+'"'+(i===cur?" selected":"")+'>'+esc(c.t||c.q)+'</option>'; }).join("")+(last?'</optgroup>':'')+'</select>';
+}
+function vMark(){
+  var c = CASES[view.c], r = RUB[c.rub], a = c.a[view.a], id = c.id+view.a, st = S.mk[id] || {g:[]};
+  var h = '<h2>Be the marker</h2>'+picker(CASES, view.c, "c")+
+   '<div class="card"><h3>'+esc(c.t)+'</h3><p>'+esc(c.q)+'</p>'+(c.rub==="final"?'<p class="muted">The final exam format and marks are not confirmed yet. Check Canvas.</p>':'')+rubTable(r)+'</div>'+
+   '<div class="row" role="group" aria-label="Answers">'+c.a.map(function(_,i){ var d=(S.mk[c.id+i]||{}).done; return '<button class="alt'+(i===view.a?" on":"")+'" data-ans="'+i+'" aria-pressed="'+(i===view.a)+'">Answer '+(i+1)+(d?" (marked)":"")+'</button>'; }).join("")+'</div>'+
+   '<div class="card"><div class="answer">'+text(a.x, st.done)+'</div></div>';
+  if(!st.done){
+    h += '<div class="card"><h3>Your mark</h3>'+r.crit.map(function(k,i){
+      return '<label for="g'+i+'">'+k.k+'</label><select id="g'+i+'" data-g="'+i+'"><option value="">Choose</option>'+r.bands.map(function(b,j){ return '<option value="'+j+'"'+(st.g[i]===j?" selected":"")+'>'+b+': '+k.d[j]+'</option>'; }).join("")+'</select>'; }).join("")+
+      '<div class="row"><button data-act="reveal" id="rev"'+(ready(st)?"":" disabled")+'>Compare with my mark</button></div></div>';
+  } else {
+    var same = 0;
+    h += '<div class="card" id="result"><h3>Compare</h3>'+r.crit.map(function(k,i){
+      var d = Math.abs(st.g[i]-band(r,a.m[i])); if(d===0) same++;
+      return '<div class="res"><b>'+k.k+': '+a.m[i]+' of '+r.max+'</b><br><span class="'+["ok","near","off","off"][d]+'">'+["You agree with me","Close, one level away","Look again, two levels away","Look again, three levels away"][d]+'</span>. You chose '+r.bands[st.g[i]]+'.<br>'+esc(a.w[i])+'</div>'; }).join("")+
+      '<p class="total sans">Total: '+sum(a.m)+' of '+r.max*3+'</p><p>You agreed on '+same+' of 3. A small difference is normal. Can you give a reason for yours?</p>'+
+      '<div class="row">'+(view.a<2?'<button data-ans="'+(view.a+1)+'">Next answer</button>':'')+'<button class="alt" data-act="again">Mark it again</button></div></div>';
+  }
+  if(c.a.every(function(_,i){ return (S.mk[c.id+i]||{}).done; }))
+    h += '<div class="note"><b>What to take from this topic</b><br>'+esc(c.lesson)+'</div><div class="row">'+(view.c<CASES.length-1?'<button data-act="nextcase">Next topic</button>':'')+'<button class="alt" data-go="fix">Go to Fix it</button></div>';
+  return h;
+}
+function ready(st){ return [0,1,2].every(function(i){ return typeof st.g[i] === "number"; }); }
+function checks(list, on, kind){ return list.map(function(t,i){ return '<label class="chk"><input type="checkbox" data-chk="'+kind+'" data-i="'+i+'"'+(on[i]?" checked":"")+'><span>'+esc(t)+'</span></label>'; }).join(""); }
+function vFix(){
+  var f = FIX[view.f], st = S.fx[f.id] || {}, answered = typeof st.o === "number";
+  var h = '<h2>Fix it</h2>'+picker(FIX, view.f, "f")+
+   '<div class="card"><p class="muted">'+esc(f.b)+'</p><div class="answer">'+esc(f.x)+'</div></div>'+
+   '<div class="card"><h3>'+esc(f.q)+'</h3><div class="opts">'+f.o.map(function(o,i){ return '<button class="alt'+(st.o===i?" on":"")+'" data-opt="'+i+'" aria-pressed="'+(st.o===i)+'">'+esc(o)+'</button>'; }).join("")+'</div>'+
+   (answered?'<p role="status"><span class="'+(st.o===f.r?"ok":"off")+'">'+(st.o===f.r?"Correct.":"Not this one. The answer is: "+esc(f.o[f.r])+".")+'</span> '+esc(f.why)+'</p>':'')+'</div>';
+  if(answered){
+    h += '<div class="card"><h3>Your turn</h3><label for="fx">'+esc(f.task)+'</label><textarea id="fx" data-txt="fx">'+esc(st.text||"")+'</textarea>'+
+     checks(f.chk, st.chk||{}, "fx")+'<div class="row"><button data-act="fixdone" id="fd"'+(words(st.text||"")>=12?"":" disabled")+'>Show a better version</button><span class="muted" id="fxhint">'+(words(st.text||"")>=12?"":"Write at least 12 words first.")+'</span></div>'+
+     (st.done?'<div class="note"><b>One better version</b><br>'+esc(f.good)+'</div><p>Yours can be different and still be good. What does this version do that yours does not?</p>'+(view.f<FIX.length-1?'<button data-act="nextfix">Next text</button>':'<button data-go="write">Write a full answer</button>'):'')+'</div>';
+  }
+  return h;
+}
+function clock(){ var m = Math.floor(left/60), s = left%60; return m+":"+(s<10?"0":"")+s; }
+function vWrite(){
+  var w = WRITE[view.w], st = S.wr[w.id] || {}; st.plan = st.plan || [];
+  if(timerFor !== w.id){ clearInterval(tick); tick = null; left = w.min*60; timerFor = w.id; }
+  return '<h2>Write one</h2>'+picker(WRITE, view.w, "w")+
+   '<div class="card"><h3>'+esc(w.b)+' practice</h3><p class="answer">'+esc(w.q)+'</p><p class="muted">Suggested: '+w.min+' minutes, '+w.words+' words. This is practice advice. It is not a rule of the test.</p>'+
+   '<div class="row"><span class="timer" id="clock">'+clock()+'</span><button class="alt" data-act="timer" id="tb">'+(tick?"Pause":"Start timer")+'</button><button class="alt" data-act="treset">Reset</button></div><p id="tmsg" role="status"></p></div>'+
+   '<div class="card"><h3>1. Plan in five minutes</h3>'+w.p.map(function(p,i){ return '<label for="p'+i+'">'+esc(p)+'</label><textarea class="short" id="p'+i+'" data-plan="'+i+'">'+esc(st.plan[i]||"")+'</textarea>'; }).join("")+'</div>'+
+   '<div class="card"><h3>2. Write</h3><label for="wt">Your answer</label><textarea class="long" id="wt" data-txt="wr">'+esc(st.text||"")+'</textarea><p class="muted"><span id="wc">'+words(st.text||"")+'</span> words</p></div>'+
+   '<div class="card"><h3>3. Check</h3>'+checks(w.c, st.chk||{}, "wr")+'<div class="row"><button data-act="copy">Copy my answer</button><span id="cmsg" role="status"></span></div></div>';
+}
+function cur(kind){ var id = kind==="fx" ? FIX[view.f].id : WRITE[view.w].id, o = kind==="fx" ? S.fx : S.wr; return o[id] = o[id] || {}; }
+function mst(){ var id = CASES[view.c].id+view.a; return S.mk[id] = S.mk[id] || {g:[]}; }
+document.addEventListener("click", function(e){
+  var b = e.target.closest("button"); if(!b || b.disabled) return; var d = b.dataset;
+  if(d.go) return go(d.go);
+  if(d.ans){ view.a = +d.ans; draw(); document.querySelector('[data-ans="'+view.a+'"]').scrollIntoView({block:"start"}); return; }
+  if(d.opt){ cur("fx").o = +d.opt; save(); draw(); return; }
+  switch(d.act){
+    case "reveal": mst().done = true; save(); draw(); document.getElementById("result").scrollIntoView({block:"start"}); break;
+    case "again": S.mk[CASES[view.c].id+view.a] = {g:[]}; save(); draw(); break;
+    case "nextcase": view.c++; view.a = 0; go("mark"); break;
+    case "fixdone": cur("fx").done = true; save(); draw(); break;
+    case "nextfix": view.f++; go("fix"); break;
+    case "timer":
+      if(tick){ clearInterval(tick); tick = null; b.textContent = "Start timer"; }
+      else if(left > 0){ b.textContent = "Pause"; var end = Date.now()+left*1000;
+        tick = setInterval(function(){ left = Math.max(0, Math.round((end-Date.now())/1000)); var c = document.getElementById("clock"); if(c) c.textContent = clock();
+          if(left === 0){ clearInterval(tick); tick = null; var m = document.getElementById("tmsg"), t = document.getElementById("tb"); if(m) m.textContent = "Time is up. Finish your sentence, then use the checklist."; if(t) t.textContent = "Start timer"; } }, 500); }
+      break;
+    case "treset": clearInterval(tick); tick = null; left = WRITE[view.w].min*60; document.getElementById("clock").textContent = clock(); document.getElementById("tb").textContent = "Start timer"; document.getElementById("tmsg").textContent = ""; break;
+    case "copy": copy(); break;
+    case "wipe": if(confirm("Delete all your marks and writing on this device? You cannot undo this.")){ S = {mk:{},fx:{},wr:{}}; save(); draw(); } break;
+  }
+});
+function copy(){
+  var t = document.getElementById("wt"), m = document.getElementById("cmsg"), full = WRITE[view.w].q+"\n\n"+t.value;
+  if(!t.value.trim()){ m.textContent = "Write your answer first."; return; }
+  function manual(){ t.focus(); t.select(); m.textContent = "Your text is selected. Copy it now."; }
+  if(navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(full).then(function(){ m.textContent = "Copied. Paste it into Canvas."; }, manual); else manual();
+}
+document.addEventListener("change", function(e){
+  var t = e.target, d = t.dataset;
+  if(d.pick){ view[d.pick] = +t.value; if(d.pick==="c") view.a = 0; draw(); document.getElementById("pick").focus(); }
+  else if(d.g){ var s = mst(); s.g[+d.g] = t.value==="" ? null : +t.value; save(); document.getElementById("rev").disabled = !ready(s); }
+  else if(d.chk){ var o = cur(d.chk); o.chk = o.chk || {}; o.chk[d.i] = t.checked; save(); }
+});
+document.addEventListener("input", function(e){
+  var t = e.target, d = t.dataset;
+  if(d.txt){ cur(d.txt).text = t.value; save(); var n = words(t.value);
+    if(d.txt==="wr") document.getElementById("wc").textContent = n;
+    else { document.getElementById("fd").disabled = n < 12; document.getElementById("fxhint").textContent = n < 12 ? "Write at least 12 words first." : ""; } }
+  else if(d.plan){ var o = cur("wr"); o.plan = o.plan || []; o.plan[+d.plan] = t.value; save(); }
+});
+draw();
+</script></body></html>

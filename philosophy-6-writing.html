@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Philosophy 6 | Writing Practice</title>
+<style>
+:root{--asphalt:#1d2125;--paper:#f6f3ea;--card:#fffdf7;--line:#d9d3c2;--yellow:#f2b705;--green:#0b6b4f;--green2:#0e8a65;--red:#b3261e;--blue:#1d4e89;--muted:#5b6168;--ink:#1d2125}
+*{box-sizing:border-box}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 Georgia,"Iowan Old Style","Palatino Linotype",serif;overflow-wrap:break-word}
+h1,h2,h3,button,select,nav,label,th,.sans{font-family:"Franklin Gothic Medium","Arial Narrow","Helvetica Neue",Arial,sans-serif}
+a{color:var(--blue)}
+.wrap{max-width:860px;margin:0 auto;padding:0 18px}
+header{background:var(--asphalt);color:#fff;padding:30px 0 24px;border-bottom:4px solid var(--yellow)}
+h1{font-size:clamp(32px,7vw,54px);line-height:1;margin:0 0 8px;text-transform:uppercase}
+h1 span{color:var(--yellow)}
+header p{margin:0;max-width:620px;color:#d8dbde}
+nav{position:sticky;top:0;z-index:5;background:var(--asphalt)}
+nav .wrap{display:flex;flex-wrap:wrap}
+nav button{background:transparent;color:#e8e8e8;border-radius:0;padding:14px 12px}
+nav button.on{color:var(--yellow);box-shadow:inset 0 -3px var(--yellow)}
+main{padding:20px 0 60px;min-height:60vh}
+h2{font-size:28px;margin:10px 0 4px}
+h3{font-size:20px;margin:18px 0 6px}
+.muted{color:var(--muted);font-size:15px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin:14px 0}
+.card h3:first-child{margin-top:0}
+.note{border-left:5px solid var(--yellow);background:#fff8dc;padding:10px 14px;margin:14px 0}
+.answer{white-space:pre-line;font-size:18px}
+button{background:var(--green);color:#fff;border:0;border-radius:6px;padding:11px 16px;min-height:44px;cursor:pointer;font-size:15px}
+button:hover{background:var(--green2)}
+nav button:hover{background:#2c3238}
+button.alt{background:#e3ddc9;color:var(--asphalt)}
+button.alt:hover{background:#d5cdb3}
+button.alt.on{background:var(--asphalt);color:var(--yellow)}
+button:disabled{background:#d8d5ca;color:#666;cursor:not-allowed}
+button:focus-visible,select:focus-visible,textarea:focus-visible,input:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0;align-items:center}
+.opts{display:grid;gap:8px;margin:10px 0}
+.opts button{text-align:left}
+label{display:block;margin:12px 0 4px;font-size:16px}
+label.chk{display:flex;gap:10px;align-items:flex-start;font-family:Georgia,serif}
+label.chk input{width:20px;height:20px;flex:none;margin-top:3px}
+select,textarea{width:100%;font-size:16px;padding:10px;border:1px solid #8f8976;border-radius:6px;background:#fff;color:var(--ink)}
+textarea{min-height:120px;font-family:Georgia,serif;line-height:1.5}
+textarea.long{min-height:280px}
+textarea.short{min-height:66px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top}
+th{background:#ece7d7}
+.scroll{overflow-x:auto}
+summary{cursor:pointer;padding:10px 0;color:var(--blue)}
+.res{border-top:1px solid var(--line);padding:10px 0}
+.ok{color:var(--green);font-weight:bold}.near{color:#805b00;font-weight:bold}.off{color:var(--red);font-weight:bold}
+.total{font-size:22px;margin:8px 0}
+mark{background:#fff0b3;color:inherit;padding:1px 2px;border-bottom:2px solid #b98a00}
+mark.t{background:#dcebfb;border-color:#1d4e89}
+mark.o{background:#fbe0dd;border-color:#b3261e}
+mark.e{background:#e5e2f6;border-color:#5a4a9f}
+mark.v{background:#dcf1e8;border-color:#0b6b4f}
+mark b{font:bold 11px Arial,sans-serif;margin-left:4px;text-transform:uppercase}
+.timer{font:700 30px Arial,sans-serif;min-width:95px}
+footer{color:var(--muted);font-size:14px;padding:0 0 50px}
+@media(max-width:480px){nav button{padding:12px 8px;font-size:14px}.card{padding:14px}}
+</style></head>
+<body>
+<header><div class="wrap"><h1>Philosophy 6 <span>Writing Practice</span></h1><p>See what makes an answer strong. Then write your own.</p></div></header>
+<nav aria-label="Main"><div class="wrap" id="nav"></div></nav>
+<main><div class="wrap" id="app" tabindex="-1"></div></main>
+<footer><div class="wrap"><p>All sample answers are invented for practice. The marks are examples. Your writing is saved only in this browser. It is not sent to me, so copy it into Canvas if I ask for it.</p></div></footer>
+<noscript><p>This page needs JavaScript. Open the link in Chrome, Edge or Safari.</p></noscript>
+<script>
+"use strict";
+/* ---------- MARKING CRITERIA ---------- */
+var L5 = {max:5, bands:["5","4","3","1 to 2"], low:[5,4,3,1]};
+var cPos = {k:"Position and reason", d:["Clear position with a reason that really supports it","Clear position, and the reason needs a little more","A position, but the reason is weak or repeats it","No clear position"]};
+var cThk = {k:"The thinker's idea", d:["The idea is correct and does real work in the answer","The idea is correct, but not fully used","The thinker is named, but the idea is thin or partly wrong","No thinker, or the wrong idea"]};
+var cOth = {k:"The other side, and an answer", d:["A fair reason from the other side, and a real answer to it","Both are there, but one is short","The other side is named, with no real answer","Only one side"]};
+var RUB = {
+  p1: {max:5, bands:L5.bands, low:L5.low, crit:[cPos, cThk,
+    {k:"Example", d:["A specific example that proves the point","A good example, not fully explained","A general example","No example, or it does not fit"]}, cOth]},
+  p2: {max:5, bands:L5.bands, low:L5.low, crit:[cPos, cThk,
+    {k:"One value", d:["One value, clearly connected to the case","A value, with a short connection","A value is named, but not connected","No value"]}, cOth]},
+  prod: {level:true, bands:["Excellent","Good","Basic","Not yet"], crit:[
+    {k:"Your position", d:["You compare reasons for and against, then build a strong position. You say how your group could influence you","You compare reasons, give a position and say how your group could influence you","You give a position, but the reasons are not clear","You give a position with no reasons for and against"]},
+    {k:"Values in your position", d:["You use values and compare your own values with the other views","You use values to support your position","You explain values, but you do not connect them to your position","You do not name any values"]},
+    {k:"Strong reasons", d:["Fair, true and connected to the topic, explained in detail","Fair, true and connected to the topic","Good reasons, with some mistakes","The reasons do not support your idea"]}
+  ]}
+};
+/* ---------- BE THE MARKER ----------
+   Codes inside answers: {p|position} {t|thinker} {e|example} {v|value} {o|other side and answer}
+   For the final product, m holds the level: 0 Excellent, 1 Good, 2 Basic, 3 Not yet */
+var CASES = [
+{id:"gen", b:"Partial 1", rub:"p1", t:"Too generous?", q:"Can a person be too generous? Use Aristotle. Give an example, one reason from the other side, and your answer.", a:[
+ {x:"I think that a person can be too generous. Aristotle said that a good quality is in the middle between too much and too little.\n\nFor example, a student gives all their lunch money to friends every day and then has nothing to eat.\n\nSome people think that you can never give too much. However, I do not agree with this.",
+  m:[4,4,4,3], w:["The position is clear. The reason is inside the example, so say it directly.","The middle is the correct idea. Name the two extremes for generosity.","The lunch money is a good example. Say why it is too much.","The other side is fair, but I do not agree is not an answer. Give a reason."]},
+ {x:"Generous people are good people. We should all help others because helping is good. My family is very generous and we give things at Christmas. Aristotle was a Greek philosopher and he also believed in being good. The world would be better if everybody was generous.",
+  m:[2,2,3,1], w:["It says that generosity is good. The question asks if there can be too much.","Aristotle is named, but his idea of the middle is missing.","The family example is real, but it does not show too much generosity.","There is only one side."]},
+ {x:"{p|I think that a person can be too generous, because giving without thinking can hurt the giver and even the person who receives.}\n\n{t|Aristotle said that a virtue is the middle between two extremes. Here, one extreme is keeping everything for yourself, and the other is giving in a careless way.}\n\n{e|For example, a student pays for a friend's food every day. The student has no money left, and the friend stops bringing any.}\n\n{o|Some people think that a kind act is always good, so more is always better. However, the act also has to help. Aristotle would ask if it is the right amount, for the right person, at the right time.}",
+  m:[5,5,5,5], w:["The position is clear and the reason looks at both people.","It names both extremes and uses the idea again at the end.","The example is specific, and it shows two problems.","The other side is fair, and the answer uses Aristotle to reply."]}
+ ], lesson:"Naming a thinker gives you very little. The strong answer uses Aristotle's idea twice: to explain the problem and to answer the other side."},
+{id:"soc", b:"Partial 1", rub:"p1", t:"The trial of Socrates", q:"Was Athens wrong to put Socrates on trial? Use what you know about Socrates. Give an example, one reason from the other side, and your answer.", a:[
+ {x:"{p|I think that Athens was wrong, because asking questions is not a crime.}\n\n{t|Socrates did not tell people what to think. He asked them to define ideas such as courage, and he used counter-examples to show problems in their answers.}\n\n{e|For example, if a general says that courage is never running away, Socrates could ask about a soldier who moves back to save his friends.} This helps people to think better.\n\n{o|Some people think that the city had to protect itself, because young people copied him and made important people look foolish. However, a city that is afraid of questions cannot find its own mistakes.}",
+  m:[5,5,5,5], w:["A clear position with a short, strong reason.","It explains his method. It does more than say that he was wise.","The example shows the method step by step.","The other side is a real worry, and the answer explains why questions help a city."]},
+ {x:"Athens was wrong because Socrates was innocent. He was a very intelligent man and he was the teacher of Plato. They gave him poison and he died. This was very sad and unfair. Today we remember Socrates, but nobody remembers the people who judged him.",
+  m:[3,2,2,1], w:["There is a position. He was innocent repeats it, so the reader still asks why.","The facts are correct, but they are about his life. His way of asking questions is missing.","His death is part of the story. It does not show why the trial was wrong.","There is no reason from the other side."]},
+ {x:"I think Athens was wrong because Socrates only asked questions. He wanted people to think about their ideas and he said that he did not know the answers.\n\nFor example, he asked people what justice is.\n\nSome people in Athens thought that he was bad for the young people. However, he was helping them to think for themselves.",
+  m:[4,4,3,4], w:["The position is clear, with a good reason.","The idea is correct. Add how he used counter-examples.","The example is very short. What did a person answer, and what did Socrates ask next?","The other side is fair and there is an answer. One more sentence would complete it."]}
+ ], lesson:"A sad story is not a reason. The strong answer explains what Socrates did, and why that is good for a city."},
+{id:"chg", b:"Partial 2", rub:"p2", t:"Too much change", q:"A café worker gives you 200 pesos too much by mistake. Nobody sees it. What should you do? Use Mill or Kant. Name the most important value. Give one reason from the other side, and your answer.", a:[
+ {x:"I would keep the money because it is not my mistake. The café has a lot of money and 200 pesos is nothing for them. Kant said that we must follow rules, but there is no rule about this. Everybody would do the same.",
+  m:[3,2,1,2], w:["The position is clear. It is not my mistake is a weak reason, because you know the money is not yours.","Kant asks if everyone could follow your rule. He does not look for a written rule.","There is no value. Honesty or justice would fit this case.","There is no other side. Everybody would do the same is also the popularity trick."]},
+ {x:"{p|I think that I should give the money back, because it is not mine and the worker may have to pay for the mistake.}\n\n{t|Kant would ask if everyone could follow my rule. If everyone kept money given by mistake, people could not trust each other when they pay.}\n\n{v|The most important value here is honesty, because the worker trusts me to say what really happened.}\n\n{o|Some people think that the café is rich, so nobody is hurt. However, I do not know who loses the money, and the size of the café does not make the money mine.}",
+  m:[5,5,5,5], w:["The position is clear, and the reason thinks about a real person.","The everyone test is used on this exact case.","One value, with a reason that connects it to the worker.","The other side is a common opinion, and the answer has two reasons."]},
+ {x:"I should return the money because it is the right thing. Mill said that we should do what makes most people happy. The worker will be happy because they will not have a problem with the boss.\n\nThe value is honesty.\n\nSome people think that it is okay to keep it because it was not your mistake. However, the worker could lose the money.",
+  m:[4,4,3,4], w:["A clear position. The right thing needs the reason that comes later.","Mill fits, and the worker's happiness is a good result. Compare it with your own happiness too.","Honesty is a good choice. Say why it matters here.","The other side is fair and the answer is good. It could be a little longer."]}
+ ], lesson:"Put the thinker's question to the case. Mill: who is happier, and who suffers? Kant: could everyone follow this rule?"},
+{id:"hlp", b:"Partial 2", rub:"p2", t:"More help for some", q:"Should a school give more help to students who have more difficulties? Use Rawls. Name the most important value. Give one reason from the other side, and your answer.", a:[
+ {x:"I think that the school should give more help to these students, because they need it more.\n\nRawls said that we should make the rules before we know our place. If I do not know who I am, I will want help for everybody.\n\nThe most important value is equality, because all students should have the same chances.\n\nSome people think that it is unfair for good students. However, they do not need so much help.",
+  m:[4,4,5,4], w:["Clear position and reason. Say what the help changes.","The idea is correct. Finish it: I could be the student who needs the help.","Equality is connected to the same chances. This is a full answer for the value.","The other side is fair. The answer is short, and strong students can also need support."]},
+ {x:"Yes, because helping people is nice. Rawls talks about a veil and justice. The school has to help all the students because it is their job. If a student has problems they can also study more at home or ask a friend. The value is justice.",
+  m:[3,2,2,1], w:["There is a position. Helping is nice does not explain why some students should get more.","The word veil is there, but the idea is not explained.","Justice is named with no connection to the case.","Study more at home could be the other side, but the text does not present it or answer it."]},
+ {x:"{p|I think that a school should give more help to students who have more difficulties, because the same help does not give everyone the same chance.}\n\n{t|Rawls asks us to make the rules before we know our place in society. Behind this veil, I could be the student who learns slowly or has no internet at home, so I would choose a school with extra help.}\n\n{v|The most important value is equality, and here it means an equal chance to learn.}\n\n{o|Some people think that this is unfair to students who work hard and get less attention. This is a good point, so the school should still support them. However, extra help for one student does not take away the other student's chance.}",
+  m:[5,5,5,5], w:["The reason explains the difference between the same help and the same chance.","The veil is explained and used with two real situations.","It says exactly what equality means in this case.","It accepts part of the other side, changes the plan a little, and still defends the position."]}
+ ], lesson:"You can agree with part of the other side. This makes your answer stronger, because it shows that you listened."},
+{id:"film", b:"Final product", rub:"prod", t:"Truth in an invented film", q:"Can an invented film tell the truth? Use Plato or Nietzsche. This is one part of a longer text.", a:[
+ {x:"I think that an invented film can tell the truth. Plato would not agree, because for him art is a copy and it takes us away from the truth. But I think that films can show real problems.\n\nFor example, a film about a poor family can teach us how other people live. The characters are not real but the problem is real.\n\nMy family loves films, so this could influence my opinion. For me, freedom is important, because artists must be free to show these problems.",
+  m:[1,1,1], w:["You compare Plato's view with yours and say how your family could influence you. To reach Excellent, answer Plato in more detail.","Freedom supports your position. Next, compare it with the value that Plato protects.","The reasons are true and connected. Explain how a film teaches us."]},
+ {x:"Films are very important today. There are many types, for example action, comedy and horror. I like films with a true story because they are more interesting. Some films are invented and they are not true, because the actors are only acting. Plato was a philosopher and there were no films in his time. In conclusion, films are good for everybody.",
+  m:[3,3,3], w:["The position is not clear. It says that invented films are not true, but it gives no reasons for and against.","No value is named.","Types of film and your taste do not help to answer the question."]},
+ {x:"{p|I think that an invented film can tell the truth about life, even when its story never happened.}\n\n{o|Plato would warn us. For him, art copies things that are already copies, and it can move our feelings so much that reason stops driving.} This is a serious reason, because a film can also make a lie look beautiful.\n\n{t|Nietzsche helps me to answer. He thought that great art joins order and wild feeling, and that it can help us to look at the hard side of life.} {e|A film about a family that loses a child is invented, but the pain it shows is real, and it can help a viewer to understand a neighbour.}\n\n{v|Plato protects truth and self-control. I also care about truth, but I add freedom: people should be free to meet difficult ideas and judge them.} My friends and I watch many films, so I may trust them too easily. For this reason, I would ask after each film: what does it want me to believe?",
+  m:[0,0,0], w:["You compare a strong reason against you with your own, and you say how your friends could influence you.","You name values on both sides and compare them.","Each reason is fair, connected to the question and explained with an example."]}
+ ], lesson:"For the final product, compare values. Ask what the other side is trying to protect, and why you put a different value first."},
+{id:"job", b:"Final product", rub:"prod", t:"The same work every day", q:"Can work that repeats every day have meaning? Use Camus. This is one part of a longer text.", a:[
+ {x:"Many people do the same work every day and they are tired and bored. Camus wrote about Sisyphus, who pushed a rock up a hill again and again. This is the same as work. So I think that work has no meaning and people should look for another job. Freedom is when you can do what you want.",
+  m:[2,2,2], w:["There is a position, but the reasons are not clear and there is nothing against it.","Freedom is explained, but it is not connected to the position.","The link with Sisyphus is good, but Camus did not stop there. He said that Sisyphus can still be happy."]},
+ {x:"{p|I think that work that repeats can have meaning, but the person has to be free to give it that meaning.}\n\n{t|Camus used the story of Sisyphus, who pushes a rock up a hill for ever. The task has no final result, but Camus says that we must imagine him happy, because he knows his situation and the effort is his own.} {e|A baker makes the same bread each morning. The bread disappears every day, but the baker can be proud of the work and of the people it feeds.}\n\n{o|Some people say that this idea is dangerous, because a boss could use it to keep workers quiet. I agree that this is a real risk. Finding meaning in a job does not make low pay fair.}\n\n{v|So I defend two values. Freedom lets a person choose how to see the work, and justice asks for good conditions. The other side puts justice first, and I think that we need both.} My grandparents worked hard all their lives, and this probably makes me respect this kind of work.",
+  m:[0,0,0], w:["You build a position with a limit, you compare reasons and you say how your family could influence you.","Freedom and justice are both used, and compared with the other view.","The idea from Camus is correct, and the baker makes it easy to understand."]},
+ {x:"I think that work that repeats can have meaning. Camus wrote about Sisyphus and said that we can imagine him happy. His life is hard but he continues.\n\nFor example, a nurse does the same things every day, but the nurse helps people. Some people think that this work is boring. However, helping others gives a reason to continue.\n\nResponsibility is an important value here, because the patients need the nurse. My mother works in a hospital and this could influence my opinion.",
+  m:[1,1,1], w:["A clear position with two sides, and you say how your family could influence you. Give the other side a stronger reason.","Responsibility supports your position. Next, compare it with a value from the other side.","The nurse is a true and connected example. Explain more about why Sisyphus can be happy."]}
+ ], lesson:"Take the idea to the end. Many people remember the rock. Fewer remember that Camus asks us to imagine Sisyphus happy, and that part changes the answer."}
+];
+/* ---------- FIX IT ---------- */
+var FIX = [
+{id:"f1", t:"The thinker is only a name", b:"Breaking a promise", x:"You should not break a promise. Kant was a very important philosopher and he agrees with me.",
+ q:"What is missing?", o:["The dates of Kant's life","Kant's idea, used on this case","A second philosopher"], r:1,
+ why:"A name does not prove anything. Say what Kant would ask, then use his question on the promise.",
+ task:"Rewrite it in two or three sentences. Use the everyone test.",
+ chk:["I say what Kant would ask","I use it on a promise","I say what the result is"],
+ good:"You should not break a promise just because it is easier. Kant would ask if everyone could follow that rule. If everyone broke promises when they wanted, nobody would believe a promise, so the rule destroys itself."},
+{id:"f2", t:"The reason repeats the claim", b:"Learning philosophy", x:"Philosophy is useful at school because it is a subject that helps and has a lot of use.",
+ q:"What is the problem with the reason?", o:["It says the claim again in other words","It is too personal","It needs a quotation"], r:0,
+ why:"Useful and has a lot of use mean the same. A reason must add something new.",
+ task:"Keep the claim. Give a real reason and one example.",
+ chk:["My reason adds a new idea","I give one specific example","The example supports the reason"],
+ good:"Philosophy is useful at school because it teaches you to test a reason before you accept it. For example, you can see that an advert uses a famous person and gives no real evidence."},
+{id:"f3", t:"The other side is not fair", b:"Phones in class", x:"Phones should be allowed in class. People who disagree are old and hate technology.",
+ q:"What should the writer do?", o:["Remove the other side","Use stronger words","Give the best reason of the other side, then answer it"], r:2,
+ why:"The text attacks the person, and it does not answer the idea. Choose a reason that a sensible person would give.",
+ task:"Rewrite it in three sentences: your position, a fair reason against it, your answer.",
+ chk:["I give the other side a good reason","I do not attack a person","I answer the reason"],
+ good:"Phones should be allowed in class when the task needs them. Some people say that messages take our attention away, and this is often true. However, a clear rule about when to use them can solve this and still let us look for information."},
+{id:"f4", t:"The example does not fit", b:"Hume and habit", x:"Hume says that we expect things from habit. For example, a triangle has three sides.",
+ q:"Why is this example wrong?", o:["A triangle has three sides by definition, so habit is not needed","Hume did not know about triangles","It is too short"], r:0,
+ why:"Hume's point is about what we expect to happen in the world. Choose something that has happened many times and could be different next time.",
+ task:"Rewrite the example. Then say why it is habit and not proof.",
+ chk:["My example is about the future","It has happened many times before","I say why this is not proof"],
+ good:"Hume says that we expect things from habit. For example, my dog runs to the door at six because I always come home then. This is habit and not proof, because tomorrow I could be late."},
+{id:"f5", t:"Two thinkers are mixed up", b:"Mill and Kant", x:"Mill would say that lying is wrong, because not everyone could follow the rule of lying.",
+ q:"What is the mistake?", o:["Lying is never wrong for Mill","This is Kant's question. Mill asks about the result","Mill did not write about right and wrong"], r:1,
+ why:"Mill asks about the result: how much happiness and how much pain? Kant asks about the rule.",
+ task:"Correct the text so that it is really about Mill.",
+ chk:["I ask about the result","I think about everyone who is affected","I do not use the everyone test"],
+ good:"Mill would look at the result of the lie. If it causes more pain than happiness for all the people affected, for example because they stop trusting each other, then he would say that it is wrong."},
+{id:"f6", t:"The value is not connected", b:"Your phone data", x:"An app should not sell my data. The value is freedom. Freedom is very important in life.",
+ q:"What should the writer add?", o:["Three more values","A definition from a dictionary","How this value connects with the data"], r:2,
+ why:"Freedom is very important could go in any text. Say what the app does to your freedom.",
+ task:"Rewrite it in two or three sentences. Connect one value with the case.",
+ chk:["I name one value","I say what the app does to it","I use because"],
+ good:"An app should not sell my data if I did not agree. The value in danger is freedom, because I cannot choose who knows about my life. Locke's idea of property can also help here: if the data is mine, others need my permission."}
+];
+/* ---------- WRITE ONE ---------- */
+var F1 = ["My position and my reason","The thinker's idea, in my own words","My example","The other side, and my answer"];
+var F2 = ["My position and my reason","What the thinker would ask or say","The most important value, and why it matters here","The other side, and my answer"];
+var F5 = ["1. My position","2. Reason 1, an example and a thinker","3. Reason 2, an example and a thinker","4. The other side, and my answer","5. My conclusion, and the value I put first"];
+var C1 = ["My position is clear and I give a reason","I explain the thinker's idea correctly and I use it","My example is specific and it fits","I give a fair reason from the other side","I answer the other side"];
+var C2 = ["My position is clear and I give a reason","I use the thinker's idea on this case","I name one value and connect it with the case","I give a fair reason from the other side","I answer the other side"];
+var C5 = ["I say why this is a problem today","I use Plato or Nietzsche correctly","I give reasons for and against, and I answer the other side","I name my value and compare it with the value of the other side","I say how my family, friends or country could influence me","I use reliable sources and I list them"];
+var WRITE = [
+{id:"w1", b:"Partial 1", min:15, words:"about 100", q:"Is it better to have good questions or good answers? Use Socrates.", p:F1, c:C1},
+{id:"w2", b:"Partial 1", min:15, words:"about 100", q:"To know a person well, do you need reason or experience? Use Descartes or Aristotle.", p:F1, c:C1},
+{id:"w3", b:"Partial 2", min:15, words:"about 100", q:"A company can copy the voice of a dead singer and sell new songs. Should it do this? Use Mill or Kant.", p:F2, c:C2},
+{id:"w4", b:"Partial 2", min:15, words:"about 100", q:"Should you follow a law that you think is unfair? Use Hobbes or Locke.", p:F2, c:C2},
+{id:"w5", b:"Final product", min:45, words:"about 500", q:"Can a machine make real art? Use Plato or Nietzsche.", p:F5, c:C5},
+{id:"w6", b:"Final product", min:45, words:"about 500", q:"Is a beautiful copy as good as the original? Use Plato or Nietzsche.", p:F5, c:C5}
+];
+/* ---------- ENGINE ---------- */
+var KEY = "philosophy6_writing_v1", S = {}, canSave = true;
+try { S = JSON.parse(localStorage.getItem(KEY)) || {}; localStorage.setItem(KEY, JSON.stringify(S)); } catch(e) { S = {}; canSave = false; }
+S.mk = S.mk || {}; S.fx = S.fx || {}; S.wr = S.wr || {};
+function save(){ if(!canSave) return; try { localStorage.setItem(KEY, JSON.stringify(S)); } catch(e) { canSave = false; } }
+var app = document.getElementById("app"), nav = document.getElementById("nav");
+var view = {tab:"start", c:0, a:0, f:0, w:0}, tick = null, left = 0, timerFor = null;
+function esc(s){ return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
+var LAB = {p:"position", t:"thinker", e:"example", v:"value", o:"other side"};
+function text(s, show){ return esc(s).replace(/\{([pteov])\|([^}]*)\}/g, function(_, k, t){ return show ? '<mark class="'+k+'">'+t+'<b>'+LAB[k]+'</b></mark>' : t; }); }
+function band(r, m){ if(r.level) return m; for(var i=0;i<4;i++) if(m >= r.low[i]) return i; return 3; }
+function words(s){ var m = s.trim().match(/\S+/g); return m ? m.length : 0; }
+function sum(a){ return a.reduce(function(x,y){ return x+y; }, 0); }
+var TABS = [["start","Start"],["mark","Be the marker"],["fix","Fix it"],["write","Write one"]];
+function doneMark(){ var n=0; CASES.forEach(function(c){ c.a.forEach(function(_, i){ if((S.mk[c.id+i]||{}).done) n++; }); }); return n; }
+function doneFix(){ return FIX.filter(function(f){ return (S.fx[f.id]||{}).done; }).length; }
+function doneWrite(){ return WRITE.filter(function(w){ return words((S.wr[w.id]||{}).text||"") >= 80; }).length; }
+function go(tab){ view.tab = tab; draw(); window.scrollTo(0,0); app.focus({preventScroll:true}); }
+function draw(){
+  nav.innerHTML = TABS.map(function(t){ return '<button data-go="'+t[0]+'" class="'+(view.tab===t[0]?"on":"")+'"'+(view.tab===t[0]?' aria-current="page"':'')+'>'+t[1]+'</button>'; }).join("");
+  app.innerHTML = {start:vStart, mark:vMark, fix:vFix, write:vWrite}[view.tab]();
+}
+function rubTable(r){
+  return '<details><summary>See the marking criteria</summary><div class="scroll"><table><tr><th>'+(r.level?"Level":"Points")+'</th>'+r.crit.map(function(c){ return '<th>'+c.k+'</th>'; }).join("")+'</tr>'+
+    r.bands.map(function(b,i){ return '<tr><th>'+b+'</th>'+r.crit.map(function(c){ return '<td>'+c.d[i]+'</td>'; }).join("")+'</tr>'; }).join("")+'</table></div></details>';
+}
+function vStart(){
+  return '<h2>How to use this page</h2>'+(canSave?'':'<p class="note">This browser cannot save your work. Copy your writing before you close the page.</p>')+
+  '<div class="card"><h3>1. Be the marker</h3><p>Read three answers to the same question. Give each one a mark, then see mine and the reasons.</p><p class="muted">Marked: '+doneMark()+' of '+CASES.length*3+' answers. About 10 minutes for each topic.</p><button data-go="mark">Start marking</button></div>'+
+  '<div class="card"><h3>2. Fix it</h3><p>Find the problem in a short text. Rewrite it, then compare.</p><p class="muted">Fixed: '+doneFix()+' of '+FIX.length+'. About 5 minutes each.</p><button data-go="fix">Fix a text</button></div>'+
+  '<div class="card"><h3>3. Write one</h3><p>Plan and write a full answer with a timer and a checklist.</p><p class="muted">Written: '+doneWrite()+' of '+WRITE.length+' answers with 80 words or more.</p><button data-go="write">Write an answer</button></div>'+
+  '<p class="note">Do not learn these answers by heart. Your real questions will be different. Learn how a strong answer works, then use the same steps with your own topic.</p>'+
+  '<p>Need the facts first? Open the <a href="https://mrrobinwoods-gif.github.io/fact-guides/philosophy-6.html">Philosophy 6 Fact Guide</a>.</p>'+
+  '<p><button class="alt" data-act="wipe">Delete all my work</button></p>';
+}
+function picker(list, cur, act){
+  var out = "", last = "";
+  return '<label for="pick">Choose a topic</label><select id="pick" data-pick="'+act+'">'+list.map(function(c,i){
+    var g = ""; if(c.b !== last && act !== "f"){ g = (last?'</optgroup>':'')+'<optgroup label="'+c.b+'">'; last = c.b; }
+    return g+'<option value="'+i+'"'+(i===cur?" selected":"")+'>'+esc(c.t||c.q)+'</option>'; }).join("")+(last?'</optgroup>':'')+'</select>';
+}
+function vMark(){
+  var c = CASES[view.c], r = RUB[c.rub], a = c.a[view.a], id = c.id+view.a, st = S.mk[id] || {g:[]};
+  var h = '<h2>Be the marker</h2>'+picker(CASES, view.c, "c")+
+   '<div class="card"><h3>'+esc(c.t)+'</h3><p>'+esc(c.q)+'</p>'+(c.rub==="prod"?'<p class="muted">These are three of the nine parts of the rubric. Your real product is longer and needs sources.</p>':'')+rubTable(r)+'</div>'+
+   '<div class="row" role="group" aria-label="Answers">'+c.a.map(function(_,i){ var d=(S.mk[c.id+i]||{}).done; return '<button class="alt'+(i===view.a?" on":"")+'" data-ans="'+i+'" aria-pressed="'+(i===view.a)+'">Answer '+(i+1)+(d?" (marked)":"")+'</button>'; }).join("")+'</div>'+
+   '<div class="card"><div class="answer">'+text(a.x, st.done)+'</div></div>';
+  if(!st.done){
+    h += '<div class="card"><h3>Your mark</h3>'+r.crit.map(function(k,i){
+      return '<label for="g'+i+'">'+k.k+'</label><select id="g'+i+'" data-g="'+i+'"><option value="">Choose</option>'+r.bands.map(function(b,j){ return '<option value="'+j+'"'+(st.g[i]===j?" selected":"")+'>'+b+': '+k.d[j]+'</option>'; }).join("")+'</select>'; }).join("")+
+      '<div class="row"><button data-act="reveal" id="rev"'+(ready(st)?"":" disabled")+'>Compare with my mark</button></div></div>';
+  } else {
+    var same = 0;
+    h += '<div class="card" id="result"><h3>Compare</h3>'+r.crit.map(function(k,i){
+      var d = Math.abs(st.g[i]-band(r,a.m[i])); if(d===0) same++;
+      return '<div class="res"><b>'+k.k+': '+(r.level?r.bands[a.m[i]]:a.m[i]+' of '+r.max)+'</b><br><span class="'+["ok","near","off","off"][d]+'">'+["You agree with me","Close, one level away","Look again, two levels away","Look again, three levels away"][d]+'</span>. You chose '+r.bands[st.g[i]]+'.<br>'+esc(a.w[i])+'</div>'; }).join("")+
+      (r.level?'':'<p class="total sans">Total: '+sum(a.m)+' of '+r.max*r.crit.length+'</p>')+'<p>You agreed on '+same+' of '+r.crit.length+'. A small difference is normal. Can you give a reason for yours?</p>'+
+      '<div class="row">'+(view.a<2?'<button data-ans="'+(view.a+1)+'">Next answer</button>':'')+'<button class="alt" data-act="again">Mark it again</button></div></div>';
+  }
+  if(c.a.every(function(_,i){ return (S.mk[c.id+i]||{}).done; }))
+    h += '<div class="note"><b>What to take from this topic</b><br>'+esc(c.lesson)+'</div><div class="row">'+(view.c<CASES.length-1?'<button data-act="nextcase">Next topic</button>':'')+'<button class="alt" data-go="fix">Go to Fix it</button></div>';
+  return h;
+}
+function ready(st){ return RUB[CASES[view.c].rub].crit.every(function(_,i){ return typeof st.g[i] === "number"; }); }
+function checks(list, on, kind){ return list.map(function(t,i){ return '<label class="chk"><input type="checkbox" data-chk="'+kind+'" data-i="'+i+'"'+(on[i]?" checked":"")+'><span>'+esc(t)+'</span></label>'; }).join(""); }
+function vFix(){
+  var f = FIX[view.f], st = S.fx[f.id] || {}, answered = typeof st.o === "number";
+  var h = '<h2>Fix it</h2>'+picker(FIX, view.f, "f")+
+   '<div class="card"><p class="muted">'+esc(f.b)+'</p><div class="answer">'+esc(f.x)+'</div></div>'+
+   '<div class="card"><h3>'+esc(f.q)+'</h3><div class="opts">'+f.o.map(function(o,i){ return '<button class="alt'+(st.o===i?" on":"")+'" data-opt="'+i+'" aria-pressed="'+(st.o===i)+'">'+esc(o)+'</button>'; }).join("")+'</div>'+
+   (answered?'<p role="status"><span class="'+(st.o===f.r?"ok":"off")+'">'+(st.o===f.r?"Correct.":"Not this one. The answer is: "+esc(f.o[f.r])+".")+'</span> '+esc(f.why)+'</p>':'')+'</div>';
+  if(answered){
+    h += '<div class="card"><h3>Your turn</h3><label for="fx">'+esc(f.task)+'</label><textarea id="fx" data-txt="fx">'+esc(st.text||"")+'</textarea>'+
+     checks(f.chk, st.chk||{}, "fx")+'<div class="row"><button data-act="fixdone" id="fd"'+(words(st.text||"")>=12?"":" disabled")+'>Show a better version</button><span class="muted" id="fxhint">'+(words(st.text||"")>=12?"":"Write at least 12 words first.")+'</span></div>'+
+     (st.done?'<div class="note"><b>One better version</b><br>'+esc(f.good)+'</div><p>Yours can be different and still be good. What does this version do that yours does not?</p>'+(view.f<FIX.length-1?'<button data-act="nextfix">Next text</button>':'<button data-go="write">Write a full answer</button>'):'')+'</div>';
+  }
+  return h;
+}
+function clock(){ var m = Math.floor(left/60), s = left%60; return m+":"+(s<10?"0":"")+s; }
+function vWrite(){
+  var w = WRITE[view.w], st = S.wr[w.id] || {}; st.plan = st.plan || [];
+  if(timerFor !== w.id){ clearInterval(tick); tick = null; left = w.min*60; timerFor = w.id; }
+  return '<h2>Write one</h2>'+picker(WRITE, view.w, "w")+
+   '<div class="card"><h3>'+esc(w.b)+' practice</h3><p class="answer">'+esc(w.q)+'</p><p class="muted">Suggested: '+w.min+' minutes, '+w.words+' words. This is practice advice. Check Canvas for the real rules.</p>'+
+   '<div class="row"><span class="timer" id="clock">'+clock()+'</span><button class="alt" data-act="timer" id="tb">'+(tick?"Pause":"Start timer")+'</button><button class="alt" data-act="treset">Reset</button></div><p id="tmsg" role="status"></p></div>'+
+   '<div class="card"><h3>1. Plan in five minutes</h3>'+w.p.map(function(p,i){ return '<label for="p'+i+'">'+esc(p)+'</label><textarea class="short" id="p'+i+'" data-plan="'+i+'">'+esc(st.plan[i]||"")+'</textarea>'; }).join("")+'</div>'+
+   '<div class="card"><h3>2. Write</h3><label for="wt">Your answer</label><textarea class="long" id="wt" data-txt="wr">'+esc(st.text||"")+'</textarea><p class="muted"><span id="wc">'+words(st.text||"")+'</span> words</p></div>'+
+   '<div class="card"><h3>3. Check</h3>'+checks(w.c, st.chk||{}, "wr")+'<div class="row"><button data-act="copy">Copy my answer</button><span id="cmsg" role="status"></span></div></div>';
+}
+function cur(kind){ var id = kind==="fx" ? FIX[view.f].id : WRITE[view.w].id, o = kind==="fx" ? S.fx : S.wr; return o[id] = o[id] || {}; }
+function mst(){ var id = CASES[view.c].id+view.a; return S.mk[id] = S.mk[id] || {g:[]}; }
+document.addEventListener("click", function(e){
+  var b = e.target.closest("button"); if(!b || b.disabled) return; var d = b.dataset;
+  if(d.go) return go(d.go);
+  if(d.ans){ view.a = +d.ans; draw(); document.querySelector('[data-ans="'+view.a+'"]').scrollIntoView({block:"start"}); return; }
+  if(d.opt){ cur("fx").o = +d.opt; save(); draw(); return; }
+  switch(d.act){
+    case "reveal": mst().done = true; save(); draw(); document.getElementById("result").scrollIntoView({block:"start"}); break;
+    case "again": S.mk[CASES[view.c].id+view.a] = {g:[]}; save(); draw(); break;
+    case "nextcase": view.c++; view.a = 0; go("mark"); break;
+    case "fixdone": cur("fx").done = true; save(); draw(); break;
+    case "nextfix": view.f++; go("fix"); break;
+    case "timer":
+      if(tick){ clearInterval(tick); tick = null; b.textContent = "Start timer"; }
+      else if(left > 0){ b.textContent = "Pause"; var end = Date.now()+left*1000;
+        tick = setInterval(function(){ left = Math.max(0, Math.round((end-Date.now())/1000)); var c = document.getElementById("clock"); if(c) c.textContent = clock();
+          if(left === 0){ clearInterval(tick); tick = null; var m = document.getElementById("tmsg"), t = document.getElementById("tb"); if(m) m.textContent = "Time is up. Finish your sentence, then use the checklist."; if(t) t.textContent = "Start timer"; } }, 500); }
+      break;
+    case "treset": clearInterval(tick); tick = null; left = WRITE[view.w].min*60; document.getElementById("clock").textContent = clock(); document.getElementById("tb").textContent = "Start timer"; document.getElementById("tmsg").textContent = ""; break;
+    case "copy": copy(); break;
+    case "wipe": if(confirm("Delete all your marks and writing on this device? You cannot undo this.")){ S = {mk:{},fx:{},wr:{}}; save(); draw(); } break;
+  }
+});
+function copy(){
+  var t = document.getElementById("wt"), m = document.getElementById("cmsg"), full = WRITE[view.w].q+"\n\n"+t.value;
+  if(!t.value.trim()){ m.textContent = "Write your answer first."; return; }
+  function manual(){ t.focus(); t.select(); m.textContent = "Your text is selected. Copy it now."; }
+  if(navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(full).then(function(){ m.textContent = "Copied. Paste it into Canvas."; }, manual); else manual();
+}
+document.addEventListener("change", function(e){
+  var t = e.target, d = t.dataset;
+  if(d.pick){ view[d.pick] = +t.value; if(d.pick==="c") view.a = 0; draw(); document.getElementById("pick").focus(); }
+  else if(d.g){ var s = mst(); s.g[+d.g] = t.value==="" ? null : +t.value; save(); document.getElementById("rev").disabled = !ready(s); }
+  else if(d.chk){ var o = cur(d.chk); o.chk = o.chk || {}; o.chk[d.i] = t.checked; save(); }
+});
+document.addEventListener("input", function(e){
+  var t = e.target, d = t.dataset;
+  if(d.txt){ cur(d.txt).text = t.value; save(); var n = words(t.value);
+    if(d.txt==="wr") document.getElementById("wc").textContent = n;
+    else { document.getElementById("fd").disabled = n < 12; document.getElementById("fxhint").textContent = n < 12 ? "Write at least 12 words first." : ""; } }
+  else if(d.plan){ var o = cur("wr"); o.plan = o.plan || []; o.plan[+d.plan] = t.value; save(); }
+});
+draw();
+</script></body></html>
