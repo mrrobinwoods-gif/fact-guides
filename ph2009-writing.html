@@ -75,10 +75,10 @@ var RUB = {
     {k:"Accuracy", d:["Precise, correct evidence","Correct, but less precise","General, or one clear error","Little or wrong evidence"]},
     {k:"Argument and judgement", d:["Clear judgement, explains how and why, shows a limit","Judgement with good explanation","Some explanation, weak judgement","Description only"]}
   ]},
-  final: {max:5, bands:["5","4","3","1 to 2"], low:[5,4,3,1], crit:[
-    {k:"Clarity", d:["The first sentence answers the question and every part is easy to follow","Clear position, with one part less clear","The position comes late or is hard to find","No clear position"]},
-    {k:"Precision", d:["Specific and correct names, dates or numbers","Correct facts, but some are general","Few facts, or one clear error","Little or wrong evidence"]},
-    {k:"Depth", d:["Explains causes, results and another perspective, and links them to peace","Good explanation, but one of these is thin","Some explanation, little link to peace","Description only"]}
+  final: {max:3, bands:["3","2","1"], low:[3,2,1], crit:[
+    {k:"Focus", d:["Answers every part of the question","One part is thin or missing","Mostly off the question"]},
+    {k:"Accuracy", d:["Precise, correct facts","Correct but general, or one clear error","Few facts or several errors"]},
+    {k:"Argument and judgement", max:4, bands:["4","2 to 3","1"], low:[4,2,1], d:["Clear judgement, explains how and why, shows another side","Judgement with some explanation","Description only"]}
   ]}
 };
 /* ---------- BE THE MARKER ----------
@@ -117,21 +117,21 @@ var CASES = [
  {x:"{c|One main cause was the power of military leaders, who wanted land and resources during a world economic crisis.} {f|Japan invaded Manchuria in 1931 and the rest of China in 1937.}\n\n{v|The direct violence included the mass killing of civilians in Nanjing in 1937.} {v|Propaganda was cultural violence, because it praised the army and taught people that Japan had a right to rule others.}\n\n{f|After 1945 the Tokyo trials judged some leaders, and the new constitution of 1947 rejected war.} {j|I think these changes helped to build positive peace inside Japan, because they changed the system that had led to war.} {l|Between Japan and its neighbours, reconciliation was slower. Many victims felt that the harm was never fully admitted.}",
   m:[10,9,10], w:["The three parts are balanced and clear.","The dates and events are precise. The new constitution is strong evidence.","It explains how the change worked, and it separates peace inside Japan from peace with other countries."]}
  ], lesson:"Ask: peace for whom? The strong answer sees that one country can change while its neighbours are still waiting for the truth."},
-{id:"y2000", b:"Final", rub:"final", t:"Mexico's election of 2000", q:"Did the election of 2000 bring Mexico closer to positive peace?", a:[
+{id:"y2000b", b:"Final", rub:"final", t:"Mexico's election of 2000", q:"Did the election of 2000 bring Mexico closer to positive peace?", a:[
  {x:"In 2000 there was an election in Mexico and Vicente Fox won. He was from the PAN. Before him the PRI was in power for many years. Many people were happy and celebrated. Democracy means that people can vote for their president. Mexico still has problems today.",
-  m:[2,3,2], w:["It never answers the question. The reader cannot find a position.","Fox, the PAN and the year are correct. For many years should be a number or a date.","It describes the event. It does not link voting to peace."]},
+  m:[1,2,1], w:["It never answers the question. The reader cannot find a position.","Fox, the PAN and the year are correct. For many years should be a number or a date.","It describes the event. It does not link voting to peace."]},
  {x:"{j|The election of 2000 brought Mexico closer to positive peace, but it was only one step.}\n\nFirst, it gave people a real choice. {f|The PRI and its earlier forms had ruled since 1929, and in 2000 Vicente Fox became the first opposition president in modern Mexico.} This reduced structural violence, because people could now remove a government without fighting.\n\nSecond, the rules had changed. {f|In 1996 the electoral institute became independent of the government,} so more people could trust the result.\n\n{l|Some people say that little changed, because poverty, corruption and violence continued.} This is a strong point. A fair election changes who governs, but it does not repair every unfair system.\n\nFor this reason, the election built one part of positive peace, a political voice, and left other parts for later.",
-  m:[5,5,5], w:["The first sentence answers the question, and the last sentence gives a clear conclusion.","1929, 1996, 2000 and Fox are all correct and useful.","It explains how voting can reduce structural violence, and it answers the other side."]},
+  m:[3,3,4], w:["The first sentence answers the question, and the last sentence gives a clear conclusion.","1929, 1996, 2000 and Fox are all correct and useful.","It explains how voting can reduce structural violence, and it answers the other side."]},
  {x:"I think the election of 2000 was good for peace in Mexico. The PRI had power for 71 years and people wanted a change. Vicente Fox won, so there was alternation. This is important because people had a voice in politics.\n\nHowever, there was still corruption and inequality after 2000. So Mexico was more democratic but it still had problems.",
-  m:[4,4,3], w:["There is a position in the first sentence. Good for peace could say which type of peace.","The number, the name and the term alternation are correct. One more fact would help.","It sees two sides. It does not explain how democracy and peace are connected."]}
+  m:[2,2,3], w:["There is a position in the first sentence. The question asks about positive peace, and this part is thin.","The number, the name and the term alternation are correct. Corruption and inequality need one example.","It gives a judgement and sees two sides. It does not explain how democracy and peace are connected."]}
  ], lesson:"Use the words of the question. The question asks about positive peace, so the strong answer says which part of positive peace changed."},
-{id:"divide", b:"Final", rub:"final", t:"The digital divide", q:"Is the digital divide a form of violence? Explain your view.", a:[
+{id:"divideb", b:"Final", rub:"final", t:"The digital divide", q:"Is the digital divide a form of violence? Explain your view.", a:[
  {x:"I agree that the digital divide is a form of violence. Some people have internet and other people do not. This is structural violence because people without internet have fewer opportunities to study and find work.\n\nFor example, in the pandemic many students could not go to online classes. This was unfair.\n\nSome people think internet is not a basic need. I do not agree because today we use it for everything.",
-  m:[5,3,4], w:["A clear position in the first sentence and a clear order.","The pandemic is a good example, but there are no numbers, places or sources.","It explains why this is structural violence. The answer to the other side is short."]},
+  m:[3,2,3], w:["A clear position in the first sentence, and a reason for it.","The pandemic is a good example, but there are no numbers, places or sources.","It explains why this is structural violence. The answer to the other side is short."]},
  {x:"{j|The digital divide is a form of structural violence when people are left out by an unfair system.}\n\nMy first reason is education. {f|When schools moved online in 2020, UNICEF and the ITU said that about two thirds of the world's school-age children had no internet at home.} Nobody attacked them, but they lost chances to learn.\n\nMy second reason is public life. {f|The ITU says that about two billion people are still offline.} Many live in rural areas or poorer countries, so an old inequality creates a new one.\n\n{l|Some people say that violence is the wrong word, because nobody planned this harm.} However, structural violence does not need one guilty person. It needs a system that harms people and could be changed.\n\nSo I would use the word, and I would use it to ask who can close the gap.",
-  m:[5,5,5], w:["The position is clear, and the first sentence also sets a condition.","Two specific facts, each with its source.","It explains the concept, answers a serious objection and ends with a useful idea."]},
+  m:[3,3,4], w:["The position is clear, and the first sentence also sets a condition.","Two specific facts, each with its source.","It explains the concept, answers a serious objection and ends with a useful idea."]},
  {x:"Technology is very important in our lives. We use phones every day for social media, videos and homework. Some people are addicted to their phones and this is bad for their health. Also there is cyberbullying, which is violence. In my opinion we should use technology in a better way.",
-  m:[2,2,2], w:["The position is about using phones better. It does not answer the question.","No fact is about the digital divide. Cyberbullying is a different problem.","The topic changes from access to phone habits. There is no link between access and violence."]}
+  m:[1,1,1], w:["The position is about using phones better. It does not answer the question.","No fact is about the digital divide. Cyberbullying is a different problem.","The topic changes from access to phone habits. There is no link between access and violence."]}
  ], lesson:"Define the key idea first. The digital divide is about who has access. If you miss that, good sentences cannot save the answer."}
 ];
 /* ---------- FIX IT ---------- */
@@ -183,8 +183,8 @@ var WRITE = [
 {id:"w2", b:"Partial 1", min:20, words:"150 to 200", q:"Did the reforms of Lázaro Cárdenas move Mexico towards positive peace? Explain one problem he faced, one reform, and one limit.", p:["My judgement","The problem, and the type of violence it shows","One reform, with a fact","What changed, and one limit"], c:["I answer all three parts: problem, reform and limit","I use at least two correct facts","I explain why the problem is a type of violence","My judgement about positive peace is clear","I explain how or why, and I do more than describe"]},
 {id:"w3", b:"Partial 2", min:20, words:"150 to 200", q:"The USSR under Stalin. Explain one way the state took control, how violence was used, and whether a country without war is a country at peace.", p:["My judgement about peace","How the state took control, with a fact","How violence was used, with an example and its type","Why no war is not always peace"], c:C3},
 {id:"w4", b:"Partial 2", min:20, words:"150 to 200", q:"After 1945, which helped peace more: the trials of leaders or the money to rebuild? Explain what each one did and give your judgement.", p:["My judgement","What the trials did, with a fact","What the rebuilding did, with a fact","Why one helped more, and one limit"], c:["I explain both the trials and the rebuilding","I use at least two correct facts","I use one of the 3Rs correctly","I say which helped more, and why","I show one limit"]},
-{id:"w5", b:"Final", min:40, words:"250 to 350", q:"Does globalisation bring people closer to peace, or does it create new conflicts?", p:F5, c:C5},
-{id:"w6", b:"Final", min:40, words:"250 to 350", q:"Why does it matter whose voice is missing from an official story? Use two examples from this course.", p:F5, c:C5}
+{id:"w5", b:"Final", min:20, words:"120 to 150", q:"Does globalisation bring people closer to peace, or does it create new conflicts?", p:F5, c:C5},
+{id:"w6", b:"Final", min:20, words:"120 to 150", q:"Why does it matter whose voice is missing from an official story? Use two examples from this course.", p:F5, c:C5}
 ];
 /* ---------- ENGINE ---------- */
 var KEY = "ph2009_writing_v1", S = {}, canSave = true;
@@ -196,7 +196,10 @@ var view = {tab:"start", c:0, a:0, f:0, w:0}, tick = null, left = 0, timerFor = 
 function esc(s){ return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
 var LAB = {j:"judgement", c:"cause", v:"violence", f:"fact", l:"limit or other side"};
 function text(s, show){ return esc(s).replace(/\{([jcvfl])\|([^}]*)\}/g, function(_, k, t){ return show ? '<mark class="'+k+'">'+t+'<b>'+LAB[k]+'</b></mark>' : t; }); }
-function band(r, m){ for(var i=0;i<4;i++) if(m >= r.low[i]) return i; return 3; }
+/* A criterion can have its own max, bands and low. If not, it uses the ones of the rubric. */
+function cx(r, i, f){ return r.crit[i][f] || r[f]; }
+function rmax(r){ return r.crit.reduce(function(x, _, i){ return x + cx(r, i, "max"); }, 0); }
+function band(r, i, m){ var low = cx(r, i, "low"); for(var j=0;j<low.length;j++) if(m >= low[j]) return j; return low.length-1; }
 function words(s){ var m = s.trim().match(/\S+/g); return m ? m.length : 0; }
 function sum(a){ return a.reduce(function(x,y){ return x+y; }, 0); }
 var TABS = [["start","Start"],["mark","Be the marker"],["fix","Fix it"],["write","Write one"]];
@@ -209,8 +212,9 @@ function draw(){
   app.innerHTML = {start:vStart, mark:vMark, fix:vFix, write:vWrite}[view.tab]();
 }
 function rubTable(r){
-  return '<details><summary>See the marking criteria</summary><div class="scroll"><table><tr><th>Points</th>'+r.crit.map(function(c){ return '<th>'+c.k+'</th>'; }).join("")+'</tr>'+
-    r.bands.map(function(b,i){ return '<tr><th>'+b+'</th>'+r.crit.map(function(c){ return '<td>'+c.d[i]+'</td>'; }).join("")+'</tr>'; }).join("")+'</table></div></details>';
+  var own = r.crit.some(function(c){ return c.bands; });
+  return '<details><summary>See the marking criteria</summary><div class="scroll"><table><tr><th>'+(own?'Level':'Points')+'</th>'+r.crit.map(function(c,i){ return '<th>'+c.k+(own?' ('+cx(r,i,"max")+')':'')+'</th>'; }).join("")+'</tr>'+
+    r.bands.map(function(b,j){ return '<tr><th>'+(own?["Full marks","Middle","Low"][j]:b)+'</th>'+r.crit.map(function(c,i){ return '<td>'+(own?'<b>'+cx(r,i,"bands")[j]+':</b> ':'')+c.d[j]+'</td>'; }).join("")+'</tr>'; }).join("")+'</table></div></details>';
 }
 function vStart(){
   return '<h2>How to use this page</h2>'+(canSave?'':'<p class="note">This browser cannot save your work. Copy your writing before you close the page.</p>')+
@@ -230,19 +234,19 @@ function picker(list, cur, act){
 function vMark(){
   var c = CASES[view.c], r = RUB[c.rub], a = c.a[view.a], id = c.id+view.a, st = S.mk[id] || {g:[]};
   var h = '<h2>Be the marker</h2>'+picker(CASES, view.c, "c")+
-   '<div class="card"><h3>'+esc(c.t)+'</h3><p>'+esc(c.q)+'</p>'+(c.rub==="final"?'<p class="muted">The final exam format and marks are not confirmed yet. Check Canvas.</p>':'')+rubTable(r)+'</div>'+
+   '<div class="card"><h3>'+esc(c.t)+'</h3><p>'+esc(c.q)+'</p>'+(c.rub==="final"?'<p class="muted">In the final exam I expect three short essays, 10 points each. The format can change, so check Canvas.</p>':'')+rubTable(r)+'</div>'+
    '<div class="row" role="group" aria-label="Answers">'+c.a.map(function(_,i){ var d=(S.mk[c.id+i]||{}).done; return '<button class="alt'+(i===view.a?" on":"")+'" data-ans="'+i+'" aria-pressed="'+(i===view.a)+'">Answer '+(i+1)+(d?" (marked)":"")+'</button>'; }).join("")+'</div>'+
    '<div class="card"><div class="answer">'+text(a.x, st.done)+'</div></div>';
   if(!st.done){
     h += '<div class="card"><h3>Your mark</h3>'+r.crit.map(function(k,i){
-      return '<label for="g'+i+'">'+k.k+'</label><select id="g'+i+'" data-g="'+i+'"><option value="">Choose</option>'+r.bands.map(function(b,j){ return '<option value="'+j+'"'+(st.g[i]===j?" selected":"")+'>'+b+': '+k.d[j]+'</option>'; }).join("")+'</select>'; }).join("")+
+      return '<label for="g'+i+'">'+k.k+'</label><select id="g'+i+'" data-g="'+i+'"><option value="">Choose</option>'+cx(r,i,"bands").map(function(b,j){ return '<option value="'+j+'"'+(st.g[i]===j?" selected":"")+'>'+b+': '+k.d[j]+'</option>'; }).join("")+'</select>'; }).join("")+
       '<div class="row"><button data-act="reveal" id="rev"'+(ready(st)?"":" disabled")+'>Compare with my mark</button></div></div>';
   } else {
     var same = 0;
     h += '<div class="card" id="result"><h3>Compare</h3>'+r.crit.map(function(k,i){
-      var d = Math.abs(st.g[i]-band(r,a.m[i])); if(d===0) same++;
-      return '<div class="res"><b>'+k.k+': '+a.m[i]+' of '+r.max+'</b><br><span class="'+["ok","near","off","off"][d]+'">'+["You agree with me","Close, one level away","Look again, two levels away","Look again, three levels away"][d]+'</span>. You chose '+r.bands[st.g[i]]+'.<br>'+esc(a.w[i])+'</div>'; }).join("")+
-      '<p class="total sans">Total: '+sum(a.m)+' of '+r.max*3+'</p><p>You agreed on '+same+' of 3. A small difference is normal. Can you give a reason for yours?</p>'+
+      var d = Math.abs(st.g[i]-band(r,i,a.m[i])); if(d===0) same++;
+      return '<div class="res"><b>'+k.k+': '+a.m[i]+' of '+cx(r,i,"max")+'</b><br><span class="'+["ok","near","off","off"][d]+'">'+["You agree with me","Close, one level away","Look again, two levels away","Look again, three levels away"][d]+'</span>. You chose '+cx(r,i,"bands")[st.g[i]]+'.<br>'+esc(a.w[i])+'</div>'; }).join("")+
+      '<p class="total sans">Total: '+sum(a.m)+' of '+rmax(r)+'</p><p>You agreed on '+same+' of 3. A small difference is normal. Can you give a reason for yours?</p>'+
       '<div class="row">'+(view.a<2?'<button data-ans="'+(view.a+1)+'">Next answer</button>':'')+'<button class="alt" data-act="again">Mark it again</button></div></div>';
   }
   if(c.a.every(function(_,i){ return (S.mk[c.id+i]||{}).done; }))
